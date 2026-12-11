@@ -62,6 +62,8 @@ def pick(app, rels):
                     'size': a.get('size') or 0,
                     'published': a.get('updated_at') or rel.get('published_at'),
                     'prerelease': pre,
+                    # GitHub 给每个文件记的 SHA-256（2025 年以前上传的没有）。App 有它才会走加速线路，下载完校验。
+                    'sha256': (a.get('digest') or '').removeprefix('sha256:') or None,
                 }
     return None
 
