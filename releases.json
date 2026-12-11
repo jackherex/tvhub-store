@@ -243,10 +243,10 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-10T11:16:28Z",
-   "size": 77541297,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/076.12/Plozz-tvos-unsigned.ipa",
-   "version": "076.12"
+   "published": "2026-12-11T09:13:15Z",
+   "size": 77773267,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/076.13/Plozz-tvos-unsigned.ipa",
+   "version": "076.13"
   },
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
@@ -345,5 +345,5 @@
    "version": "2.0.0-beta.278"
   }
  },
- "generated": "2026-12-11T08:33:33Z"
+ "generated": "2026-12-11T09:32:59Z"
 }
