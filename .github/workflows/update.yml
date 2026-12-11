@@ -1,0 +1,27 @@
+name: 更新版本快照
+# 每小时查一次各应用的最新 tvOS 安装包，写进 releases.json。只更新数据，不打包任何东西。
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['catalog.json', 'scripts/update_releases.py']
+permissions:
+  contents: write
+concurrency: releases
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_releases.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git diff --quiet releases.json && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add releases.json
+          git commit -m '更新版本快照'
+          git push
