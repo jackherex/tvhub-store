@@ -381,9 +381,9 @@
   "plexflix": {
    "fileName": "PlexFlix-AppleTV.ipa",
    "prerelease": false,
-   "published": "2026-12-11T11:42:53Z",
-   "sha256": "46d0191261d15e1cda246d7110c4839d841978c75040bd7867d54b461cf55eac",
-   "size": 6479937,
+   "published": "2026-12-11T13:17:07Z",
+   "sha256": "98fd6dc3e853e2e6740225efea1c09c14ad7027010d0239861b56bc17ebfd7a6",
+   "size": 6480756,
    "url": "https://github.com/furyfunky/plexflix-tvos/releases/download/latest/PlexFlix-AppleTV.ipa",
    "version": "latest"
   },
@@ -575,7 +575,16 @@
    "size": 30042598,
    "url": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-tvOS.ipa",
    "version": "2.0.0-beta.278"
+  },
+  "ytbmusictv": {
+   "fileName": "YTBMusicTV-1.0.0-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-07-05T06:19:08Z",
+   "sha256": "8451686a4545f37df346fe5c162082c67e80aa18b0200e97575b4c5e7dda212b",
+   "size": 2525809,
+   "url": "https://github.com/Hk-Gosuto/ytb-music-tv/releases/download/1.0.0/YTBMusicTV-1.0.0-unsigned.ipa",
+   "version": "1.0.0"
   }
  },
- "generated": "2026-12-11T12:33:50Z"
+ "generated": "2026-12-11T13:37:23Z"
 }
