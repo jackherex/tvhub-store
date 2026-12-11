@@ -919,6 +919,20 @@
       "license": "未注明",
       "openSource": false,
       "note": "非官方客户端；需要 FogPlay 账号。"
+    },
+    {
+      "id": "ytbmusictv",
+      "name": "YTB Music TV",
+      "alias": "YouTube Music",
+      "category": "音乐",
+      "summary": "YouTube Music 第三方 Apple TV 客户端：搜歌、歌单、播放队列、遥控器操作。",
+      "repo": "Hk-Gosuto/ytb-music-tv",
+      "asset": "^YTBMusicTV-[0-9A-Za-z.]+(-[0-9a-f]+)?-unsigned\\.ipa$",
+      "prerelease": false,
+      "license": "未注明",
+      "openSource": false,
+      "note": "非官方客户端；需要自己用 Docker 搭它的服务端（负责访问 YouTube Music）；仓库没有注明开源许可；个人新项目。",
+      "icon": "icons/ytbmusictv.png"
     }
   ]
 }
