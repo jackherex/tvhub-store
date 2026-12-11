@@ -24,6 +24,14 @@
    "url": "https://github.com/mickey2266/AIOStreamsTVOS/releases/download/v1.4.3/aiostreams-v1.4.3.ipa",
    "version": "1.4.3"
   },
+  "analoq": {
+   "fileName": "analoq-tvOS-unsigned-v1.0.1.ipa",
+   "prerelease": false,
+   "published": "2026-03-22T16:34:08Z",
+   "size": 1640950,
+   "url": "https://github.com/Robot-Duck-32/analoq/releases/download/v1.0.1/analoq-tvOS-unsigned-v1.0.1.ipa",
+   "version": "1.0.1"
+  },
   "anglelive": {
    "fileName": "AngelLiveTVOS2-unsigned.ipa",
    "prerelease": false,
@@ -79,6 +87,14 @@
    "size": 36958024,
    "url": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.3.2/Bluebox-tv-1.3.2.ipa",
    "version": "1.3.2"
+  },
+  "cascade": {
+   "fileName": "Cascade-2.4.0-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-02T04:57:42Z",
+   "size": 10409460,
+   "url": "https://github.com/Cha0s1nc/Cascade-Project/releases/download/v2.4.1/Cascade-2.4.0-tvOS.ipa",
+   "version": "2.4.1"
   },
   "chiaki": {
    "fileName": "ChiakiTV.ipa",
@@ -144,6 +160,14 @@
    "url": "https://github.com/Flixorui/flixor/releases/download/beta2.4.0/FlixorTV_ALPHA_1.0.0.ipa",
    "version": "2.4.0"
   },
+  "fogplay": {
+   "fileName": "FogPlayTV-v7.3-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-12-11T02:41:13Z",
+   "size": 6128364,
+   "url": "https://github.com/Vladekbrov/fogplay-tvos/releases/download/v7.3/FogPlayTV-v7.3-unsigned.ipa",
+   "version": "7.3"
+  },
   "giptv": {
    "fileName": "GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
    "prerelease": false,
@@ -151,6 +175,22 @@
    "size": 23839149,
    "url": "https://github.com/guitengyue/GIPTV/releases/download/v1.0.1/GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
    "version": "1.0.1"
+  },
+  "homeroll": {
+   "fileName": "HomeRollTV-1.0.0.ipa",
+   "prerelease": false,
+   "published": "2026-11-08T02:33:35Z",
+   "size": 12028838,
+   "url": "https://github.com/silentprovider423/HomeRoll-TV/releases/download/v1.0.0/HomeRollTV-1.0.0.ipa",
+   "version": "1.0.0"
+  },
+  "hongguojian": {
+   "fileName": "hongguojian-2.66-tvos-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-12-08T13:08:16Z",
+   "size": 28043021,
+   "url": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.66/hongguojian-2.66-tvos-unsigned.ipa",
+   "version": "2.66"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -167,6 +207,22 @@
    "size": 14620884,
    "url": "https://github.com/miirys/Kumori/releases/download/v1.4.0/Kumori-1.4.0-tvos-unsigned.ipa",
    "version": "1.4.0"
+  },
+  "loge": {
+   "fileName": "loge-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-26T12:02:40Z",
+   "size": 15489181,
+   "url": "https://github.com/timhlzwrt/loge/releases/download/build-281/loge-tvOS.ipa",
+   "version": "281"
+  },
+  "lume": {
+   "fileName": "Lume-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-12-05T02:25:11Z",
+   "size": 69878747,
+   "url": "https://github.com/hmillst/lume-tvos-builds/releases/download/lume-v3.5.0/Lume-tvOS.ipa",
+   "version": "3.5.0"
   },
   "m3utv": {
    "fileName": "m3u-tv-v1.4.0-tvos.ipa",
@@ -224,6 +280,22 @@
    "url": "https://github.com/CHANTXU64/MoviePilot-TV/releases/download/v0.100.0/MoviePilot-TV-unsigned.ipa",
    "version": "0.100.0"
   },
+  "myiptv": {
+   "fileName": "MyIPTV-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-30T14:33:38Z",
+   "size": 21124094,
+   "url": "https://github.com/radusoradko42-lgtm/myiptv-appletv/releases/download/v1.2.5/MyIPTV-tvOS.ipa",
+   "version": "1.2.5"
+  },
+  "noonix": {
+   "fileName": "Noonix-TV-1.5.3-tvos.ipa",
+   "prerelease": false,
+   "published": "2026-12-11T02:15:51Z",
+   "size": 27101914,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.5.3/Noonix-TV-1.5.3-tvos.ipa",
+   "version": "1.5.3"
+  },
   "nuvio": {
    "fileName": "NuvioTV-3.5.7-unsigned-release.ipa",
    "prerelease": false,
@@ -231,6 +303,14 @@
    "size": 115544912,
    "url": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa",
    "version": "3.5.7"
+  },
+  "openplayx": {
+   "fileName": "openplayx-1.0.0-tvos-arm64-e2e7046c51.ipa",
+   "prerelease": false,
+   "published": "2026-12-10T14:48:30Z",
+   "size": 142278611,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.0/openplayx-1.0.0-tvos-arm64-e2e7046c51.ipa",
+   "version": "1.0.0"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -247,6 +327,22 @@
    "size": 53056722,
    "url": "https://github.com/prehakanson-art/OrivioTVAppleTV/releases/download/v0.18/OrivioTV-V0.18.Sideload.ipa",
    "version": "0.18"
+  },
+  "patreontv": {
+   "fileName": "PatreonTV-2.5.0-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-11-26T04:50:20Z",
+   "size": 3520943,
+   "url": "https://github.com/Alarez777/patreon-tv/releases/download/v2.5.0/PatreonTV-2.5.0-unsigned.ipa",
+   "version": "2.5.0"
+  },
+  "plexflix": {
+   "fileName": "PlexFlix-AppleTV.ipa",
+   "prerelease": false,
+   "published": "2026-12-11T11:42:53Z",
+   "size": 6479937,
+   "url": "https://github.com/furyfunky/plexflix-tvos/releases/download/latest/PlexFlix-AppleTV.ipa",
+   "version": "latest"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
@@ -272,6 +368,22 @@
    "url": "https://github.com/Duell10111/ReactTube/releases/download/v0.5.0/reacttube-tvos-no-siri.ipa",
    "version": "0.5.0"
   },
+  "smarttube": {
+   "fileName": "SmartTube-5.9.ipa",
+   "prerelease": false,
+   "published": "2026-12-11T01:53:07Z",
+   "size": 3246679,
+   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v5.9/SmartTube-5.9.ipa",
+   "version": "5.9"
+  },
+  "sofabrowse": {
+   "fileName": "tvOSofaBrowse-2.22.7-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-12-09T21:34:55Z",
+   "size": 32257657,
+   "url": "https://github.com/just-better-code/tvOSofaBrowse/releases/download/v2.22.7/tvOSofaBrowse-2.22.7-unsigned.ipa",
+   "version": "2.22.7"
+  },
   "soh": {
    "fileName": "Ship-of-Harkinian-9.3.2-ports.1-tvOS-unsigned.ipa",
    "prerelease": false,
@@ -279,6 +391,14 @@
    "size": 38936266,
    "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.1/Ship-of-Harkinian-9.3.2-ports.1-tvOS-unsigned.ipa",
    "version": "9.3.2-ports.1"
+  },
+  "sonido": {
+   "fileName": "Sonido-0.1.0-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-28T17:39:23Z",
+   "size": 5829674,
+   "url": "https://github.com/garolard/sonido/releases/download/v0.1.0/Sonido-0.1.0-tvOS.ipa",
+   "version": "0.1.0"
   },
   "streamer": {
    "fileName": "Streamer-tvOS-v1.3.2.ipa",
@@ -295,6 +415,14 @@
    "size": 59246428,
    "url": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios-tv.ipa",
    "version": "0.55.2"
+  },
+  "stremio": {
+   "fileName": "stremio_tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-30T14:01:01Z",
+   "size": 78079871,
+   "url": "https://github.com/cat5edopeHA/stremio-apple-ipas/releases/download/v2.1.3b28/stremio_tvOS.ipa",
+   "version": "2.1.3b28"
   },
   "telly": {
    "fileName": "Telly-0.9.0-public-unsigned.ipa",
@@ -320,6 +448,14 @@
    "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.2/TigerestTheater-3.3.2-tvos.ipa",
    "version": "3.3.2"
   },
+  "tortuga": {
+   "fileName": "tortuga-tvos.ipa",
+   "prerelease": false,
+   "published": "2026-11-04T17:19:31Z",
+   "size": 44318680,
+   "url": "https://github.com/edde746/tortuga/releases/download/1.0.0/tortuga-tvos.ipa",
+   "version": "1.0.0"
+  },
   "tubehaus": {
    "fileName": "TubeHaus-AppleTV-beta.ipa",
    "prerelease": false,
@@ -328,6 +464,14 @@
    "url": "https://github.com/biolend83/tubehaus/releases/download/app-v2.8.0/TubeHaus-AppleTV-beta.ipa",
    "version": "2.8.0"
   },
+  "tvbrowser": {
+   "fileName": "TVBrowser-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-21T14:32:59Z",
+   "size": 1744341,
+   "url": "https://github.com/z3b3n/Navegador-TVOS/releases/download/v2.3.0/TVBrowser-tvOS.ipa",
+   "version": "2.3.0"
+  },
   "vela": {
    "fileName": "Vela-0.3.3-tvos.ipa",
    "prerelease": false,
@@ -335,6 +479,14 @@
    "size": 51569674,
    "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.3/Vela-0.3.3-tvos.ipa",
    "version": "0.3.3"
+  },
+  "veltrio": {
+   "fileName": "Veltrio-tvOS.ipa",
+   "prerelease": false,
+   "published": "2026-11-27T22:13:01Z",
+   "size": 24919643,
+   "url": "https://github.com/VeltrioApp/veltrio-tvos/releases/download/v1.0.0/Veltrio-tvOS.ipa",
+   "version": "1.0.0"
   },
   "visionmpv": {
    "fileName": "VisionMPV-tvOS-arm64-v1.38.20-b22-unsigned.ipa",
@@ -361,5 +513,5 @@
    "version": "2.0.0-beta.278"
   }
  },
- "generated": "2026-12-11T11:22:30Z"
+ "generated": "2026-12-11T11:43:27Z"
 }
