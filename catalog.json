@@ -642,6 +642,20 @@
       "openSource": false,
       "note": "非官方客户端；仓库没有注明开源许可。",
       "icon": "icons/thlredlook.png"
+    },
+    {
+      "id": "marcomovie",
+      "name": "MarcoMovie",
+      "category": "影音",
+      "summary": "多端播放器，Apple TV 版可以接自己的影视来源和直播源播放。",
+      "repo": "Pilipala9919/MarcoMovie",
+      "asset": "^MarcoMovie-[\\d.]+-tvos-appletv-unsigned\\.ipa$",
+      "prerelease": false,
+      "license": "GPL-3.0",
+      "openSource": true,
+      "licenseFile": "https://github.com/Pilipala9919/MarcoMovie/blob/main/LICENSE",
+      "note": "只是播放工具，不带影视资源，来源要自己配置。",
+      "icon": "icons/marcomovie.png"
     }
   ]
 }
