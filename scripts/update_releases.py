@@ -79,6 +79,14 @@ def main():
         if app.get('repo') and app.get('asset'):
             try:
                 r = pick(app, get('https://api.github.com/repos/%s/releases?per_page=10' % app['repo']))
+                # 多平台仓库（安卓/iOS/Windows/tvOS 各自发版）最近 10 个里可能没有 tvOS 包，往前多翻几页。
+                page = 1
+                while r is None and page <= 3:
+                    rels = get('https://api.github.com/repos/%s/releases?per_page=100&page=%d' % (app['repo'], page))
+                    r = pick(app, rels)
+                    if len(rels) < 100:
+                        break
+                    page += 1
             except Exception as e:
                 failed.append(aid)
                 print('失败', aid, e)
