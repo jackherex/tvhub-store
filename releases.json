@@ -121,12 +121,12 @@
    "version": "0.11.3-alpha.1"
   },
   "doutv": {
-   "fileName": "DouTV-0.3.1-unsigned.ipa",
+   "fileName": "DouTV-0.3.3-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-11T06:44:24Z",
-   "size": 3747730,
-   "url": "https://github.com/s949492225/DouTV/releases/download/v0.3.1/DouTV-0.3.1-unsigned.ipa",
-   "version": "0.3.1"
+   "published": "2026-12-11T10:23:37Z",
+   "size": 3918133,
+   "url": "https://github.com/s949492225/DouTV/releases/download/v0.3.3/DouTV-0.3.3-unsigned.ipa",
+   "version": "0.3.3"
   },
   "enji": {
    "fileName": "Enji-0.6.0-tvos.ipa",
@@ -296,6 +296,14 @@
    "url": "https://github.com/usefulappmaker/Telly-public/releases/download/v0.9.0/Telly-0.9.0-public-unsigned.ipa",
    "version": "0.9.0"
   },
+  "thlredlook": {
+   "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-12-08T14:44:08Z",
+   "size": 17876589,
+   "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
+   "version": "1.0.0"
+  },
   "tigerest": {
    "fileName": "TigerestTheater-3.3.2-tvos.ipa",
    "prerelease": false,
@@ -345,5 +353,5 @@
    "version": "2.0.0-beta.278"
   }
  },
- "generated": "2026-12-11T09:32:59Z"
+ "generated": "2026-12-11T10:58:49Z"
 }
