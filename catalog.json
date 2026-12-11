@@ -5,6 +5,7 @@
     {
       "id": "streamyfin",
       "name": "Streamyfin",
+      "alias": "Jellyfin",
       "category": "影音",
       "summary": "Jellyfin 媒体服务器的第三方客户端，看自己服务器上的电影和剧集。",
       "repo": "streamyfin/streamyfin",
@@ -19,6 +20,7 @@
     {
       "id": "yattee",
       "name": "Yattee",
+      "alias": "YouTube",
       "category": "影音",
       "summary": "注重隐私的视频播放器，可连接 Invidious / Piped 等实例。",
       "repo": "yattee/yattee",
@@ -33,6 +35,7 @@
     {
       "id": "provenance",
       "name": "Provenance",
+      "alias": "游戏模拟器",
       "category": "游戏",
       "summary": "多平台复古游戏模拟器，支持 50 多种经典主机。",
       "repo": "Provenance-Emu/Provenance",
@@ -47,6 +50,7 @@
     {
       "id": "nuvio",
       "name": "Nuvio",
+      "alias": "Plex / Jellyfin / IPTV",
       "category": "影音",
       "summary": "媒体播放器，可接入 Plex、Jellyfin、IPTV（M3U）和你自己配置的扩展来源。",
       "repo": "bobsupra/NuvioTVOS",
@@ -61,6 +65,7 @@
     {
       "id": "vortx",
       "name": "VortX",
+      "alias": "Plex / Jellyfin / Emby",
       "category": "影音",
       "summary": "媒体应用，可接入 Plex、Jellyfin、Emby 和扩展来源，进度可在多设备同步。",
       "repo": "VortXTV/VortX",
@@ -103,6 +108,7 @@
     {
       "id": "chiaki",
       "name": "Chiaki TV",
+      "alias": "PS5 远程游玩",
       "category": "游戏",
       "summary": "在 Apple TV 上远程玩你自己的 PS5（PlayStation 远程游玩）。",
       "repo": "Piggy90/chiaki-tvos",
@@ -117,6 +123,7 @@
     {
       "id": "mame4tvos",
       "name": "MAME4tvOS",
+      "alias": "街机模拟器",
       "category": "游戏",
       "summary": "街机模拟器 MAME 的 Apple TV 版。",
       "repo": "yoshisuga/MAME4iOS",
@@ -131,6 +138,7 @@
     {
       "id": "moonfin",
       "name": "Moonfin",
+      "alias": "Jellyfin",
       "category": "影音",
       "summary": "Jellyfin 客户端，界面精致，支持 4K / HDR，也能连 Emby。",
       "repo": "Moonfin-Client/Moonfin-Core",
@@ -145,6 +153,7 @@
     {
       "id": "aerio",
       "name": "AerioTV",
+      "alias": "IPTV",
       "category": "直播",
       "summary": "IPTV 直播应用，支持 M3U + EPG 节目单、Xtream Codes 和 Dispatcharr。",
       "repo": "jonzey231/AerioTV",
@@ -159,6 +168,7 @@
     {
       "id": "danmutv",
       "name": "DanmuTV",
+      "alias": "B站",
       "category": "影音",
       "summary": "哔哩哔哩第三方客户端：4K / HDR / 杜比视界，弹幕防挡人像，可用手机投屏。",
       "repo": "ys598545519/DanmuTV",
@@ -186,6 +196,7 @@
     {
       "id": "beeb",
       "name": "Beeb",
+      "alias": "BBC iPlayer",
       "category": "影音",
       "summary": "BBC iPlayer 第三方播放器：4K HLG HDR、字幕、直播频道。",
       "repo": "usefulappmaker/Beeb-public",
@@ -200,6 +211,7 @@
     {
       "id": "moonlight",
       "name": "Moonlight",
+      "alias": "电脑游戏串流",
       "category": "游戏",
       "summary": "串流电脑游戏到 Apple TV（支持 Sunshine / NVIDIA GameStream）。",
       "repo": "alantian/moonlight-ios",
@@ -214,6 +226,7 @@
     {
       "id": "kumori",
       "name": "Kumori",
+      "alias": "GeForce NOW",
       "category": "游戏",
       "summary": "GeForce NOW 云游戏第三方客户端。",
       "repo": "miirys/Kumori",
@@ -228,6 +241,7 @@
     {
       "id": "bilibili",
       "name": "ATV-Bilibili",
+      "alias": "B站",
       "category": "影音",
       "summary": "哔哩哔哩第三方 Apple TV 客户端，老牌项目，支持弹幕。",
       "repo": "yichengchen/ATV-Bilibili-demo",
@@ -241,6 +255,7 @@
     {
       "id": "tubehaus",
       "name": "TubeHaus",
+      "alias": "YouTube",
       "category": "影音",
       "summary": "注重隐私的 YouTube 客户端，不需要 Google 账号。",
       "repo": "biolend83/tubehaus",
@@ -281,6 +296,7 @@
     {
       "id": "flixor",
       "name": "Flixor",
+      "alias": "Plex",
       "category": "影音",
       "summary": "Plex 第三方客户端，界面现代。",
       "repo": "Flixorui/flixor",
@@ -295,6 +311,7 @@
     {
       "id": "tigerest",
       "name": "Tigerest Theater",
+      "alias": "Emby",
       "category": "影音",
       "summary": "Emby 客户端，内置 mpv，支持弹幕和画质着色器。",
       "repo": "Tigerest/Tigerest-Theater",
@@ -309,6 +326,7 @@
     {
       "id": "plozz",
       "name": "Plozz",
+      "alias": "Jellyfin / Plex / Emby",
       "category": "影音",
       "summary": "支持 Jellyfin、Plex、Emby 和局域网共享（SMB / NFS / WebDAV）的播放器。",
       "repo": "brandomoore/Plozz",
@@ -323,6 +341,7 @@
     {
       "id": "reacttube",
       "name": "ReactTube",
+      "alias": "YouTube",
       "category": "影音",
       "summary": "主要为 Apple TV 设计的 YouTube 播放器。",
       "repo": "Duell10111/ReactTube",
@@ -337,6 +356,7 @@
     {
       "id": "visionmpv",
       "name": "视界 MPV",
+      "alias": "本地 / NAS 播放器",
       "category": "影音",
       "summary": "杜比视界播放器：海报墙片库、蓝光原盘、HDR 与全景声。",
       "repo": "sunweike/VisionMPV",
@@ -349,6 +369,7 @@
     {
       "id": "moviepilot",
       "name": "MoviePilot TV",
+      "alias": "MoviePilot",
       "category": "影音",
       "summary": "MoviePilot 的 Apple TV 客户端。",
       "repo": "CHANTXU64/MoviePilot-TV",
@@ -363,6 +384,7 @@
     {
       "id": "vela",
       "name": "Vela",
+      "alias": "Jellyfin / Plex / Emby",
       "category": "影音",
       "summary": "可换皮肤的媒体客户端，支持 Jellyfin、Emby、Plex，原画播放 4K。",
       "repo": "braedonsaunders/vela",
@@ -377,6 +399,7 @@
     {
       "id": "bluebox",
       "name": "Bluebox",
+      "alias": "Stremio",
       "category": "影音",
       "summary": "影视应用，支持 Stremio 扩展、Jellyfin、Emby、Plex。",
       "repo": "BCYAYAY14/bluebox",
@@ -391,6 +414,7 @@
     {
       "id": "anitv",
       "name": "AniTV",
+      "alias": "Bangumi 番组计划",
       "category": "影音",
       "summary": "Bangumi（番组计划）Apple TV 客户端。",
       "repo": "moyuwangP/AniTV",
@@ -405,6 +429,7 @@
     {
       "id": "kazumitv",
       "name": "KazumiTV",
+      "alias": "番剧",
       "category": "影音",
       "summary": "番剧采集应用 Kazumi 的 Apple TV 移植版。",
       "repo": "Azor287/KazumiTV",
@@ -418,6 +443,7 @@
     {
       "id": "anibox",
       "name": "AniBox TV",
+      "alias": "飞牛影视",
       "category": "影音",
       "summary": "飞牛影视（fnOS）客户端的 Apple TV 移植。",
       "repo": "Pupildan/AniBox-tvOS",
@@ -431,6 +457,7 @@
     {
       "id": "telly",
       "name": "Telly",
+      "alias": "BBC / ITV",
       "category": "影音",
       "summary": "英国电视直播：BBC、ITV、Channel 4、Channel 5。",
       "repo": "usefulappmaker/Telly-public",
@@ -445,6 +472,7 @@
     {
       "id": "doutv",
       "name": "DouTV",
+      "alias": "抖音",
       "category": "影音",
       "summary": "抖音 Apple TV 第三方客户端：短视频和直播。",
       "repo": "s949492225/DouTV",
@@ -459,6 +487,7 @@
     {
       "id": "anglelive",
       "name": "AngelLive",
+      "alias": "直播聚合",
       "category": "直播",
       "summary": "聚合多个直播平台的 Apple TV 客户端（优化版）。",
       "repo": "WillRao/AngleLive-mod",
@@ -473,6 +502,7 @@
     {
       "id": "m3utv",
       "name": "M3U TV",
+      "alias": "IPTV",
       "category": "直播",
       "summary": "IPTV 播放器，配合 M3U Editor 使用。",
       "repo": "m3ue/m3u-tv",
@@ -487,6 +517,7 @@
     {
       "id": "giptv",
       "name": "G 电视",
+      "alias": "IPTV",
       "category": "直播",
       "summary": "IPTV 播放器，支持 M3U / TXT 订阅和直播流。",
       "repo": "guitengyue/GIPTV",
@@ -499,6 +530,7 @@
     {
       "id": "enji",
       "name": "Enji",
+      "alias": "网易云音乐",
       "category": "音乐",
       "summary": "网易云音乐第三方客户端，本地歌曲也能自动配歌词和封面。",
       "repo": "MCDFsteve/Enji",
@@ -513,6 +545,7 @@
     {
       "id": "cloudnow",
       "name": "CloudNow",
+      "alias": "GeForce NOW",
       "category": "游戏",
       "summary": "GeForce NOW 云游戏原生 Apple TV 客户端。",
       "repo": "owenselles/CloudNow",
@@ -527,6 +560,7 @@
     {
       "id": "soh",
       "name": "Ship of Harkinian",
+      "alias": "塞尔达：时之笛",
       "category": "游戏",
       "summary": "《塞尔达传说：时之笛》PC 移植版的 Apple TV 版本。",
       "repo": "linkzenic/Shipwright-Ports",
@@ -540,6 +574,7 @@
     {
       "id": "2ship",
       "name": "2 Ship 2 Harkinian",
+      "alias": "塞尔达：姆吉拉的假面",
       "category": "游戏",
       "summary": "《塞尔达传说：姆吉拉的假面》移植版的 Apple TV 版本。",
       "repo": "linkzenic/2ship2harkinian-Ports",
@@ -554,6 +589,7 @@
     {
       "id": "d2r",
       "name": "D2R Mobile",
+      "alias": "暗黑破坏神 2",
       "category": "游戏",
       "summary": "《暗黑破坏神 II：狱火重生》移动端移植的 Apple TV 构建。",
       "repo": "jiayx/d2r-mobile-build",
@@ -567,6 +603,7 @@
     {
       "id": "orbrisa",
       "name": "Orbrisa",
+      "alias": "浏览器",
       "category": "工具",
       "summary": "Apple TV 网页浏览器：多标签、真实光标，视频用系统播放器播放。",
       "repo": "fdm96/Orbrisa",
@@ -580,6 +617,7 @@
     {
       "id": "apparition",
       "name": "Apparition",
+      "alias": "签名工具",
       "category": "工具",
       "summary": "在设备本机上签名、安装和续签应用（免费 Apple ID）。",
       "repo": "illixion/Apparition",
