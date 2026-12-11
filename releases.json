@@ -184,6 +184,14 @@
    "url": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4tvOS-2022.5-250.ipa",
    "version": "2022.5"
   },
+  "marcomovie": {
+   "fileName": "MarcoMovie-0.2.0-tvos-appletv-unsigned.ipa",
+   "prerelease": false,
+   "published": "2026-12-03T02:22:59Z",
+   "size": 4878421,
+   "url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.0/MarcoMovie-0.2.0-tvos-appletv-unsigned.ipa",
+   "version": "0.2.0"
+  },
   "mikutv": {
    "fileName": "MikuTV-tvOS.ipa",
    "prerelease": false,
@@ -353,5 +361,5 @@
    "version": "2.0.0-beta.278"
   }
  },
- "generated": "2026-12-11T10:58:49Z"
+ "generated": "2026-12-11T11:22:30Z"
 }
