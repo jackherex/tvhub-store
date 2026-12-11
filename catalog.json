@@ -628,6 +628,20 @@
       "licenseFile": "https://github.com/illixion/Apparition/blob/main/LICENSE",
       "note": "",
       "icon": "icons/apparition.png"
+    },
+    {
+      "id": "thlredlook",
+      "name": "THLRedLook",
+      "alias": "红果短剧",
+      "category": "影音",
+      "summary": "红果短剧第三方客户端，在 Apple TV 上看短剧，不需要自己搭服务器。",
+      "repo": "never88gone/THLRedGuo",
+      "asset": "^THLRedLook-[\\d.]+-tvos-unsigned\\.ipa$",
+      "prerelease": false,
+      "license": "未注明",
+      "openSource": false,
+      "note": "非官方客户端；仓库没有注明开源许可。",
+      "icon": "icons/thlredlook.png"
     }
   ]
 }
