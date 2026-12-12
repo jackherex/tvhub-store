@@ -154,13 +154,13 @@
    "version": "0.11.3-alpha.1"
   },
   "doutv": {
-   "fileName": "DouTV-0.3.4-unsigned.ipa",
+   "fileName": "DouTV-0.3.6-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-11T12:07:55Z",
-   "sha256": "7579f90e6e33c14bb33756cb8cd2a31bf879231437f2c3bea48e4fc057876381",
-   "size": 3920710,
-   "url": "https://github.com/s949492225/DouTV/releases/download/v0.3.4/DouTV-0.3.4-unsigned.ipa",
-   "version": "0.3.4"
+   "published": "2026-12-11T23:29:42Z",
+   "sha256": "d757b45af2b03f1a2f560c490daa9d8cd33f15ce13bf6c499a8cc6de1e589032",
+   "size": 4101246,
+   "url": "https://github.com/s949492225/DouTV/releases/download/v0.3.6/DouTV-0.3.6-unsigned.ipa",
+   "version": "0.3.6"
   },
   "enji": {
    "fileName": "Enji-0.6.0-tvos.ipa",
@@ -181,13 +181,13 @@
    "version": "2.4.0"
   },
   "fogplay": {
-   "fileName": "FogPlayTV-v7.3-unsigned.ipa",
+   "fileName": "FogPlayTV-v7.4-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-11T02:41:13Z",
-   "sha256": "d2b389dc4bb4361ed7b70544cca75e2ffcb1598861de5e92d505e995138f6935",
-   "size": 6128364,
-   "url": "https://github.com/Vladekbrov/fogplay-tvos/releases/download/v7.3/FogPlayTV-v7.3-unsigned.ipa",
-   "version": "7.3"
+   "published": "2026-12-11T15:10:10Z",
+   "sha256": "4b9232d8d95c7e86b4d2c9c8cf660ed05022c12169228ef24902db2c9ee69460",
+   "size": 6128766,
+   "url": "https://github.com/Vladekbrov/fogplay-tvos/releases/download/v7.4/FogPlayTV-v7.4-unsigned.ipa",
+   "version": "7.4"
   },
   "giptv": {
    "fileName": "GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
@@ -381,20 +381,20 @@
   "plexflix": {
    "fileName": "PlexFlix-AppleTV.ipa",
    "prerelease": false,
-   "published": "2026-12-11T13:17:07Z",
-   "sha256": "98fd6dc3e853e2e6740225efea1c09c14ad7027010d0239861b56bc17ebfd7a6",
-   "size": 6480756,
+   "published": "2026-12-12T01:00:48Z",
+   "sha256": "6a57c6b85b69893565b5a7ecf48f308e938cfe0793c8332bea8b95bb03b04e67",
+   "size": 6497466,
    "url": "https://github.com/furyfunky/plexflix-tvos/releases/download/latest/PlexFlix-AppleTV.ipa",
    "version": "latest"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-11T09:13:15Z",
-   "sha256": "d15189b5bcc284315c3e8cbd59396f2f6597420c7c82aae74100bb15b73061dc",
-   "size": 77773267,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/076.13/Plozz-tvos-unsigned.ipa",
-   "version": "076.13"
+   "published": "2026-12-11T23:20:14Z",
+   "sha256": "4a06ba54d1a9be1c19bb0b75f2298bde294009aa479cddca47e041d413dc3249",
+   "size": 77776101,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/077.0/Plozz-tvos-unsigned.ipa",
+   "version": "077.0"
   },
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
@@ -433,13 +433,13 @@
    "version": "2.22.7"
   },
   "soh": {
-   "fileName": "Ship-of-Harkinian-9.3.2-ports.1-tvOS-unsigned.ipa",
+   "fileName": "Ship-of-Harkinian-9.3.2-ports.2-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-07T06:43:04Z",
-   "sha256": "dacbf9ad9f9f49650752cba6687a41cb863c77ddb531d26bb62ab289514e0f40",
-   "size": 38936266,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.1/Ship-of-Harkinian-9.3.2-ports.1-tvOS-unsigned.ipa",
-   "version": "9.3.2-ports.1"
+   "published": "2026-12-11T22:12:37Z",
+   "sha256": "4af97cd13e8aab2b5c2df07d3f94552cbe1ab15239a6a2848f6a2a1083eff94f",
+   "size": 40085963,
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.2/Ship-of-Harkinian-9.3.2-ports.2-tvOS-unsigned.ipa",
+   "version": "9.3.2-ports.2"
   },
   "sonido": {
    "fileName": "Sonido-0.1.0-tvOS.ipa",
@@ -532,13 +532,13 @@
    "version": "2.3.0"
   },
   "vela": {
-   "fileName": "Vela-0.3.3-tvos.ipa",
+   "fileName": "Vela-0.3.4-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-11T00:41:33Z",
-   "sha256": "2f829abdda533e892137ac10f5aac24f77d08bbf69e4291e49f926488d7444ff",
-   "size": 51569674,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.3/Vela-0.3.3-tvos.ipa",
-   "version": "0.3.3"
+   "published": "2026-12-12T01:36:29Z",
+   "sha256": "5f6de9c6ea980ea7ce2b3dccb966f53efe1cb7976754a0a7927cf8070a14bbb7",
+   "size": 51601786,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.4/Vela-0.3.4-tvos.ipa",
+   "version": "0.3.4"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -586,5 +586,5 @@
    "version": "1.0.0"
   }
  },
- "generated": "2026-12-11T13:37:23Z"
+ "generated": "2026-12-12T02:29:21Z"
 }
