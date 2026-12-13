@@ -190,13 +190,13 @@
    "version": "0.11.3-alpha.1"
   },
   "doutv": {
-   "fileName": "DouTV-0.4.12-unsigned.ipa",
+   "fileName": "DouTV-0.4.14-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-13T06:48:30Z",
-   "sha256": "93fe641becdcd429003f41412ed2e8f14f56fe5f9a9758c72fb036a1979801f0",
-   "size": 4145928,
-   "url": "https://github.com/s949492225/DouTV/releases/download/v0.4.12/DouTV-0.4.12-unsigned.ipa",
-   "version": "0.4.12"
+   "published": "2026-12-13T09:21:49Z",
+   "sha256": "aea7df926e8afb224f458db369460abc75b0064e6a9332e0ac79eca3d52714d3",
+   "size": 4147976,
+   "url": "https://github.com/s949492225/DouTV/releases/download/v0.4.14/DouTV-0.4.14-unsigned.ipa",
+   "version": "0.4.14"
   },
   "enji": {
    "fileName": "Enji-0.6.0-tvos.ipa",
@@ -415,13 +415,13 @@
    "version": "1.3.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.0.0-tvos-arm64-e2e7046c51.ipa",
+   "fileName": "openplayx-1.0.2-tvos-arm64-738a02fe6f.ipa",
    "prerelease": false,
-   "published": "2026-12-10T14:48:30Z",
-   "sha256": "866fc20d78b3417a807b1eabc7ff9a77859dfbdaeeca26e653eb76432d5e1acc",
-   "size": 142278611,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.0/openplayx-1.0.0-tvos-arm64-e2e7046c51.ipa",
-   "version": "1.0.0"
+   "published": "2026-12-13T21:23:57Z",
+   "sha256": "667ca0620390ea417cfffe5d8b4ae6aa842d820b4eba409861dd35cd471cb759",
+   "size": 57568924,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.2/openplayx-1.0.2-tvos-arm64-738a02fe6f.ipa",
+   "version": "1.0.2"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -461,12 +461,12 @@
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
-   "prerelease": false,
-   "published": "2026-12-11T23:20:14Z",
-   "sha256": "4a06ba54d1a9be1c19bb0b75f2298bde294009aa479cddca47e041d413dc3249",
-   "size": 77776101,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/077.0/Plozz-tvos-unsigned.ipa",
-   "version": "077.0"
+   "prerelease": true,
+   "published": "2026-12-13T18:46:22Z",
+   "sha256": "76c9ec6b5d56ccbd800bbd3bf24b130187b63e9ed366cadd00ecd74473a4c10c",
+   "size": 78135911,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/078.1/Plozz-tvos-unsigned.ipa",
+   "version": "078.1"
   },
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
@@ -497,11 +497,11 @@
   "rivulet": {
    "fileName": "Rivulet.ipa",
    "prerelease": false,
-   "published": "2026-12-04T05:17:04Z",
-   "sha256": "16d29f2faba08fd1a1b5fb21dfe9224e908c09bc6bce3888fbbd083abe374ce5",
-   "size": 61496878,
-   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.1-139/Rivulet.ipa",
-   "version": "1.4.1-139"
+   "published": "2026-12-13T21:15:51Z",
+   "sha256": "432b46832e805d6d682061350daf751ba97c8e5ee61638ad3c01a6c2829d0752",
+   "size": 61572862,
+   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.1-141/Rivulet.ipa",
+   "version": "1.4.1-141"
   },
   "seanime": {
    "fileName": "seanime-tenji-tv-v0.4.0-24-20261031-cc29022.ipa",
@@ -513,13 +513,13 @@
    "version": "0.4.0-24.24-20261031-cc29022"
   },
   "smarttube": {
-   "fileName": "SmartTube-5.9.ipa",
+   "fileName": "SmartTube-6.0.ipa",
    "prerelease": false,
-   "published": "2026-12-11T01:53:07Z",
-   "sha256": "d87068f7a95295e6a54255d5f1ebfd859b39b78f09448c6957d3680a5d9e2cad",
-   "size": 3246679,
-   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v5.9/SmartTube-5.9.ipa",
-   "version": "5.9"
+   "published": "2026-12-13T20:56:46Z",
+   "sha256": "66df99b4b49092759c08a5fa9fa90aed2fd7299d127826de3865eeba814ef0cf",
+   "size": 2789188,
+   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v6.0/SmartTube-6.0.ipa",
+   "version": "6.0"
   },
   "sofabrowse": {
    "fileName": "tvOSofaBrowse-2.22.11-unsigned.ipa",
@@ -675,13 +675,13 @@
    "version": "1.0.0"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.38.21-b23-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.38.22-b24-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-11T11:57:49Z",
-   "sha256": "d6536350f1c26ed4d3a606ab0db494f596446460580b10365115d2d5e76df6d7",
-   "size": 40730902,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.21/VisionMPV-tvOS-arm64-v1.38.21-b23-unsigned.ipa",
-   "version": "1.38.21"
+   "published": "2026-12-13T12:17:10Z",
+   "sha256": "9966975319d79546902268074822a289dfee5b1596af24555663e0f36bb831ff",
+   "size": 41183480,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.22/VisionMPV-tvOS-arm64-v1.38.22-b24-unsigned.ipa",
+   "version": "1.38.22"
   },
   "vortx": {
    "fileName": "VortX-tvOS-v0.5.8-beta.1-ci.ipa",
@@ -729,5 +729,5 @@
    "version": "1.0.0"
   }
  },
- "generated": "2026-12-13T07:34:32Z"
+ "generated": "2026-12-13T23:48:16Z"
 }
