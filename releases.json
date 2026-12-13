@@ -190,13 +190,13 @@
    "version": "0.11.3-alpha.1"
   },
   "doutv": {
-   "fileName": "DouTV-0.4.7-unsigned.ipa",
+   "fileName": "DouTV-0.4.12-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-12T16:05:33Z",
-   "sha256": "965863ffd3a3ee38eb904bb60aafef8982eed85ada35a58ebbbf9595447ade8c",
-   "size": 4050289,
-   "url": "https://github.com/s949492225/DouTV/releases/download/v0.4.7/DouTV-0.4.7-unsigned.ipa",
-   "version": "0.4.7"
+   "published": "2026-12-13T06:48:30Z",
+   "sha256": "93fe641becdcd429003f41412ed2e8f14f56fe5f9a9758c72fb036a1979801f0",
+   "size": 4145928,
+   "url": "https://github.com/s949492225/DouTV/releases/download/v0.4.12/DouTV-0.4.12-unsigned.ipa",
+   "version": "0.4.12"
   },
   "enji": {
    "fileName": "Enji-0.6.0-tvos.ipa",
@@ -325,13 +325,13 @@
    "version": "2022.5"
   },
   "marcomovie": {
-   "fileName": "MarcoMovie-0.2.0-tvos-appletv-unsigned.ipa",
+   "fileName": "MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-03T02:22:59Z",
-   "sha256": "82f8d74a90c95f803553644f432b026f50e606d1818a7d3d4868ceafe98433af",
-   "size": 4878421,
-   "url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.0/MarcoMovie-0.2.0-tvos-appletv-unsigned.ipa",
-   "version": "0.2.0"
+   "published": "2026-12-13T01:34:49Z",
+   "sha256": "941250f67018166e9e2232da29073a0538a3ab551fa292f2d4637ab792c4abeb",
+   "size": 4901180,
+   "url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa",
+   "version": "0.2.1"
   },
   "mikutv": {
    "fileName": "MikuTV-tvOS.ipa",
@@ -379,13 +379,13 @@
    "version": "1.2.5"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.6.0-tvos.ipa",
+   "fileName": "Noonix-TV-1.6.1-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-12T04:21:54Z",
-   "sha256": "7c1d9b4c717850456a10dc91509cd3164e414f19cf444dd819ff989a98c4f9df",
-   "size": 27170792,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.0/Noonix-TV-1.6.0-tvos.ipa",
-   "version": "1.6.0"
+   "published": "2026-12-13T06:55:32Z",
+   "sha256": "a183a918dbe95c86a96806d6d0747d5110a8b8acbce1fd3eb782e7caa11546ce",
+   "size": 27175760,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.1/Noonix-TV-1.6.1-tvos.ipa",
+   "version": "1.6.1"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.5.8-unsigned-release.ipa",
@@ -461,7 +461,7 @@
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
-   "prerelease": true,
+   "prerelease": false,
    "published": "2026-12-11T23:20:14Z",
    "sha256": "4a06ba54d1a9be1c19bb0b75f2298bde294009aa479cddca47e041d413dc3249",
    "size": 77776101,
@@ -531,13 +531,13 @@
    "version": "2.22.11"
   },
   "soh": {
-   "fileName": "Ship-of-Harkinian-9.3.2-ports.2-tvOS-unsigned.ipa",
+   "fileName": "Ship-of-Harkinian-9.3.2-ports.3-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-11T22:12:37Z",
-   "sha256": "4af97cd13e8aab2b5c2df07d3f94552cbe1ab15239a6a2848f6a2a1083eff94f",
-   "size": 40085963,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.2/Ship-of-Harkinian-9.3.2-ports.2-tvOS-unsigned.ipa",
-   "version": "9.3.2-ports.2"
+   "published": "2026-12-13T06:14:49Z",
+   "sha256": "5eb014d7fb5f6af8d83aa7eb5e37fc9107765ea381a178b462459edb40d60af7",
+   "size": 40083773,
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.3/Ship-of-Harkinian-9.3.2-ports.3-tvOS-unsigned.ipa",
+   "version": "9.3.2-ports.3"
   },
   "sonido": {
    "fileName": "Sonido-0.1.0-tvOS.ipa",
@@ -605,9 +605,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-12T07:10:19Z",
-   "sha256": "8df569707a7d80f7bcb275785b7baec44d36d3ec9342f83b8183fa0c831dbf93",
-   "size": 17876582,
+   "published": "2026-12-13T05:47:48Z",
+   "sha256": "137f4d3e6af89a08d7a2303d78b73d27cd397275f64ea1c5363f960e78ed8141",
+   "size": 17877991,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -684,13 +684,13 @@
    "version": "1.38.21"
   },
   "vortx": {
-   "fileName": "VortX-tvOS-v0.5.7-ci.ipa",
+   "fileName": "VortX-tvOS-v0.5.8-beta.1-ci.ipa",
    "prerelease": false,
-   "published": "2026-11-17T04:35:01Z",
-   "sha256": "a72d1b2d2c81d70b9ec19b307c48da388f12a2b547b9c7d2103acfdf4f2e2408",
-   "size": 65110700,
-   "url": "https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-tvOS-v0.5.7-ci.ipa",
-   "version": "0.5.7"
+   "published": "2026-12-12T18:47:24Z",
+   "sha256": "fc876150d9621756b01c02c4c3762e08d0ba3a456dab1ce40c47bf2149530684",
+   "size": 65992071,
+   "url": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-tvOS-v0.5.8-beta.1-ci.ipa",
+   "version": "0.5.8-beta.1"
   },
   "wittymedia": {
    "fileName": "wittymediaclient-0.7.0-tvos.ipa",
@@ -729,5 +729,5 @@
    "version": "1.0.0"
   }
  },
- "generated": "2026-12-12T18:11:58Z"
+ "generated": "2026-12-13T07:34:32Z"
 }
