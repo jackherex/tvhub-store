@@ -1,13 +1,13 @@
 {
  "apps": {
   "2ship": {
-   "fileName": "2Ship-tvOS-v5.0.1.ports.5-unsigned.ipa",
+   "fileName": "2Ship-tvOS-v5.0.1.ports.6-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-11-26T20:28:42Z",
-   "sha256": "0844d65c1a34399d7020d4653fb6b68a5ae1f7314dc6413ca5aa8920e8369b74",
-   "size": 17864263,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.5/2Ship-tvOS-v5.0.1.ports.5-unsigned.ipa",
-   "version": "5.0.1.ports.5"
+   "published": "2026-12-14T19:43:14Z",
+   "sha256": "66d66a7395b8cad372a2332dbfe240579c88607fa53e056ba55f3c3426a5ecac",
+   "size": 17883269,
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.6.1/2Ship-tvOS-v5.0.1.ports.6-unsigned.ipa",
+   "version": "5.0.1.ports.6.1"
   },
   "accessibleiptv": {
    "fileName": "AccessibleIPTV-0.8.14-tvOS.ipa",
@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-fbd3e76.ipa",
+   "fileName": "Aether-tvos-unsigned-ff98709.ipa",
    "prerelease": true,
-   "published": "2026-12-10T18:43:39Z",
-   "sha256": "4df594f34a19585f479392b89b4fac37edfa0eecb3c5a6e0978f840259621154",
-   "size": 1794200,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.3-beta.29/Aether-tvos-unsigned-fbd3e76.ipa",
-   "version": "0.2.3-beta.29"
+   "published": "2026-12-14T18:11:59Z",
+   "sha256": "37ab631a714beb2be30e0470d89d2bc1dfa432853a2c752c1752d86bfa5bf8cc",
+   "size": 2445082,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.3-beta.30/Aether-tvos-unsigned-ff98709.ipa",
+   "version": "0.2.3-beta.30"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -46,13 +46,13 @@
    "version": "2026.09.27"
   },
   "aiostreams": {
-   "fileName": "aiostreams-v1.4.3.ipa",
+   "fileName": "aiostreams-v1.4.4.ipa",
    "prerelease": false,
-   "published": "2026-12-10T22:58:14Z",
-   "sha256": "b320c33b9da6cc019136ad783c0b3698d14f4781abb4e41618888265953099ae",
-   "size": 25557361,
-   "url": "https://github.com/mickey2266/AIOStreamsTVOS/releases/download/v1.4.3/aiostreams-v1.4.3.ipa",
-   "version": "1.4.3"
+   "published": "2026-12-14T21:36:39Z",
+   "sha256": "facd31974dcf7f6c4946057897aff9c8bec73d65df4e130cbfa069315c7cab6c",
+   "size": 25832349,
+   "url": "https://github.com/mickey2266/AIOStreamsTVOS/releases/download/v1.4.4/aiostreams-v1.4.4.ipa",
+   "version": "1.4.4"
   },
   "analoq": {
    "fileName": "analoq-tvOS-unsigned-v1.0.1.ipa",
@@ -228,11 +228,11 @@
   "cliamp": {
    "fileName": "CliampTV.ipa",
    "prerelease": false,
-   "published": "2026-12-13T22:34:49Z",
-   "sha256": "b3aeb88b2f6ae622ac7e44c7b321c5f9008f6523bb4f383a8a8b371b791b08f2",
-   "size": 2821393,
-   "url": "https://github.com/Piggy90/cliamp-tvos/releases/download/v0.1.22/CliampTV.ipa",
-   "version": "0.1.22"
+   "published": "2026-12-15T00:27:47Z",
+   "sha256": "97ea18f75b05c3c4ae5f99cb07a7516a579ac9f57db7064f7285a6dfc8526e5f",
+   "size": 2878759,
+   "url": "https://github.com/Piggy90/cliamp-tvos/releases/download/v0.1.23/CliampTV.ipa",
+   "version": "0.1.23"
   },
   "cloudnow": {
    "fileName": "CloudNow.ipa",
@@ -280,22 +280,22 @@
    "version": "0.17.0"
   },
   "doutv": {
-   "fileName": "DouTV-0.4.16-unsigned.ipa",
+   "fileName": "DouTV-0.4.21-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T04:18:22Z",
-   "sha256": "f52e7ffbea9b429e85fade5a1a39bc8a521cd40f09219c405661665c272bf125",
-   "size": 4084698,
-   "url": "https://github.com/s949492225/DouTV/releases/download/v0.4.16/DouTV-0.4.16-unsigned.ipa",
-   "version": "0.4.16"
+   "published": "2026-12-15T06:24:50Z",
+   "sha256": "f6550ee71348966615793cf845a76979eb173779fe5d2fb89f8a8ed1ddb06152",
+   "size": 4125608,
+   "url": "https://github.com/s949492225/DouTV/releases/download/v0.4.21/DouTV-0.4.21-unsigned.ipa",
+   "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.6.0-tvos.ipa",
+   "fileName": "Enji-0.7.1-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-10T04:42:24Z",
-   "sha256": "16a10a412fa1bcb4a0d4a6a8b36c8e9b0c08d0cbeea62373fcd1dc8422e09191",
-   "size": 9393611,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-tvos.ipa",
-   "version": "0.6.0"
+   "published": "2026-12-15T09:09:40Z",
+   "sha256": "66b62f870972b5e58ffbe6d7b3289c5133dcc3bc5acf43d7a9a6b4597c37955c",
+   "size": 9433534,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.1/Enji-0.7.1-tvos.ipa",
+   "version": "0.7.1"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -433,13 +433,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.9.98-152-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.9.99-153-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T10:42:24Z",
-   "sha256": "588c510063ba752186bcee2919390be2637b751fc84ffeff301b5c4d2ee92128",
-   "size": 20180511,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.98/InputStreamPlayer-tvOS-0.9.98-152-unsigned.ipa",
-   "version": "0.9.98"
+   "published": "2026-12-15T09:46:34Z",
+   "sha256": "25e49d27ad4fe60da52aece69c22d7e7ea5e14d26e94aebd13e2c6430aea0c25",
+   "size": 20187335,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.99/InputStreamPlayer-tvOS-0.9.99-153-unsigned.ipa",
+   "version": "0.9.99"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -525,11 +525,11 @@
   "lineup": {
    "fileName": "Lineup-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T05:03:25Z",
-   "sha256": "646be4fbef214f4ac44869c1b0322716439ef79b3f78db2c9b92ade55e659b4e",
-   "size": 53406589,
-   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-49214612996-1/Lineup-tvOS-unsigned.ipa",
-   "version": "49214612996-1"
+   "published": "2026-12-15T09:02:01Z",
+   "sha256": "ca4bc50ddc5479ef0b0f091f419977470a70637613b45a141019634070647b0c",
+   "size": 53464658,
+   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-49498909654-2/Lineup-tvOS-unsigned.ipa",
+   "version": "49498909654-2"
   },
   "loge": {
    "fileName": "loge-tvOS.ipa",
@@ -552,9 +552,9 @@
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T08:52:04Z",
-   "sha256": "475ebb827b776eae2153bbee10510ac1621d6a168c2d5252ddcca2f9f2aaa947",
-   "size": 36331075,
+   "published": "2026-12-14T23:39:30Z",
+   "sha256": "1c7de6c62af3c25881a4b411be22b02a6cec344772ff1da3a49e8a54652b44fa",
+   "size": 36544696,
    "url": "https://github.com/PratoxxM/Luna/releases/download/latest/Luna-unsigned.ipa",
    "version": "latest"
   },
@@ -606,11 +606,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-14T02:29:47Z",
-   "sha256": "ea7ca1236f54561297ebeead3176bad038427e3856d9ac46fdc02f93dfa3c5c8",
-   "size": 21986355,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.38/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.38"
+   "published": "2026-12-15T07:46:14Z",
+   "sha256": "e0557a97bf48ca42aed3c728c29b898b1da11ac4894edf39884085ca7a8f77b0",
+   "size": 21898201,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.43/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.43"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -676,13 +676,13 @@
    "version": "3.1.1"
   },
   "moonlight": {
-   "fileName": "Moonlight-tvOS-v9.0.2-vibe.12.ipa",
+   "fileName": "Moonlight-tvOS-v9.0.2-vibe.14.ipa",
    "prerelease": false,
-   "published": "2026-12-07T13:32:03Z",
-   "sha256": "74ca49b4ea851d1f340df4ee994e80d8ba3963fbe600baa421a90724a5df9b03",
-   "size": 12623915,
-   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.12/Moonlight-tvOS-v9.0.2-vibe.12.ipa",
-   "version": "9.0.2-vibe.12"
+   "published": "2026-12-14T23:55:52Z",
+   "sha256": "c7071b69eab193ad07f75e2265b6907e537d48d10b2a864e363361d789000ab0",
+   "size": 12624852,
+   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.14/Moonlight-tvOS-v9.0.2-vibe.14.ipa",
+   "version": "9.0.2-vibe.14"
   },
   "moviepilot": {
    "fileName": "MoviePilot-TV-unsigned.ipa",
@@ -750,11 +750,11 @@
   "nuviotv": {
    "fileName": "NuvioTV.ipa",
    "prerelease": false,
-   "published": "2026-12-11T22:15:06Z",
-   "sha256": "5685c731a0f84816856b1613a6d54e5017a602712f794343aa28a3310acf8e3a",
-   "size": 44034351,
-   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.28/NuvioTV.ipa",
-   "version": "0.3.0-beta.28"
+   "published": "2026-12-15T06:14:18Z",
+   "sha256": "06899cc09b75c18ef4897dc2cbd10da3dc0dd8cc1a287cd543125ea9104b4ddf",
+   "size": 44144375,
+   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.29/NuvioTV.ipa",
+   "version": "0.3.0-beta.29"
   },
   "nuviovatax": {
    "fileName": "Nuvio-1.0.77-tvOS-unsigned.ipa",
@@ -831,20 +831,20 @@
   "plezy": {
    "fileName": "plezy-tvos.ipa",
    "prerelease": true,
-   "published": "2026-12-12T11:40:58Z",
-   "sha256": "a8b085e18f5dda9dc85a66c00719a47955a820ffc42145719921a553d09cfa40",
-   "size": 64517758,
-   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.8/plezy-tvos.ipa",
-   "version": "3.0.0-beta.8"
+   "published": "2026-12-14T22:03:01Z",
+   "sha256": "3121eafdfd066526bb4f921444fae056af1e0c112e2f77993b3c4ce5f4377ce3",
+   "size": 64543202,
+   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.9/plezy-tvos.ipa",
+   "version": "3.0.0-beta.9"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
-   "prerelease": false,
-   "published": "2026-12-13T18:46:22Z",
-   "sha256": "76c9ec6b5d56ccbd800bbd3bf24b130187b63e9ed366cadd00ecd74473a4c10c",
-   "size": 78135911,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/078.1/Plozz-tvos-unsigned.ipa",
-   "version": "078.1"
+   "prerelease": true,
+   "published": "2026-12-14T22:33:17Z",
+   "sha256": "627f9b8142d63adade51ee95e00bff0669811d5a6b3b660944653351f0698998",
+   "size": 78530895,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/078.2/Plozz-tvos-unsigned.ipa",
+   "version": "078.2"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -858,20 +858,20 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-14T07:03:07Z",
-   "sha256": "5b8fd3fbc9cc110525e56eb594afeeb4271e231e0bc0f0724e10f5ccd952cdcd",
-   "size": 720291465,
+   "published": "2026-12-15T08:05:43Z",
+   "sha256": "45d4cc92ef12c4088ebac924e59cf2f5c495b9f64d1f9da872b5db22394e1f65",
+   "size": 725015267,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
   "reacttube": {
    "fileName": "reacttube-tvos-no-siri.ipa",
    "prerelease": false,
-   "published": "2026-12-05T02:39:41Z",
-   "sha256": "2008637db898d9f252ad3f9984f44aacb47c30cb30497c110bc7c4d31e42c098",
-   "size": 49761693,
-   "url": "https://github.com/Duell10111/ReactTube/releases/download/v0.5.0/reacttube-tvos-no-siri.ipa",
-   "version": "0.5.0"
+   "published": "2026-12-15T01:34:00Z",
+   "sha256": "05f59d6ae6750ca1b438a5b347c727ff5b2f3cc65585df7827feb98a072886bf",
+   "size": 50784155,
+   "url": "https://github.com/Duell10111/ReactTube/releases/download/v0.6.0/reacttube-tvos-no-siri.ipa",
+   "version": "0.6.0"
   },
   "reeltv": {
    "fileName": "ReelTV.ipa",
@@ -1080,13 +1080,13 @@
    "version": "1.0.0"
   },
   "tigerest": {
-   "fileName": "TigerestTheater-3.3.2-tvos.ipa",
+   "fileName": "TigerestTheater-3.3.4-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-10T13:05:15Z",
-   "sha256": "2bb8b9db3fb3f7dd5e0dc1e78584b9fe7bc9feeb784778827a94f7d08cfda640",
-   "size": 42382541,
-   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.2/TigerestTheater-3.3.2-tvos.ipa",
-   "version": "3.3.2"
+   "published": "2026-12-14T19:22:58Z",
+   "sha256": "a1d3e46dc8ab8d10803c75f2dfe7c33a829829bf561acf723db7f16a98b0d80d",
+   "size": 42391461,
+   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.4/TigerestTheater-3.3.4-tvos.ipa",
+   "version": "3.3.4"
   },
   "tortuga": {
    "fileName": "tortuga-tvos.ipa",
@@ -1161,13 +1161,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.6-tvos.ipa",
+   "fileName": "Vela-0.3.8-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-14T08:47:00Z",
-   "sha256": "5ef1c68450da4a737e50c23867bb59570e9548c96a16c9fe0b36a1f33ecf7183",
-   "size": 51731903,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.6/Vela-0.3.6-tvos.ipa",
-   "version": "0.3.6"
+   "published": "2026-12-15T02:11:52Z",
+   "sha256": "e37fe5bc47a148874b26a9ffbd6d00b861412f5b0958e4848cb160acb828d978",
+   "size": 51817167,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.8/Vela-0.3.8-tvos.ipa",
+   "version": "0.3.8"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1188,13 +1188,13 @@
    "version": "1.0.0-pre.20261208.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.38.23-b25-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.38.24-b26-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T08:53:49Z",
-   "sha256": "1176d3bedddccee29a8fdbb2411e8b078506f4e981168c12a86123ebfd30e9b9",
-   "size": 41492583,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.23/VisionMPV-tvOS-arm64-v1.38.23-b25-unsigned.ipa",
-   "version": "1.38.23"
+   "published": "2026-12-14T18:24:47Z",
+   "sha256": "56b7c223ebfaabbf2cbce791b1d7e0208063748496379a295c58c7fbb7dae846",
+   "size": 42318945,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.24/VisionMPV-tvOS-arm64-v1.38.24-b26-unsigned.ipa",
+   "version": "1.38.24"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1224,13 +1224,13 @@
    "version": "1.5.0"
   },
   "vortx": {
-   "fileName": "VortX-tvOS-v0.5.8-beta.1-ci.ipa",
+   "fileName": "VortX-tvOS-v0.5.8-beta.2-ci.ipa",
    "prerelease": false,
-   "published": "2026-12-12T18:47:24Z",
-   "sha256": "fc876150d9621756b01c02c4c3762e08d0ba3a456dab1ce40c47bf2149530684",
-   "size": 65992071,
-   "url": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-tvOS-v0.5.8-beta.1-ci.ipa",
-   "version": "0.5.8-beta.1"
+   "published": "2026-12-15T09:30:02Z",
+   "sha256": "d10482c926d9337bd4e92b666d55a27ed032cb694694e55f3c9dcdcc07f77dae",
+   "size": 71330357,
+   "url": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-v0.5.8-beta.2-ci.ipa",
+   "version": "0.5.8-beta.2"
   },
   "wittymedia": {
    "fileName": "wittymediaclient-0.7.0-tvos.ipa",
@@ -1244,11 +1244,11 @@
   "wujatv": {
    "fileName": "WujaTV.ipa",
    "prerelease": false,
-   "published": "2026-12-14T11:51:37Z",
-   "sha256": "ae83b035c31884353bd93e5ca3e53b1f0de494040dce4ffc0a6a5bfd011716a4",
-   "size": 20797652,
-   "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.23.0/WujaTV.ipa",
-   "version": "3.23.0"
+   "published": "2026-12-15T01:02:12Z",
+   "sha256": "e1739c3f32dac778bb94a6a95f1747c541ff0ae7696b4cd239896acd2c684d3c",
+   "size": 20879399,
+   "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.24.0/WujaTV.ipa",
+   "version": "3.24.0"
   },
   "yattee": {
    "fileName": "Yattee-2.0.0-tvOS.ipa",
@@ -1287,5 +1287,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-14T14:03:51Z"
+ "generated": "2026-12-15T11:28:27Z"
 }
