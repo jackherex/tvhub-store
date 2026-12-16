@@ -120,9 +120,9 @@
   "auroa": {
    "fileName": "Auroa.v1.3.6.ipa",
    "prerelease": false,
-   "published": "2026-12-11T05:25:48Z",
-   "sha256": "ac6389f05b749f93fae1ddc1a836a5b87492bdfda450f556f385f91b1e69f5f3",
-   "size": 58427291,
+   "published": "2026-12-16T17:36:00Z",
+   "sha256": "b75d7fdff3806bdba3f812a46b5d3502a1f9c07a270b941273fbecbe2a8c4117",
+   "size": 58428916,
    "url": "https://github.com/Dqmbbb/Auroa-releases/releases/download/V1.3.6/Auroa.v1.3.6.ipa",
    "version": "1.3.6"
   },
@@ -893,11 +893,11 @@
   "rivulet": {
    "fileName": "Rivulet.ipa",
    "prerelease": false,
-   "published": "2026-12-16T15:06:18Z",
-   "sha256": "e9e3b970635d82b7f5b82ce3a2c364fde56f99695a51f14556d3d27d3f040cff",
-   "size": 63791523,
-   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.1-145/Rivulet.ipa",
-   "version": "1.4.1-145"
+   "published": "2026-12-16T19:12:07Z",
+   "sha256": "d3ee5459df749a6b749d06a752f20e009998361ab7994abeb99c7b2438ee9e96",
+   "size": 63750651,
+   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.1-146/Rivulet.ipa",
+   "version": "1.4.1-146"
   },
   "roonvis": {
    "fileName": "RoonVis-v0.2.0-unsigned.ipa",
@@ -1161,13 +1161,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.11-tvos.ipa",
+   "fileName": "Vela-0.3.12-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-16T08:31:11Z",
-   "sha256": "99f55e5115d6ebdbd042559a10fa248f348df87133794df1413ebdb2bea3bf7c",
-   "size": 56785174,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.11/Vela-0.3.11-tvos.ipa",
-   "version": "0.3.11"
+   "published": "2026-12-16T19:16:02Z",
+   "sha256": "4e51ff25f19849f8c929cbac3c42c5d33c6dc1a2481e0e0598836b64e309d841",
+   "size": 56793503,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.12/Vela-0.3.12-tvos.ipa",
+   "version": "0.3.12"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1287,5 +1287,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-16T17:14:36Z"
+ "generated": "2026-12-16T23:27:26Z"
 }
