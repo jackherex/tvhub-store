@@ -1,13 +1,13 @@
 {
  "apps": {
   "2ship": {
-   "fileName": "2Ship-tvOS-v5.0.1.ports.6-unsigned.ipa",
+   "fileName": "2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T19:43:14Z",
-   "sha256": "66d66a7395b8cad372a2332dbfe240579c88607fa53e056ba55f3c3426a5ecac",
-   "size": 17883269,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.6.1/2Ship-tvOS-v5.0.1.ports.6-unsigned.ipa",
-   "version": "5.0.1.ports.6.1"
+   "published": "2026-12-16T15:28:06Z",
+   "sha256": "2d451b5f83f737c42844a3e8c70d015b2ad4909fdcb1b545bc84ad745274b82f",
+   "size": 17914123,
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.7/2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
+   "version": "5.0.1.ports.7"
   },
   "accessibleiptv": {
    "fileName": "AccessibleIPTV-0.8.14-tvOS.ipa",
@@ -334,13 +334,13 @@
    "version": "1.5.0"
   },
   "genotv": {
-   "fileName": "GenoTV-v0.4.2-alpha-tvos-unsigned.ipa",
+   "fileName": "GenoTV-v0.4.3-alpha-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-08T08:14:14Z",
-   "sha256": "a163fb7d99b0535fabedf721533bf4085e465fb1affd5cb45abf8d4fc2141ab8",
-   "size": 35228172,
-   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.2-alpha/GenoTV-v0.4.2-alpha-tvos-unsigned.ipa",
-   "version": "0.4.2-alpha"
+   "published": "2026-12-16T12:25:52Z",
+   "sha256": "4e190d6cd5e61198c4c4e41501cb7cf967f001542ea91414b934d5cf7d1d04c9",
+   "size": 35319485,
+   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.3-alpha/GenoTV-v0.4.3-alpha-tvos-unsigned.ipa",
+   "version": "0.4.3-alpha"
   },
   "giptv": {
    "fileName": "GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
@@ -840,11 +840,11 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-14T22:33:17Z",
-   "sha256": "627f9b8142d63adade51ee95e00bff0669811d5a6b3b660944653351f0698998",
-   "size": 78530895,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/078.2/Plozz-tvos-unsigned.ipa",
-   "version": "078.2"
+   "published": "2026-12-16T10:57:14Z",
+   "sha256": "661eaf747a4abc25cdd1b951ec100c20409af4399b478278fdea8e8b4a13c0c6",
+   "size": 78676867,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079/Plozz-tvos-unsigned.ipa",
+   "version": "079"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -858,9 +858,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-16T04:19:19Z",
-   "sha256": "b1a0eb19deabf6e55f1865bb482d24eedfd576802565313f69318047e7a6e47a",
-   "size": 725171867,
+   "published": "2026-12-16T09:34:57Z",
+   "sha256": "b9dd615afa5c1329e61eb895a82b4e0698d21d46e54813f91cbe3a9354d39533",
+   "size": 725189523,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -893,11 +893,11 @@
   "rivulet": {
    "fileName": "Rivulet.ipa",
    "prerelease": false,
-   "published": "2026-12-16T05:24:14Z",
-   "sha256": "9fccdb17f827291472c1cc0e9a725b6157aba0b8a5de86da7e6aff3d1fa39e47",
-   "size": 63756154,
-   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.1-144/Rivulet.ipa",
-   "version": "1.4.1-144"
+   "published": "2026-12-16T15:06:18Z",
+   "sha256": "e9e3b970635d82b7f5b82ce3a2c364fde56f99695a51f14556d3d27d3f040cff",
+   "size": 63791523,
+   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.1-145/Rivulet.ipa",
+   "version": "1.4.1-145"
   },
   "roonvis": {
    "fileName": "RoonVis-v0.2.0-unsigned.ipa",
@@ -1143,13 +1143,13 @@
    "version": "0.5.4"
   },
   "unbound": {
-   "fileName": "Unbound-tvOS-beta3.ipa",
+   "fileName": "Unbound-tvOS-beta4.ipa",
    "prerelease": true,
-   "published": "2026-12-13T06:20:22Z",
-   "sha256": "242179c7229cbb0b1625589d14955a6ee8fc7fcc9443797c5002940c4b4c6656",
-   "size": 46828355,
-   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.3/Unbound-tvOS-beta3.ipa",
-   "version": "0.13.12-beta.3"
+   "published": "2026-12-16T15:29:27Z",
+   "sha256": "76c55c7b5328ceb5f549c30843812fe610efd6e2d4322e90029da1127e61513c",
+   "size": 46832157,
+   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.4/Unbound-tvOS-beta4.ipa",
+   "version": "0.13.12-beta.4"
   },
   "uuremote": {
    "fileName": "UURemoteTV-unsigned.ipa",
@@ -1161,13 +1161,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.10-tvos.ipa",
+   "fileName": "Vela-0.3.11-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-16T05:05:03Z",
-   "sha256": "8dc49ec8b523605925065ae12d4768adc65532b687ff947dfe6a9d84ed35be84",
-   "size": 56720881,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.10/Vela-0.3.10-tvos.ipa",
-   "version": "0.3.10"
+   "published": "2026-12-16T08:31:11Z",
+   "sha256": "99f55e5115d6ebdbd042559a10fa248f348df87133794df1413ebdb2bea3bf7c",
+   "size": 56785174,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.11/Vela-0.3.11-tvos.ipa",
+   "version": "0.3.11"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1188,13 +1188,13 @@
    "version": "1.0.0-pre.20261208.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.38.25-b27-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.38.26-b28-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-15T14:47:59Z",
-   "sha256": "3d942d11702994a04c072e746dd0e0dbf53ef85a7a9abddcb7d51b96de0a5526",
-   "size": 42756315,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.25/VisionMPV-tvOS-arm64-v1.38.25-b27-unsigned.ipa",
-   "version": "1.38.25"
+   "published": "2026-12-16T08:07:46Z",
+   "sha256": "2113b77c8abea0c8d16a21fc1b330fa54e154736f14de52e8d934b66f0517574",
+   "size": 46551037,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.26/VisionMPV-tvOS-arm64-v1.38.26-b28-unsigned.ipa",
+   "version": "1.38.26"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1287,5 +1287,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-16T05:57:35Z"
+ "generated": "2026-12-16T17:14:36Z"
 }
