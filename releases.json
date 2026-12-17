@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-ea81246.ipa",
-   "prerelease": false,
-   "published": "2026-12-17T12:19:26Z",
-   "sha256": "f2538265ae6d5891f7966d3709baffb65645d5e5980399fdf36f93ac52158105",
-   "size": 2444889,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.3/Aether-tvos-unsigned-ea81246.ipa",
-   "version": "0.2.3"
+   "fileName": "Aether-tvos-unsigned-f7190dc.ipa",
+   "prerelease": true,
+   "published": "2026-12-17T17:25:35Z",
+   "sha256": "7c11c6e4059898636e880dd3e8f7d3460b0b97d59ba79e05e7b92f798c03c5b9",
+   "size": 2444897,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.1/Aether-tvos-unsigned-f7190dc.ipa",
+   "version": "0.2.4-beta.1"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -334,13 +334,13 @@
    "version": "1.5.0"
   },
   "genotv": {
-   "fileName": "GenoTV-v0.4.4-alpha-tvos-unsigned.ipa",
+   "fileName": "GenoTV-v0.4.5-alpha-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-17T12:07:11Z",
-   "sha256": "74fb5b7f512b5511b79c2d266faed389eb65e8e1da6b76d8098a74e8fd7bc254",
-   "size": 35045937,
-   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.4-alpha/GenoTV-v0.4.4-alpha-tvos-unsigned.ipa",
-   "version": "0.4.4-alpha"
+   "published": "2026-12-17T18:22:40Z",
+   "sha256": "e2bcd18237c89f3c8131044ee75fb014388bbca82224c1bbc441494311c81bea",
+   "size": 35051770,
+   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.5-alpha/GenoTV-v0.4.5-alpha-tvos-unsigned.ipa",
+   "version": "0.4.5-alpha"
   },
   "giptv": {
    "fileName": "GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
@@ -363,11 +363,11 @@
   "guevenplayer": {
    "fileName": "GuevenPlayer-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T12:42:51Z",
-   "sha256": "b61799aeeba92be669dd81fb62b839762fe74389ad1445ef1f3f7bbdbad60c92",
-   "size": 29625120,
-   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.86-tvos/GuevenPlayer-tvOS-unsigned.ipa",
-   "version": "1.8.86-tvos"
+   "published": "2026-12-17T13:48:08Z",
+   "sha256": "3d3a16efafe6655e44f6e48e74c3177ec7536b75cdb7cef46ad369c8112e2350",
+   "size": 29626425,
+   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.87-tvos/GuevenPlayer-tvOS-unsigned.ipa",
+   "version": "1.8.87-tvos"
   },
   "harbortv": {
    "fileName": "HarborTV.ipa",
@@ -469,13 +469,13 @@
    "version": "0"
   },
   "kinovna": {
-   "fileName": "kinovna-tvos-0.1.29-unsigned.ipa",
+   "fileName": "kinovna-tvos-0.1.30-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-11T07:36:31Z",
-   "sha256": "4a78b0a8d7fc3df2310c6b6d0baec88cd10eb5eda46acacd9f8874f94bb21b74",
-   "size": 1916446,
-   "url": "https://github.com/Kinovna/kinovna-clients/releases/download/v0.1.29/kinovna-tvos-0.1.29-unsigned.ipa",
-   "version": "0.1.29"
+   "published": "2026-12-17T15:49:48Z",
+   "sha256": "813da2cd764654892b19404039b975b4322caf654162a61abee155c2089fd4d9",
+   "size": 1917213,
+   "url": "https://github.com/Kinovna/kinovna-clients/releases/download/v0.1.30/kinovna-tvos-0.1.30-unsigned.ipa",
+   "version": "0.1.30"
   },
   "kodidexhub": {
    "fileName": "Kodi-DexHub-v22.33-Aether7.78.0-unsigned-20261204-020257.ipa",
@@ -831,11 +831,11 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-16T10:57:14Z",
-   "sha256": "661eaf747a4abc25cdd1b951ec100c20409af4399b478278fdea8e8b4a13c0c6",
-   "size": 78676867,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079/Plozz-tvos-unsigned.ipa",
-   "version": "079"
+   "published": "2026-12-17T13:28:16Z",
+   "sha256": "3006c8b42d326ed0573ddf54aa25f55803af9027c2600cb609be4da036d7de3e",
+   "size": 79204962,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.1/Plozz-tvos-unsigned.ipa",
+   "version": "079.1"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -1278,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-17T13:03:03Z"
+ "generated": "2026-12-17T18:27:31Z"
 }
