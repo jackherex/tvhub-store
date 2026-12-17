@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-f7190dc.ipa",
+   "fileName": "Aether-tvos-unsigned-c05df5b.ipa",
    "prerelease": true,
-   "published": "2026-12-17T17:25:35Z",
-   "sha256": "7c11c6e4059898636e880dd3e8f7d3460b0b97d59ba79e05e7b92f798c03c5b9",
-   "size": 2444897,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.1/Aether-tvos-unsigned-f7190dc.ipa",
-   "version": "0.2.4-beta.1"
+   "published": "2026-12-17T21:12:56Z",
+   "sha256": "fcb8bcbd0e56fb3243abeb03b7f5cf8d53ff3e4e04ec2ec0b961e09dcb44cd52",
+   "size": 2444741,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.2/Aether-tvos-unsigned-c05df5b.ipa",
+   "version": "0.2.4-beta.2"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -120,9 +120,9 @@
   "auroa": {
    "fileName": "Auroa.v1.3.6.ipa",
    "prerelease": false,
-   "published": "2026-12-16T17:36:00Z",
-   "sha256": "b75d7fdff3806bdba3f812a46b5d3502a1f9c07a270b941273fbecbe2a8c4117",
-   "size": 58428916,
+   "published": "2026-12-17T20:08:22Z",
+   "sha256": "f5020bc9b51179e01a764f2331d77e6df732485be7fd5ad420097f4bd84cce4b",
+   "size": 59102831,
    "url": "https://github.com/Dqmbbb/Auroa-releases/releases/download/V1.3.6/Auroa.v1.3.6.ipa",
    "version": "1.3.6"
   },
@@ -335,7 +335,7 @@
   },
   "genotv": {
    "fileName": "GenoTV-v0.4.5-alpha-tvos-unsigned.ipa",
-   "prerelease": true,
+   "prerelease": false,
    "published": "2026-12-17T18:22:40Z",
    "sha256": "e2bcd18237c89f3c8131044ee75fb014388bbca82224c1bbc441494311c81bea",
    "size": 35051770,
@@ -363,11 +363,11 @@
   "guevenplayer": {
    "fileName": "GuevenPlayer-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T13:48:08Z",
-   "sha256": "3d3a16efafe6655e44f6e48e74c3177ec7536b75cdb7cef46ad369c8112e2350",
-   "size": 29626425,
-   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.87-tvos/GuevenPlayer-tvOS-unsigned.ipa",
-   "version": "1.8.87-tvos"
+   "published": "2026-12-17T19:20:43Z",
+   "sha256": "0d7ee55932427b2f52a7ccb5b418423c962bc9fce170edcfad45843331c33e02",
+   "size": 29628050,
+   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.88-tvos/GuevenPlayer-tvOS-unsigned.ipa",
+   "version": "1.8.88-tvos"
   },
   "harbortv": {
    "fileName": "HarborTV.ipa",
@@ -658,13 +658,13 @@
    "version": "0.1.0-alpha"
   },
   "moonfin": {
-   "fileName": "Moonfin_tvOS_v3.1.1.ipa",
+   "fileName": "Moonfin_tvOS_v3.2.0.ipa",
    "prerelease": false,
-   "published": "2026-11-19T01:31:05Z",
-   "sha256": "6a55edc90a4fe0bfa3125dd929dfc44af1004734b4bba11616352495a0ba4249",
-   "size": 81028530,
-   "url": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.1.1/Moonfin_tvOS_v3.1.1.ipa",
-   "version": "3.1.1"
+   "published": "2026-12-17T19:45:42Z",
+   "sha256": "ed88d66909d23476f1ffd86a0cd01c9eec90825c2c8daf9b801086375d2f46c6",
+   "size": 89857130,
+   "url": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_tvOS_v3.2.0.ipa",
+   "version": "3.2.0"
   },
   "moonlight": {
    "fileName": "Moonlight-tvOS-v9.0.2-vibe.15.ipa",
@@ -822,11 +822,11 @@
   "plezy": {
    "fileName": "plezy-tvos.ipa",
    "prerelease": true,
-   "published": "2026-12-15T20:40:21Z",
-   "sha256": "b5f8ea69aa5fe70b040c047e18996d782bca4e99c25620a8f894f4c5000caf84",
-   "size": 64572311,
-   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.10/plezy-tvos.ipa",
-   "version": "3.0.0-beta.10"
+   "published": "2026-12-17T21:32:35Z",
+   "sha256": "940abf148c3841f5950ac25b74de08d3757e3f86624412c13f7a6b9b21987af7",
+   "size": 64625179,
+   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.11/plezy-tvos.ipa",
+   "version": "3.0.0-beta.11"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
@@ -1152,13 +1152,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.12-tvos.ipa",
+   "fileName": "Vela-0.3.13-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-16T19:16:02Z",
-   "sha256": "4e51ff25f19849f8c929cbac3c42c5d33c6dc1a2481e0e0598836b64e309d841",
-   "size": 56793503,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.12/Vela-0.3.12-tvos.ipa",
-   "version": "0.3.12"
+   "published": "2026-12-17T20:45:18Z",
+   "sha256": "9a0139d404609a86019618e9f76f8c1b355f82ea386fc8d18dc76f5b68dfdf5e",
+   "size": 57677254,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.13/Vela-0.3.13-tvos.ipa",
+   "version": "0.3.13"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1278,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-17T18:27:31Z"
+ "generated": "2026-12-17T22:49:25Z"
 }
