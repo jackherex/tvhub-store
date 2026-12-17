@@ -1,12 +1,12 @@
 {
  "apps": {
   "2ship": {
-   "fileName": "2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
+   "fileName": "2Ship-tvOS-v5.0.1.ports.8-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T02:24:41Z",
-   "sha256": "2d451b5f83f737c42844a3e8c70d015b2ad4909fdcb1b545bc84ad745274b82f",
-   "size": 17914123,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
+   "published": "2026-12-17T05:53:40Z",
+   "sha256": "41e9a9f61b48acd1afdbc081aea7d0651461ad648539a3ad12e110ff6f1bb160",
+   "size": 17914535,
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-tvOS-v5.0.1.ports.8-unsigned.ipa",
    "version": "5.0.1.ports.8"
   },
   "accessibleiptv": {
@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-ff98709.ipa",
-   "prerelease": true,
-   "published": "2026-12-14T18:11:59Z",
-   "sha256": "37ab631a714beb2be30e0470d89d2bc1dfa432853a2c752c1752d86bfa5bf8cc",
-   "size": 2445082,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.3-beta.30/Aether-tvos-unsigned-ff98709.ipa",
-   "version": "0.2.3-beta.30"
+   "fileName": "Aether-tvos-unsigned-ea81246.ipa",
+   "prerelease": false,
+   "published": "2026-12-17T12:19:26Z",
+   "sha256": "f2538265ae6d5891f7966d3709baffb65645d5e5980399fdf36f93ac52158105",
+   "size": 2444889,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.3/Aether-tvos-unsigned-ea81246.ipa",
+   "version": "0.2.3"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -147,9 +147,9 @@
   "bilibili": {
    "fileName": "BilbiliAtvDemo-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-14T09:30:23Z",
-   "sha256": "82ca61fdebe9df302ab38e510aa77df16cd91d5277043286818c46c6897c85a8",
-   "size": 4586489,
+   "published": "2026-12-17T06:32:13Z",
+   "sha256": "2644bc73dc0fef0928c4a99cadfc9dfa07bdd1ec05caa91f322c43216d727857",
+   "size": 4586478,
    "url": "https://github.com/yichengchen/ATV-Bilibili-demo/releases/download/nightly/BilbiliAtvDemo-unsigned.ipa",
    "version": "nightly"
   },
@@ -334,13 +334,13 @@
    "version": "1.5.0"
   },
   "genotv": {
-   "fileName": "GenoTV-v0.4.3-alpha-tvos-unsigned.ipa",
-   "prerelease": false,
-   "published": "2026-12-16T12:25:52Z",
-   "sha256": "4e190d6cd5e61198c4c4e41501cb7cf967f001542ea91414b934d5cf7d1d04c9",
-   "size": 35319485,
-   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.3-alpha/GenoTV-v0.4.3-alpha-tvos-unsigned.ipa",
-   "version": "0.4.3-alpha"
+   "fileName": "GenoTV-v0.4.4-alpha-tvos-unsigned.ipa",
+   "prerelease": true,
+   "published": "2026-12-17T12:07:11Z",
+   "sha256": "74fb5b7f512b5511b79c2d266faed389eb65e8e1da6b76d8098a74e8fd7bc254",
+   "size": 35045937,
+   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.4-alpha/GenoTV-v0.4.4-alpha-tvos-unsigned.ipa",
+   "version": "0.4.4-alpha"
   },
   "giptv": {
    "fileName": "GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
@@ -363,11 +363,11 @@
   "guevenplayer": {
    "fileName": "GuevenPlayer-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-16T01:07:45Z",
-   "sha256": "ba44b2d654dca04c061d5543fd8f1ad6cda75484f38b67b628b8a8d099a59611",
-   "size": 29617637,
-   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.83-tvos/GuevenPlayer-tvOS-unsigned.ipa",
-   "version": "1.8.83-tvos"
+   "published": "2026-12-17T12:42:51Z",
+   "sha256": "b61799aeeba92be669dd81fb62b839762fe74389ad1445ef1f3f7bbdbad60c92",
+   "size": 29625120,
+   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.86-tvos/GuevenPlayer-tvOS-unsigned.ipa",
+   "version": "1.8.86-tvos"
   },
   "harbortv": {
    "fileName": "HarborTV.ipa",
@@ -530,15 +530,6 @@
    "size": 53521111,
    "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-49685554090-1/Lineup-tvOS-unsigned.ipa",
    "version": "49685554090-1"
-  },
-  "loge": {
-   "fileName": "loge-tvOS.ipa",
-   "prerelease": false,
-   "published": "2026-11-26T12:02:40Z",
-   "sha256": "6a15243da2d1fad8e269b6faa9dc5ec91863f154c60b1e9ec9af8fdcf250a367",
-   "size": 15489181,
-   "url": "https://github.com/timhlzwrt/loge/releases/download/build-281/loge-tvOS.ipa",
-   "version": "281"
   },
   "lume": {
    "fileName": "Lume-tvOS.ipa",
@@ -1188,13 +1179,13 @@
    "version": "1.0.0-pre.20261208.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.38.26-b28-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.38.27-b29-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-16T08:07:46Z",
-   "sha256": "2113b77c8abea0c8d16a21fc1b330fa54e154736f14de52e8d934b66f0517574",
-   "size": 46551037,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.26/VisionMPV-tvOS-arm64-v1.38.26-b28-unsigned.ipa",
-   "version": "1.38.26"
+   "published": "2026-12-17T12:20:13Z",
+   "sha256": "0588f76027538b8715f456b56fa3c4550a5b31265cef36ac99034d2b63b3c2b0",
+   "size": 46629799,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-tvOS-arm64-v1.38.27-b29-unsigned.ipa",
+   "version": "1.38.27"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1287,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-17T05:51:55Z"
+ "generated": "2026-12-17T13:03:03Z"
 }
