@@ -3,11 +3,11 @@
   "2ship": {
    "fileName": "2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-16T15:28:06Z",
+   "published": "2026-12-17T02:24:41Z",
    "sha256": "2d451b5f83f737c42844a3e8c70d015b2ad4909fdcb1b545bc84ad745274b82f",
    "size": 17914123,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.7/2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
-   "version": "5.0.1.ports.7"
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-tvOS-v5.0.1.ports.7-unsigned.ipa",
+   "version": "5.0.1.ports.8"
   },
   "accessibleiptv": {
    "fileName": "AccessibleIPTV-0.8.14-tvOS.ipa",
@@ -552,9 +552,9 @@
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-14T23:39:30Z",
-   "sha256": "1c7de6c62af3c25881a4b411be22b02a6cec344772ff1da3a49e8a54652b44fa",
-   "size": 36544696,
+   "published": "2026-12-17T02:35:51Z",
+   "sha256": "8dcf0fd17f86f8ed602205b4f40c875dc35a66ee8fce2b932f48925fa74134d0",
+   "size": 36417126,
    "url": "https://github.com/PratoxxM/Luna/releases/download/latest/Luna-unsigned.ipa",
    "version": "latest"
   },
@@ -676,13 +676,13 @@
    "version": "3.1.1"
   },
   "moonlight": {
-   "fileName": "Moonlight-tvOS-v9.0.2-vibe.14.ipa",
+   "fileName": "Moonlight-tvOS-v9.0.2-vibe.15.ipa",
    "prerelease": false,
-   "published": "2026-12-14T23:55:52Z",
-   "sha256": "c7071b69eab193ad07f75e2265b6907e537d48d10b2a864e363361d789000ab0",
-   "size": 12624852,
-   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.14/Moonlight-tvOS-v9.0.2-vibe.14.ipa",
-   "version": "9.0.2-vibe.14"
+   "published": "2026-12-17T02:15:02Z",
+   "sha256": "d4eaae8289e0e28898beba2e1ade7feabc5965de534e8f041f7d190f1830ecaf",
+   "size": 9819047,
+   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.15/Moonlight-tvOS-v9.0.2-vibe.15.ipa",
+   "version": "9.0.2-vibe.15"
   },
   "moviepilot": {
    "fileName": "MoviePilot-TV-unsigned.ipa",
@@ -730,13 +730,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.6.1-tvos.ipa",
+   "fileName": "Noonix-TV-1.6.2-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-13T06:55:32Z",
-   "sha256": "a183a918dbe95c86a96806d6d0747d5110a8b8acbce1fd3eb782e7caa11546ce",
-   "size": 27175760,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.1/Noonix-TV-1.6.1-tvos.ipa",
-   "version": "1.6.1"
+   "published": "2026-12-17T01:42:19Z",
+   "sha256": "b3d965832eb3745f4d5c9955c946c99124293c7cedff7b1a026802241a5b50b3",
+   "size": 27194678,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.2/Noonix-TV-1.6.2-tvos.ipa",
+   "version": "1.6.2"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.5.8-unsigned-release.ipa",
@@ -858,9 +858,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-16T09:34:57Z",
-   "sha256": "b9dd615afa5c1329e61eb895a82b4e0698d21d46e54813f91cbe3a9354d39533",
-   "size": 725189523,
+   "published": "2026-12-17T00:05:36Z",
+   "sha256": "9d00beeb8d96b319004336e87789e6dbdfc2932a57155674535bbf63c7e3e5bd",
+   "size": 725189421,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1143,13 +1143,13 @@
    "version": "0.5.4"
   },
   "unbound": {
-   "fileName": "Unbound-tvOS-beta4.ipa",
+   "fileName": "Unbound-tvOS-beta5.ipa",
    "prerelease": true,
-   "published": "2026-12-16T15:29:27Z",
-   "sha256": "76c55c7b5328ceb5f549c30843812fe610efd6e2d4322e90029da1127e61513c",
-   "size": 46832157,
-   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.4/Unbound-tvOS-beta4.ipa",
-   "version": "0.13.12-beta.4"
+   "published": "2026-12-17T00:32:26Z",
+   "sha256": "e3ed69cde5ad4d13a42185d0686748878b23112310fb7c0a14275279fb1f7f66",
+   "size": 48515544,
+   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.5/Unbound-tvOS-beta5.ipa",
+   "version": "0.13.12-beta.5"
   },
   "uuremote": {
    "fileName": "UURemoteTV-unsigned.ipa",
@@ -1287,5 +1287,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-16T23:27:26Z"
+ "generated": "2026-12-17T05:51:55Z"
 }
