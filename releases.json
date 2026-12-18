@@ -289,13 +289,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.7.1-tvos.ipa",
+   "fileName": "Enji-0.7.2-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-15T09:09:40Z",
-   "sha256": "66b62f870972b5e58ffbe6d7b3289c5133dcc3bc5acf43d7a9a6b4597c37955c",
-   "size": 9433534,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.1/Enji-0.7.1-tvos.ipa",
-   "version": "0.7.1"
+   "published": "2026-12-18T04:32:30Z",
+   "sha256": "8cf212eb633d48f6594c0aaf77dd2e14ec620bd1d41b0624b2e95ef1a90de5e3",
+   "size": 8415617,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.2/Enji-0.7.2-tvos.ipa",
+   "version": "0.7.2"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -667,13 +667,13 @@
    "version": "3.2.0"
   },
   "moonlight": {
-   "fileName": "Moonlight-tvOS-v9.0.2-vibe.15.ipa",
+   "fileName": "Moonlight-tvOS-v9.0.2-vibe.17.ipa",
    "prerelease": false,
-   "published": "2026-12-17T02:15:02Z",
-   "sha256": "d4eaae8289e0e28898beba2e1ade7feabc5965de534e8f041f7d190f1830ecaf",
-   "size": 9819047,
-   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.15/Moonlight-tvOS-v9.0.2-vibe.15.ipa",
-   "version": "9.0.2-vibe.15"
+   "published": "2026-12-18T07:42:19Z",
+   "sha256": "3f77a0ca8f11c60fb9cf2022008f5c9b3f05cf596dc231461fbc241970357a9b",
+   "size": 9823966,
+   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.17/Moonlight-tvOS-v9.0.2-vibe.17.ipa",
+   "version": "9.0.2-vibe.17"
   },
   "moviepilot": {
    "fileName": "MoviePilot-TV-unsigned.ipa",
@@ -849,9 +849,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-17T00:05:36Z",
-   "sha256": "9d00beeb8d96b319004336e87789e6dbdfc2932a57155674535bbf63c7e3e5bd",
-   "size": 725189421,
+   "published": "2026-12-18T06:53:00Z",
+   "sha256": "5ab6d5de381d16b6f0699c9b22ad704b3cde3e8e863372e6bd6f12968b6be2a4",
+   "size": 725226393,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1064,9 +1064,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-13T05:47:48Z",
-   "sha256": "137f4d3e6af89a08d7a2303d78b73d27cd397275f64ea1c5363f960e78ed8141",
-   "size": 17877991,
+   "published": "2026-12-18T07:23:52Z",
+   "sha256": "d75850bcc86b4ae2c1825acc6b0faa408df3b69a19758e68781e02156d2e28a3",
+   "size": 36333744,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1152,13 +1152,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.13-tvos.ipa",
+   "fileName": "Vela-0.3.14-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-17T20:45:18Z",
-   "sha256": "9a0139d404609a86019618e9f76f8c1b355f82ea386fc8d18dc76f5b68dfdf5e",
-   "size": 57677254,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.13/Vela-0.3.13-tvos.ipa",
-   "version": "0.3.13"
+   "published": "2026-12-18T02:18:50Z",
+   "sha256": "33de9a6720ee4a12d1a3db134871743eca01c001d573da44e46037b976e27298",
+   "size": 57681883,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.14/Vela-0.3.14-tvos.ipa",
+   "version": "0.3.14"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1278,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-18T02:19:43Z"
+ "generated": "2026-12-18T09:35:50Z"
 }
