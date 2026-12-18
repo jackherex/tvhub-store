@@ -289,13 +289,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.7.2-tvos.ipa",
+   "fileName": "Enji-0.7.3-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-18T04:32:30Z",
-   "sha256": "8cf212eb633d48f6594c0aaf77dd2e14ec620bd1d41b0624b2e95ef1a90de5e3",
-   "size": 8415617,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.2/Enji-0.7.2-tvos.ipa",
-   "version": "0.7.2"
+   "published": "2026-12-18T13:39:17Z",
+   "sha256": "3cd973049ee8993c5d20a5dc46faa317db9c3726bf1b931159c736f76b1c22e3",
+   "size": 8580000,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.3/Enji-0.7.3-tvos.ipa",
+   "version": "0.7.3"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -363,11 +363,11 @@
   "guevenplayer": {
    "fileName": "GuevenPlayer-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T19:20:43Z",
-   "sha256": "0d7ee55932427b2f52a7ccb5b418423c962bc9fce170edcfad45843331c33e02",
-   "size": 29628050,
-   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.88-tvos/GuevenPlayer-tvOS-unsigned.ipa",
-   "version": "1.8.88-tvos"
+   "published": "2026-12-18T15:20:11Z",
+   "sha256": "72d4cc79792c30efa6176e517ae9d0652b4b9f24cba78c459ca49555cdc449c9",
+   "size": 29618166,
+   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.90-tvos/GuevenPlayer-tvOS-unsigned.ipa",
+   "version": "1.8.90-tvos"
   },
   "harbortv": {
    "fileName": "HarborTV.ipa",
@@ -867,11 +867,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-03T21:04:21Z",
-   "sha256": "562907f257b617060344f1b4240dd13f2dbd9e00cd82fa574e2c8a0745cc9e60",
-   "size": 16919606,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.125/ReelTV.ipa",
-   "version": "0.1.125"
+   "published": "2026-12-18T11:42:27Z",
+   "sha256": "52d0ee614a54b366cc51e1f1077dfcb6a55a90ac009ba45c78d16a185c992149",
+   "size": 17146250,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.137/ReelTV.ipa",
+   "version": "0.1.137"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -1152,13 +1152,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.14-tvos.ipa",
+   "fileName": "Vela-0.3.15-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-18T02:18:50Z",
-   "sha256": "33de9a6720ee4a12d1a3db134871743eca01c001d573da44e46037b976e27298",
-   "size": 57681883,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.14/Vela-0.3.14-tvos.ipa",
-   "version": "0.3.14"
+   "published": "2026-12-18T10:23:47Z",
+   "sha256": "4d0a3c47ee5db2eb63f17eed44ec641d0e5cfd730b37d647305eebde814f00b2",
+   "size": 57684001,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.15/Vela-0.3.15-tvos.ipa",
+   "version": "0.3.15"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1215,13 +1215,13 @@
    "version": "1.5.0"
   },
   "vortx": {
-   "fileName": "VortX-tvOS-v0.5.8-beta.2-ci.ipa",
+   "fileName": "VortX-tvOS-v0.5.8-beta.3-ci.ipa",
    "prerelease": false,
-   "published": "2026-12-15T09:30:02Z",
-   "sha256": "d10482c926d9337bd4e92b666d55a27ed032cb694694e55f3c9dcdcc07f77dae",
-   "size": 71330357,
-   "url": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-v0.5.8-beta.2-ci.ipa",
-   "version": "0.5.8-beta.2"
+   "published": "2026-12-18T11:03:34Z",
+   "sha256": "e1c09f7261e8bb8d9420cef8fdd73b0102135f633196b71452c877e3b657ddbc",
+   "size": 74406387,
+   "url": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-v0.5.8-beta.3-ci.ipa",
+   "version": "0.5.8-beta.3"
   },
   "wittymedia": {
    "fileName": "wittymediaclient-0.7.0-tvos.ipa",
@@ -1278,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-18T09:35:50Z"
+ "generated": "2026-12-18T16:16:19Z"
 }
