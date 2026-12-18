@@ -543,9 +543,9 @@
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T02:35:51Z",
-   "sha256": "8dcf0fd17f86f8ed602205b4f40c875dc35a66ee8fce2b932f48925fa74134d0",
-   "size": 36417126,
+   "published": "2026-12-18T00:03:50Z",
+   "sha256": "285467624f9a65799142bd83f3a2231e544ca36db8505406f80b33f58b25ce06",
+   "size": 36430259,
    "url": "https://github.com/PratoxxM/Luna/releases/download/latest/Luna-unsigned.ipa",
    "version": "latest"
   },
@@ -721,13 +721,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.6.2-tvos.ipa",
+   "fileName": "Noonix-TV-1.6.3-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-17T01:42:19Z",
-   "sha256": "b3d965832eb3745f4d5c9955c946c99124293c7cedff7b1a026802241a5b50b3",
-   "size": 27194678,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.2/Noonix-TV-1.6.2-tvos.ipa",
-   "version": "1.6.2"
+   "published": "2026-12-18T00:46:05Z",
+   "sha256": "08b3890a48bd9acbbae6c0fbd62e035113b37e7e2fc360af3bd70839f3be0c56",
+   "size": 27220072,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.3/Noonix-TV-1.6.3-tvos.ipa",
+   "version": "1.6.3"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.5.8-unsigned-release.ipa",
@@ -766,13 +766,13 @@
    "version": "1.3.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.0.5-tvos-arm64-fc53035b02.ipa",
+   "fileName": "openplayx-1.0.6-tvos-arm64-f5a438dd14.ipa",
    "prerelease": false,
-   "published": "2026-12-15T14:27:26Z",
-   "sha256": "1e5a9370f76b85474c60b52322d770e1a83254306d66bfa910f21f816d5fed41",
-   "size": 57768927,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.5/openplayx-1.0.5-tvos-arm64-fc53035b02.ipa",
-   "version": "1.0.5"
+   "published": "2026-12-18T00:31:49Z",
+   "sha256": "56924a049aa5b86ad227bb5b60eeee5c0dc4078fd66f0fcb4ad940c3286507d0",
+   "size": 58038923,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.6/openplayx-1.0.6-tvos-arm64-f5a438dd14.ipa",
+   "version": "1.0.6"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -1278,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-17T22:49:25Z"
+ "generated": "2026-12-18T02:19:43Z"
 }
