@@ -372,11 +372,11 @@
   "harbortv": {
    "fileName": "HarborTV.ipa",
    "prerelease": false,
-   "published": "2026-12-16T02:43:03Z",
-   "sha256": "d6e14196c3c6d0f6ff592c6e33a6b4e2cdbe73510e14aaaf63fe14716a16b562",
-   "size": 32121176,
-   "url": "https://github.com/dynnx/HarborTV/releases/download/v1.2.0/HarborTV.ipa",
-   "version": "1.2.0"
+   "published": "2026-12-18T20:24:43Z",
+   "sha256": "3f25196b80c802759ff788aae423df071f163e6dd2ee6a59762ef8f90730af7d",
+   "size": 38937553,
+   "url": "https://github.com/dynnx/HarborTV/releases/download/v1.3.0/HarborTV.ipa",
+   "version": "1.3.0"
   },
   "hatv": {
    "fileName": "HomeAssistantTV-unsigned.ipa",
@@ -651,11 +651,11 @@
   "monktv": {
    "fileName": "MonkTV-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-12T17:46:46Z",
-   "sha256": "6258f4430f05478e534c96319ef7af89d694467d1ac361dc260155ae5660fc4e",
-   "size": 26149757,
-   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.1.0-alpha/MonkTV-tvos-unsigned.ipa",
-   "version": "0.1.0-alpha"
+   "published": "2026-12-18T18:08:49Z",
+   "sha256": "de821333e083b63c672b38dcfd019436cf051183925d51240665d9dd00024ad5",
+   "size": 26242057,
+   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.2.0-alpha/MonkTV-tvos-unsigned.ipa",
+   "version": "0.2.0-alpha"
   },
   "moonfin": {
    "fileName": "Moonfin_tvOS_v3.2.0.ipa",
@@ -748,13 +748,13 @@
    "version": "0.3.0-beta.29"
   },
   "nuviovatax": {
-   "fileName": "Nuvio-1.0.77-tvOS-unsigned.ipa",
+   "fileName": "Nuvio-1.0.78-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-09T15:49:52Z",
-   "sha256": "0b6dd0b09eca187792574c8f8813f5258fcb5147b13ac176bef3307d2a8f8a78",
-   "size": 41976890,
-   "url": "https://github.com/vatax3/NuvioTVOS/releases/download/v1.0.77/Nuvio-1.0.77-tvOS-unsigned.ipa",
-   "version": "1.0.77"
+   "published": "2026-12-18T20:15:28Z",
+   "sha256": "a5398bb0c9ea8d1837cfb60c9b12195ec2f5699e71e72314d5d7181c09ca2791",
+   "size": 42051178,
+   "url": "https://github.com/vatax3/NuvioTVOS/releases/download/v1.0.78/Nuvio-1.0.78-tvOS-unsigned.ipa",
+   "version": "1.0.78"
   },
   "onyx": {
    "fileName": "Onyx-1.3.0-tvos.ipa",
@@ -822,11 +822,11 @@
   "plezy": {
    "fileName": "plezy-tvos.ipa",
    "prerelease": true,
-   "published": "2026-12-17T21:32:35Z",
-   "sha256": "940abf148c3841f5950ac25b74de08d3757e3f86624412c13f7a6b9b21987af7",
-   "size": 64625179,
-   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.11/plezy-tvos.ipa",
-   "version": "3.0.0-beta.11"
+   "published": "2026-12-18T19:42:51Z",
+   "sha256": "8018c1c373f9d5739f11218f61f15b3dc9a85614d78d89db4fd0ad65da2c6cbb",
+   "size": 64630186,
+   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.12/plezy-tvos.ipa",
+   "version": "3.0.0-beta.12"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
@@ -1152,13 +1152,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.15-tvos.ipa",
+   "fileName": "Vela-0.3.16-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-18T10:23:47Z",
-   "sha256": "4d0a3c47ee5db2eb63f17eed44ec641d0e5cfd730b37d647305eebde814f00b2",
-   "size": 57684001,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.15/Vela-0.3.15-tvos.ipa",
-   "version": "0.3.15"
+   "published": "2026-12-18T20:08:20Z",
+   "sha256": "c9cadf371d2b14d0408dadcc12952c3987a682eded66cf7f01ee40c8db7ae4db",
+   "size": 57702861,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.16/Vela-0.3.16-tvos.ipa",
+   "version": "0.3.16"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1179,13 +1179,13 @@
    "version": "1.0.0-pre.20261208.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.38.27-b29-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.38.28-b30-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T12:20:13Z",
-   "sha256": "0588f76027538b8715f456b56fa3c4550a5b31265cef36ac99034d2b63b3c2b0",
-   "size": 46629799,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-tvOS-arm64-v1.38.27-b29-unsigned.ipa",
-   "version": "1.38.27"
+   "published": "2026-12-18T18:49:35Z",
+   "sha256": "80b59abc5f4fec63c85ada60399f9e35e3fd9cf0f38f397f8ff8d4a8bec379b1",
+   "size": 47326890,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.28/VisionMPV-tvOS-arm64-v1.38.28-b30-unsigned.ipa",
+   "version": "1.38.28"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1278,5 +1278,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-18T16:16:19Z"
+ "generated": "2026-12-18T20:35:07Z"
 }
