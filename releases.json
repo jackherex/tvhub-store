@@ -369,15 +369,6 @@
    "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.90-tvos/GuevenPlayer-tvOS-unsigned.ipa",
    "version": "1.8.90-tvos"
   },
-  "harbortv": {
-   "fileName": "HarborTV.ipa",
-   "prerelease": false,
-   "published": "2026-12-18T20:24:43Z",
-   "sha256": "3f25196b80c802759ff788aae423df071f163e6dd2ee6a59762ef8f90730af7d",
-   "size": 38937553,
-   "url": "https://github.com/dynnx/HarborTV/releases/download/v1.3.0/HarborTV.ipa",
-   "version": "1.3.0"
-  },
   "hatv": {
    "fileName": "HomeAssistantTV-unsigned.ipa",
    "prerelease": false,
@@ -730,13 +721,13 @@
    "version": "1.6.3"
   },
   "nuvio": {
-   "fileName": "NuvioTV-3.5.8-unsigned-release.ipa",
+   "fileName": "NuvioTV-3.5.9-unsigned-release.ipa",
    "prerelease": false,
-   "published": "2026-12-12T16:56:31Z",
-   "sha256": "86160ccf16ccfd9fcf849a5b790437b204c00500e8954d2b9e19bf2106ce4d71",
-   "size": 120667201,
-   "url": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.8/NuvioTV-3.5.8-unsigned-release.ipa",
-   "version": "3.5.8"
+   "published": "2026-12-18T21:24:25Z",
+   "sha256": "21300ece32d81e7564536a3694a625b46bee0e2f70bda4d04def5e82f3ff4599",
+   "size": 125163019,
+   "url": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa",
+   "version": "3.5.9"
   },
   "nuviotv": {
    "fileName": "NuvioTV.ipa",
@@ -1278,5 +1269,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-18T20:35:07Z"
+ "generated": "2026-12-19T00:30:27Z"
 }
