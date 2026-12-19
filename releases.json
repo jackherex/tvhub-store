@@ -757,13 +757,13 @@
    "version": "1.3.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.0.7-tvos-arm64-0254b45fdb.ipa",
+   "fileName": "openplayx-1.0.8-tvos-arm64-81800320f3.ipa",
    "prerelease": false,
-   "published": "2026-12-19T03:04:00Z",
-   "sha256": "723afc4cecf92e9e2a455d13ce4d5146165a9db747ea7a216d96a0a4a119926a",
-   "size": 59210747,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.7/openplayx-1.0.7-tvos-arm64-0254b45fdb.ipa",
-   "version": "1.0.7"
+   "published": "2026-12-19T08:50:58Z",
+   "sha256": "5b82ec02639375afb850de9ecee34429ad07d529087dea604d082e6dc8f54ab5",
+   "size": 59359477,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.8/openplayx-1.0.8-tvos-arm64-81800320f3.ipa",
+   "version": "1.0.8"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -784,13 +784,13 @@
    "version": "0.18"
   },
   "patreontv": {
-   "fileName": "PatreonTV-2.5.0-unsigned.ipa",
+   "fileName": "PatreonTV-2.6.0-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-11-26T04:50:20Z",
-   "sha256": "4ff97e968fec422c078ff9954e67a0efadbe3f8b0e683e96d8e070eb382eecaf",
-   "size": 3520943,
-   "url": "https://github.com/Alarez777/patreon-tv/releases/download/v2.5.0/PatreonTV-2.5.0-unsigned.ipa",
-   "version": "2.5.0"
+   "published": "2026-12-19T10:41:00Z",
+   "sha256": "e2f192ba7d845812a4dc2f371652146ee84071f2ea5ba06dadc52814b5f13137",
+   "size": 3526372,
+   "url": "https://github.com/Alarez777/patreon-tv/releases/download/v2.6.0/PatreonTV-2.6.0-unsigned.ipa",
+   "version": "2.6.0"
   },
   "photoguess": {
    "fileName": "photo-guessing-game-tvos-1.0.1-tvos-unsigned.ipa",
@@ -822,11 +822,11 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-17T13:28:16Z",
-   "sha256": "3006c8b42d326ed0573ddf54aa25f55803af9027c2600cb609be4da036d7de3e",
-   "size": 79204962,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.1/Plozz-tvos-unsigned.ipa",
-   "version": "079.1"
+   "published": "2026-12-19T11:57:44Z",
+   "sha256": "3522df7a1a246c564b53c14f6aceb1643ea4223a950d1aabb63177107a469592",
+   "size": 81104087,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.2/Plozz-tvos-unsigned.ipa",
+   "version": "079.2"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -840,9 +840,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-19T03:33:15Z",
-   "sha256": "45488f2e4c7b6429eafa341549af90e5ffd28a58b5b0a7c67b6b80a0bf97db6b",
-   "size": 725983053,
+   "published": "2026-12-19T10:32:08Z",
+   "sha256": "1e16b569739c43d8ea2cf1389c57bdbd79666472210feaa8d9642dd3a4cead23",
+   "size": 723446945,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -858,11 +858,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-18T11:42:27Z",
-   "sha256": "52d0ee614a54b366cc51e1f1077dfcb6a55a90ac009ba45c78d16a185c992149",
-   "size": 17146250,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.137/ReelTV.ipa",
-   "version": "0.1.137"
+   "published": "2026-12-19T11:09:26Z",
+   "sha256": "460aad022a2c6c67e30efeda370ac2ca227f547ed6df42c5cdcbbf17aa9bef92",
+   "size": 17233000,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.149/ReelTV.ipa",
+   "version": "0.1.149"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -927,13 +927,13 @@
    "version": "6.1"
   },
   "sofabrowse": {
-   "fileName": "tvOSofaBrowse-2.22.11-unsigned.ipa",
+   "fileName": "tvOSofaBrowse-2.22.12-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-12T11:30:52Z",
-   "sha256": "ec4ea105a4b94af407a1c317889e14f31dd12366227705b96fbe0cb4ceab1825",
-   "size": 23968446,
-   "url": "https://github.com/just-better-code/tvOSofaBrowse/releases/download/v2.22.11/tvOSofaBrowse-2.22.11-unsigned.ipa",
-   "version": "2.22.11"
+   "published": "2026-12-19T11:40:31Z",
+   "sha256": "d73456567e16754f5f402f06302d1b15eeb0c326a30f55c1f59be65fcb3c4339",
+   "size": 23968668,
+   "url": "https://github.com/just-better-code/tvOSofaBrowse/releases/download/v2.22.12/tvOSofaBrowse-2.22.12-unsigned.ipa",
+   "version": "2.22.12"
   },
   "soh": {
    "fileName": "Ship-of-Harkinian-9.3.2-ports.3-tvOS-unsigned.ipa",
@@ -1269,5 +1269,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-19T06:12:33Z"
+ "generated": "2026-12-19T12:06:02Z"
 }
