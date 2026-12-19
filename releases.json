@@ -1116,13 +1116,13 @@
    "version": "1.0.0"
   },
   "typetype": {
-   "fileName": "TypeType-tvOS-0.5.4-unsigned.ipa",
+   "fileName": "TypeType-tvOS-1.0.0-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-02T06:25:49Z",
-   "sha256": "e8017ff783f9c4b3cb81cf4e0cf68706ae548971bd1267e16ba1d19793c19b2e",
-   "size": 5223692,
-   "url": "https://github.com/TypeType-Video/TypeType-tvOS/releases/download/v0.5.4/TypeType-tvOS-0.5.4-unsigned.ipa",
-   "version": "0.5.4"
+   "published": "2026-12-19T18:02:50Z",
+   "sha256": "e9ec949d7aa833fb03437fd3fbe41a16f29c0dc74acaebed77e32d764b5edfed",
+   "size": 5642890,
+   "url": "https://github.com/TypeType-Video/TypeType-tvOS/releases/download/v1.0.0/TypeType-tvOS-1.0.0-unsigned.ipa",
+   "version": "1.0.0"
   },
   "unbound": {
    "fileName": "Unbound-tvOS-beta5.ipa",
@@ -1269,5 +1269,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-19T17:04:03Z"
+ "generated": "2026-12-19T20:16:25Z"
 }
