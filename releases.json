@@ -669,11 +669,11 @@
   "moviepilot": {
    "fileName": "MoviePilot-TV-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-12T10:30:10Z",
-   "sha256": "0eac9281472cc4bd91f8e30d6a3e18730f0b8c715b5800fff83c2bba70624bcd",
-   "size": 38074214,
-   "url": "https://github.com/CHANTXU64/MoviePilot-TV/releases/download/v0.100.1/MoviePilot-TV-unsigned.ipa",
-   "version": "0.100.1"
+   "published": "2026-12-19T01:26:21Z",
+   "sha256": "660dce14a603ff7ef057307a0495b62b69571eedf80de2e8dede74fb9e6a5160",
+   "size": 39644645,
+   "url": "https://github.com/CHANTXU64/MoviePilot-TV/releases/download/v0.100.2/MoviePilot-TV-unsigned.ipa",
+   "version": "0.100.2"
   },
   "multitvos": {
    "fileName": "MultiTVOS.ipa",
@@ -757,13 +757,13 @@
    "version": "1.3.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.0.6-tvos-arm64-f5a438dd14.ipa",
+   "fileName": "openplayx-1.0.7-tvos-arm64-0254b45fdb.ipa",
    "prerelease": false,
-   "published": "2026-12-18T00:31:49Z",
-   "sha256": "56924a049aa5b86ad227bb5b60eeee5c0dc4078fd66f0fcb4ad940c3286507d0",
-   "size": 58038923,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.6/openplayx-1.0.6-tvos-arm64-f5a438dd14.ipa",
-   "version": "1.0.6"
+   "published": "2026-12-19T03:04:00Z",
+   "sha256": "723afc4cecf92e9e2a455d13ce4d5146165a9db747ea7a216d96a0a4a119926a",
+   "size": 59210747,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.0.7/openplayx-1.0.7-tvos-arm64-0254b45fdb.ipa",
+   "version": "1.0.7"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -840,9 +840,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-18T06:53:00Z",
-   "sha256": "5ab6d5de381d16b6f0699c9b22ad704b3cde3e8e863372e6bd6f12968b6be2a4",
-   "size": 725226393,
+   "published": "2026-12-19T03:33:15Z",
+   "sha256": "45488f2e4c7b6429eafa341549af90e5ffd28a58b5b0a7c67b6b80a0bf97db6b",
+   "size": 725983053,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1143,13 +1143,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.16-tvos.ipa",
+   "fileName": "Vela-0.3.17-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-18T20:08:20Z",
-   "sha256": "c9cadf371d2b14d0408dadcc12952c3987a682eded66cf7f01ee40c8db7ae4db",
-   "size": 57702861,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.16/Vela-0.3.16-tvos.ipa",
-   "version": "0.3.16"
+   "published": "2026-12-19T01:38:33Z",
+   "sha256": "dac08ef670188888bbfa85fa0b5a40f1256504b9d5525c2cfa69aa90b2720908",
+   "size": 57706883,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.17/Vela-0.3.17-tvos.ipa",
+   "version": "0.3.17"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1269,5 +1269,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-19T00:30:27Z"
+ "generated": "2026-12-19T06:12:33Z"
 }
