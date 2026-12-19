@@ -208,13 +208,13 @@
    "version": "1.1.0"
   },
   "catalyst": {
-   "fileName": "Catalyst-2.19-tvOS.ipa",
+   "fileName": "Catalyst-2.20-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-15T15:00:42Z",
-   "sha256": "6f8222ff55ad3cf0c1222d4afd0c1e53ea3b877460c9336fc16171e3ec7ccee4",
-   "size": 52135040,
-   "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v2.19/Catalyst-2.19-tvOS.ipa",
-   "version": "2.19"
+   "published": "2026-12-19T15:25:01Z",
+   "sha256": "871276dc0db61eeb5ca29aebd62eb0b971509422fbe328772f759dfa3b8994ba",
+   "size": 52514029,
+   "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v2.20/Catalyst-2.20-tvOS.ipa",
+   "version": "2.20"
   },
   "chiaki": {
    "fileName": "ChiakiTV.ipa",
@@ -460,13 +460,13 @@
    "version": "0"
   },
   "kinovna": {
-   "fileName": "kinovna-tvos-0.1.30-unsigned.ipa",
+   "fileName": "kinovna-tvos-0.1.31-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T15:49:48Z",
-   "sha256": "813da2cd764654892b19404039b975b4322caf654162a61abee155c2089fd4d9",
-   "size": 1917213,
-   "url": "https://github.com/Kinovna/kinovna-clients/releases/download/v0.1.30/kinovna-tvos-0.1.30-unsigned.ipa",
-   "version": "0.1.30"
+   "published": "2026-12-19T14:03:29Z",
+   "sha256": "72dab8c719aeeaa450ba69723e7f35d27650d7f50c223253820049252934678a",
+   "size": 1917214,
+   "url": "https://github.com/Kinovna/kinovna-clients/releases/download/v0.1.31/kinovna-tvos-0.1.31-unsigned.ipa",
+   "version": "0.1.31"
   },
   "kodidexhub": {
    "fileName": "Kodi-DexHub-v22.33-Aether7.78.0-unsigned-20261204-020257.ipa",
@@ -534,9 +534,9 @@
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-18T00:03:50Z",
-   "sha256": "285467624f9a65799142bd83f3a2231e544ca36db8505406f80b33f58b25ce06",
-   "size": 36430259,
+   "published": "2026-12-19T15:39:09Z",
+   "sha256": "037dcf2915519bfc2d1da78005a83ac8048cc7a7db39bf3cd50cbea240c7b8d2",
+   "size": 36889388,
    "url": "https://github.com/PratoxxM/Luna/releases/download/latest/Luna-unsigned.ipa",
    "version": "latest"
   },
@@ -840,9 +840,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-19T10:32:08Z",
-   "sha256": "1e16b569739c43d8ea2cf1389c57bdbd79666472210feaa8d9642dd3a4cead23",
-   "size": 723446945,
+   "published": "2026-12-19T12:16:21Z",
+   "sha256": "ecd8f9b8c70c8960fe61a43647d5cfaa0fe256151aad3febc533d60f2c76f4d1",
+   "size": 725272610,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -858,11 +858,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-19T11:09:26Z",
-   "sha256": "460aad022a2c6c67e30efeda370ac2ca227f547ed6df42c5cdcbbf17aa9bef92",
-   "size": 17233000,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.149/ReelTV.ipa",
-   "version": "0.1.149"
+   "published": "2026-12-19T12:25:50Z",
+   "sha256": "8962de080b9c889435e0a40a0485ee94b5a2d3621e0b2f16957796a8ccda0125",
+   "size": 18682215,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.151/ReelTV.ipa",
+   "version": "0.1.151"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -927,13 +927,13 @@
    "version": "6.1"
   },
   "sofabrowse": {
-   "fileName": "tvOSofaBrowse-2.22.12-unsigned.ipa",
+   "fileName": "tvOSofaBrowse-2.22.13-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-19T11:40:31Z",
-   "sha256": "d73456567e16754f5f402f06302d1b15eeb0c326a30f55c1f59be65fcb3c4339",
-   "size": 23968668,
-   "url": "https://github.com/just-better-code/tvOSofaBrowse/releases/download/v2.22.12/tvOSofaBrowse-2.22.12-unsigned.ipa",
-   "version": "2.22.12"
+   "published": "2026-12-19T13:58:57Z",
+   "sha256": "cf3da1105fad3f832f73c22bd9275fe3f0de98e3744618d4629455640cef5853",
+   "size": 23988963,
+   "url": "https://github.com/just-better-code/tvOSofaBrowse/releases/download/v2.22.13/tvOSofaBrowse-2.22.13-unsigned.ipa",
+   "version": "2.22.13"
   },
   "soh": {
    "fileName": "Ship-of-Harkinian-9.3.2-ports.3-tvOS-unsigned.ipa",
@@ -1091,11 +1091,11 @@
   "tubehaus": {
    "fileName": "TubeHaus-AppleTV-beta.ipa",
    "prerelease": false,
-   "published": "2026-12-12T06:16:12Z",
-   "sha256": "9953a62fb162be36c8e3c764b43342adcb43edd5c81ee46d865d28bc18df68d6",
-   "size": 1305051,
-   "url": "https://github.com/biolend83/tubehaus/releases/download/app-v2.9.0/TubeHaus-AppleTV-beta.ipa",
-   "version": "2.9.0"
+   "published": "2026-12-19T12:49:47Z",
+   "sha256": "0fab2d0b2cc393d3178a5082cfadd7b07acf2df35a5f5d39d7c28092768827d5",
+   "size": 1549261,
+   "url": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.0/TubeHaus-AppleTV-beta.ipa",
+   "version": "3.0.0"
   },
   "tvbrowser": {
    "fileName": "TVBrowser-tvOS.ipa",
@@ -1226,9 +1226,9 @@
   "wujatv": {
    "fileName": "WujaTV.ipa",
    "prerelease": false,
-   "published": "2026-12-15T01:02:12Z",
-   "sha256": "e1739c3f32dac778bb94a6a95f1747c541ff0ae7696b4cd239896acd2c684d3c",
-   "size": 20879399,
+   "published": "2026-12-19T15:56:53Z",
+   "sha256": "0ddd52cb44f25c058769add995b4af54e62d53c2f8ac79bf0cf9a58e5aabefd1",
+   "size": 20879491,
    "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.24.0/WujaTV.ipa",
    "version": "3.24.0"
   },
@@ -1269,5 +1269,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-19T12:06:02Z"
+ "generated": "2026-12-19T17:04:03Z"
 }
