@@ -415,13 +415,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.10.01-154-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.10.02-155-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-15T12:01:23Z",
-   "sha256": "1011383394c875c7c4f5f2d61ee07c1c16611f82538d1d6b5736123f7350bfa8",
-   "size": 20197959,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.01/InputStreamPlayer-tvOS-0.10.01-154-unsigned.ipa",
-   "version": "0.10.01"
+   "published": "2026-12-20T09:03:13Z",
+   "sha256": "17552c274bfe433e89b423f1c3cb6baa0a20b1ab3a9bde276b8a2c4d85245aa0",
+   "size": 20197958,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.02/InputStreamPlayer-tvOS-0.10.02-155-unsigned.ipa",
+   "version": "0.10.02"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -849,11 +849,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-19T12:25:50Z",
-   "sha256": "8962de080b9c889435e0a40a0485ee94b5a2d3621e0b2f16957796a8ccda0125",
-   "size": 18682215,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.151/ReelTV.ipa",
-   "version": "0.1.151"
+   "published": "2026-12-20T09:00:27Z",
+   "sha256": "88a0b5d5d11325dc056be01a79098f1a0328ae77284f4730bcdc46ebac10ce22",
+   "size": 18729864,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.156/ReelTV.ipa",
+   "version": "0.1.156"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -909,13 +909,13 @@
    "version": "0.1-beta"
   },
   "smarttube": {
-   "fileName": "SmartTube-6.1.ipa",
+   "fileName": "SmartTube-6.1.1.ipa",
    "prerelease": false,
-   "published": "2026-12-15T19:44:34Z",
-   "sha256": "768e556a36a7c64e8b7ba508823df19b93e2728b4a91236a41a3ca26982d97ff",
-   "size": 2980299,
-   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v6.1/SmartTube-6.1.ipa",
-   "version": "6.1"
+   "published": "2026-12-20T11:22:28Z",
+   "sha256": "025639c32778a656c0b1271cfd6f0e89f1722dda41d939bb814e61ea3fea9447",
+   "size": 3076567,
+   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v6.1.1/SmartTube-6.1.1.ipa",
+   "version": "6.1.1"
   },
   "sofabrowse": {
    "fileName": "tvOSofaBrowse-2.22.13-unsigned.ipa",
@@ -1116,13 +1116,13 @@
    "version": "1.0.0"
   },
   "unbound": {
-   "fileName": "Unbound-tvOS-beta5.ipa",
+   "fileName": "Unbound-tvOS-beta6.ipa",
    "prerelease": true,
-   "published": "2026-12-17T00:32:26Z",
-   "sha256": "e3ed69cde5ad4d13a42185d0686748878b23112310fb7c0a14275279fb1f7f66",
-   "size": 48515544,
-   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.5/Unbound-tvOS-beta5.ipa",
-   "version": "0.13.12-beta.5"
+   "published": "2026-12-20T08:26:50Z",
+   "sha256": "699ef956ec604b7dc09892a1596054c747684377bd8e3b59674ce196a5f456ec",
+   "size": 48512308,
+   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.6/Unbound-tvOS-beta6.ipa",
+   "version": "0.13.12-beta.6"
   },
   "uuremote": {
    "fileName": "UURemoteTV-unsigned.ipa",
@@ -1154,11 +1154,11 @@
   "venera": {
    "fileName": "VeneraTV_unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-08T10:53:07Z",
-   "sha256": "f837b6f84dd9cc06acd219b52d4a3ea51cd15ba2c347b8768c8a2f7281982ccf",
-   "size": 4942825,
-   "url": "https://github.com/xj-201/venera-tvos/releases/download/v1.0.0-pre.20261208.1/VeneraTV_unsigned.ipa",
-   "version": "1.0.0-pre.20261208.1"
+   "published": "2026-12-20T10:18:56Z",
+   "sha256": "cafa0c079691af14ff920fc8cfdfc5abfa04554aa6a20df7447637feade5f187",
+   "size": 5131906,
+   "url": "https://github.com/xj-201/venera-tvos/releases/download/v1.0.0-pre.20261220.1/VeneraTV_unsigned.ipa",
+   "version": "1.0.0-pre.20261220.1"
   },
   "visionmpv": {
    "fileName": "VisionMPV-tvOS-arm64-v1.38.28-b30-unsigned.ipa",
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-20T08:10:30Z"
+ "generated": "2026-12-20T14:32:41Z"
 }
