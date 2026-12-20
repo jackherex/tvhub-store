@@ -163,13 +163,13 @@
    "version": "0.1.1"
   },
   "bluebox": {
-   "fileName": "Bluebox-tv-1.3.2.ipa",
+   "fileName": "Bluebox-tv-1.4.0.ipa",
    "prerelease": false,
-   "published": "2026-12-11T07:54:32Z",
-   "sha256": "b885ea53219d342586b793936f81d108f9595a644aa5fc2e751f13a8aee4dd99",
-   "size": 36958024,
-   "url": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.3.2/Bluebox-tv-1.3.2.ipa",
-   "version": "1.3.2"
+   "published": "2026-12-20T00:24:54Z",
+   "sha256": "d420b312bc1757d107f5459c4679ebeba0800b57d77e3471bec1896f2ef91a88",
+   "size": 39567976,
+   "url": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.4.0/Bluebox-tv-1.4.0.ipa",
+   "version": "1.4.0"
   },
   "boosteroid": {
    "fileName": "BoosteroidATV-2026.08.14.ipa",
@@ -351,15 +351,6 @@
    "url": "https://github.com/guitengyue/GIPTV/releases/download/v1.0.1/GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
    "version": "1.0.1"
   },
-  "goattv": {
-   "fileName": "GoatTV.ipa",
-   "prerelease": false,
-   "published": "2026-12-10T23:23:49Z",
-   "sha256": "78adb7a796e761e733a2c02e49c58e3306d17437e1a851a7f26630cae1c22aa2",
-   "size": 31275347,
-   "url": "https://github.com/GOAThings/GoatTV/releases/download/v0.24.1/GoatTV.ipa",
-   "version": "0.24.1"
-  },
   "guevenplayer": {
    "fileName": "GuevenPlayer-tvOS-unsigned.ipa",
    "prerelease": false,
@@ -534,9 +525,9 @@
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-19T15:39:09Z",
-   "sha256": "037dcf2915519bfc2d1da78005a83ac8048cc7a7db39bf3cd50cbea240c7b8d2",
-   "size": 36889388,
+   "published": "2026-12-19T23:58:34Z",
+   "sha256": "0d7ec3edc1eeefbeaeaa0368be78405e815ff309607d15a73f01378bf0323283",
+   "size": 36883909,
    "url": "https://github.com/PratoxxM/Luna/releases/download/latest/Luna-unsigned.ipa",
    "version": "latest"
   },
@@ -822,11 +813,11 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-19T11:57:44Z",
-   "sha256": "3522df7a1a246c564b53c14f6aceb1643ea4223a950d1aabb63177107a469592",
-   "size": 81104087,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.2/Plozz-tvos-unsigned.ipa",
-   "version": "079.2"
+   "published": "2026-12-20T00:30:30Z",
+   "sha256": "23b76a9da7ccee7f71f43bd147d47e90037aacf817e91ac844b11bfe5946ce26",
+   "size": 81156457,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.3/Plozz-tvos-unsigned.ipa",
+   "version": "079.3"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -936,13 +927,13 @@
    "version": "2.22.13"
   },
   "soh": {
-   "fileName": "Ship-of-Harkinian-9.3.2-ports.3-tvOS-unsigned.ipa",
+   "fileName": "Ship-of-Harkinian-9.3.3-ports.1-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-13T06:14:49Z",
-   "sha256": "5eb014d7fb5f6af8d83aa7eb5e37fc9107765ea381a178b462459edb40d60af7",
-   "size": 40083773,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.3/Ship-of-Harkinian-9.3.2-ports.3-tvOS-unsigned.ipa",
-   "version": "9.3.2-ports.3"
+   "published": "2026-12-20T00:17:30Z",
+   "sha256": "b6589cf01f08789008137dc148dda3f9b98890b57f0b107b73fe2f80c9dc99ca",
+   "size": 40094433,
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.1/Ship-of-Harkinian-9.3.3-ports.1-tvOS-unsigned.ipa",
+   "version": "9.3.3-ports.1"
   },
   "songlibamp": {
    "fileName": "SongLibAmp-tvOS-1.9.21.ipa",
@@ -1226,11 +1217,11 @@
   "wujatv": {
    "fileName": "WujaTV.ipa",
    "prerelease": false,
-   "published": "2026-12-19T15:56:53Z",
-   "sha256": "0ddd52cb44f25c058769add995b4af54e62d53c2f8ac79bf0cf9a58e5aabefd1",
-   "size": 20879491,
-   "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.24.0/WujaTV.ipa",
-   "version": "3.24.0"
+   "published": "2026-12-20T01:52:01Z",
+   "sha256": "096766936f286f9bc515f814bfde5774d6d2903c868b9ad287a5bc746a18af05",
+   "size": 20879490,
+   "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.24.1/WujaTV.ipa",
+   "version": "3.24.1"
   },
   "yattee": {
    "fileName": "Yattee-2.0.0-tvOS.ipa",
@@ -1269,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-19T23:07:53Z"
+ "generated": "2026-12-20T01:56:36Z"
 }
