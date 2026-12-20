@@ -354,11 +354,11 @@
   "guevenplayer": {
    "fileName": "GuevenPlayer-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-18T15:20:11Z",
-   "sha256": "72d4cc79792c30efa6176e517ae9d0652b4b9f24cba78c459ca49555cdc449c9",
-   "size": 29618166,
-   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.90-tvos/GuevenPlayer-tvOS-unsigned.ipa",
-   "version": "1.8.90-tvos"
+   "published": "2026-12-20T04:58:34Z",
+   "sha256": "587ff8d5b81d9359d391fc9b0974c85fd64f414f02dfb2e8adf55a0a5985d2df",
+   "size": 29657389,
+   "url": "https://github.com/mgueventuerk-sudo/GuevenPlayer-iOS-und-Apple-tvOS/releases/download/v1.8.92-tvos/GuevenPlayer-tvOS-unsigned.ipa",
+   "version": "1.8.92-tvos"
   },
   "hatv": {
    "fileName": "HomeAssistantTV-unsigned.ipa",
@@ -525,9 +525,9 @@
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-19T23:58:34Z",
-   "sha256": "0d7ec3edc1eeefbeaeaa0368be78405e815ff309607d15a73f01378bf0323283",
-   "size": 36883909,
+   "published": "2026-12-20T04:07:01Z",
+   "sha256": "e1c5eefc4c0885d819f9564fde2df12cbcf81f0321fda1d09bb68e27b75367b1",
+   "size": 36885389,
    "url": "https://github.com/PratoxxM/Luna/releases/download/latest/Luna-unsigned.ipa",
    "version": "latest"
   },
@@ -831,9 +831,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-19T12:16:21Z",
-   "sha256": "ecd8f9b8c70c8960fe61a43647d5cfaa0fe256151aad3febc533d60f2c76f4d1",
-   "size": 725272610,
+   "published": "2026-12-20T06:18:16Z",
+   "sha256": "bd13b18791f9c9a863fb2bd083a62a77a8fc1fe531ef9a561e43439db19ce35b",
+   "size": 725292812,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1082,11 +1082,11 @@
   "tubehaus": {
    "fileName": "TubeHaus-AppleTV-beta.ipa",
    "prerelease": false,
-   "published": "2026-12-19T12:49:47Z",
-   "sha256": "0fab2d0b2cc393d3178a5082cfadd7b07acf2df35a5f5d39d7c28092768827d5",
-   "size": 1549261,
-   "url": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.0/TubeHaus-AppleTV-beta.ipa",
-   "version": "3.0.0"
+   "published": "2026-12-20T03:39:29Z",
+   "sha256": "d3fce86e616cece2e4f6720b2684a4a3e6a4cd6c0eeaef9cfcf1480d86204b1b",
+   "size": 1556814,
+   "url": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-AppleTV-beta.ipa",
+   "version": "3.0.1"
   },
   "tvbrowser": {
    "fileName": "TVBrowser-tvOS.ipa",
@@ -1134,13 +1134,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.17-tvos.ipa",
+   "fileName": "Vela-0.3.18-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-19T01:38:33Z",
-   "sha256": "dac08ef670188888bbfa85fa0b5a40f1256504b9d5525c2cfa69aa90b2720908",
-   "size": 57706883,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.17/Vela-0.3.17-tvos.ipa",
-   "version": "0.3.17"
+   "published": "2026-12-20T03:53:02Z",
+   "sha256": "50827e32b76a0be366539cf24e84ff535188d7ad4a7e809e48d5481152340d1f",
+   "size": 57731208,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.18/Vela-0.3.18-tvos.ipa",
+   "version": "0.3.18"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1217,11 +1217,11 @@
   "wujatv": {
    "fileName": "WujaTV.ipa",
    "prerelease": false,
-   "published": "2026-12-20T01:52:01Z",
-   "sha256": "096766936f286f9bc515f814bfde5774d6d2903c868b9ad287a5bc746a18af05",
-   "size": 20879490,
-   "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.24.1/WujaTV.ipa",
-   "version": "3.24.1"
+   "published": "2026-12-20T03:30:13Z",
+   "sha256": "f77649fd3818db4aa9dcb60fd12126c75d9b0b320cf0189ecfd31ed327b313a6",
+   "size": 20911998,
+   "url": "https://github.com/kowalioza/wujatv/releases/download/tv-3.25.0/WujaTV.ipa",
+   "version": "3.25.0"
   },
   "yattee": {
    "fileName": "Yattee-2.0.0-tvOS.ipa",
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-20T01:56:36Z"
+ "generated": "2026-12-20T08:10:30Z"
 }
