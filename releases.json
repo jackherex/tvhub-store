@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-c05df5b.ipa",
+   "fileName": "Aether-tvos-unsigned-7dc52fd.ipa",
    "prerelease": true,
-   "published": "2026-12-17T21:12:56Z",
-   "sha256": "fcb8bcbd0e56fb3243abeb03b7f5cf8d53ff3e4e04ec2ec0b961e09dcb44cd52",
-   "size": 2444741,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.2/Aether-tvos-unsigned-c05df5b.ipa",
-   "version": "0.2.4-beta.2"
+   "published": "2026-12-20T20:57:50Z",
+   "sha256": "7ba78655587e1b922c99919b39dc992823242696cf7d1bf12c723e4df8c8fef9",
+   "size": 2444956,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.3/Aether-tvos-unsigned-7dc52fd.ipa",
+   "version": "0.2.4-beta.3"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -579,11 +579,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-15T22:39:49Z",
-   "sha256": "d5e5e501100730c5197257a4669568d393f5b7f34d08f3aa7d64a3f66016cff0",
-   "size": 22024229,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.45/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.45"
+   "published": "2026-12-20T21:34:40Z",
+   "sha256": "6cf79f532e3d8daee5b48f5945c27ae37909b3453f3c46496e4f6351fd1af9a0",
+   "size": 22078181,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.46/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.46"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -703,22 +703,22 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.6.3-tvos.ipa",
+   "fileName": "Noonix-TV-1.7.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-18T00:46:05Z",
-   "sha256": "08b3890a48bd9acbbae6c0fbd62e035113b37e7e2fc360af3bd70839f3be0c56",
-   "size": 27220072,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.3/Noonix-TV-1.6.3-tvos.ipa",
-   "version": "1.6.3"
+   "published": "2026-12-20T23:03:22Z",
+   "sha256": "eb14f9f0fbf026d251012ca7e52bd8901a5a66bae212310c055cb9bf1336ecdf",
+   "size": 27263910,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.7.0/Noonix-TV-1.7.0-tvos.ipa",
+   "version": "1.7.0"
   },
   "nuvio": {
-   "fileName": "NuvioTV-3.5.9-unsigned-release.ipa",
+   "fileName": "NuvioTV-3.6.0-unsigned-release.ipa",
    "prerelease": false,
-   "published": "2026-12-18T21:24:25Z",
-   "sha256": "21300ece32d81e7564536a3694a625b46bee0e2f70bda4d04def5e82f3ff4599",
-   "size": 125163019,
-   "url": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa",
-   "version": "3.5.9"
+   "published": "2026-12-20T22:06:30Z",
+   "sha256": "5a6b4f93fb9fba8f550901a9319bea1731de19e2d1445c0251ebbdd01958afd2",
+   "size": 126227667,
+   "url": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.0/NuvioTV-3.6.0-unsigned-release.ipa",
+   "version": "3.6.0"
   },
   "nuviotv": {
    "fileName": "NuvioTV.ipa",
@@ -831,9 +831,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-20T06:18:16Z",
-   "sha256": "bd13b18791f9c9a863fb2bd083a62a77a8fc1fe531ef9a561e43439db19ce35b",
-   "size": 725292812,
+   "published": "2026-12-20T23:19:49Z",
+   "sha256": "53320f456095a316122fea68b1ad3f2bf584b11d55c9b00718846289328c82a5",
+   "size": 725564421,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-20T19:20:27Z"
+ "generated": "2026-12-20T23:34:29Z"
 }
