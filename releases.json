@@ -813,11 +813,11 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-20T00:30:30Z",
-   "sha256": "23b76a9da7ccee7f71f43bd147d47e90037aacf817e91ac844b11bfe5946ce26",
-   "size": 81156457,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.3/Plozz-tvos-unsigned.ipa",
-   "version": "079.3"
+   "published": "2026-12-21T04:44:34Z",
+   "sha256": "8bb8b12154807ac310645c133c7b1234630a669c6c5b37634038eb6065d62a76",
+   "size": 99378865,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/079.4/Plozz-tvos-unsigned.ipa",
+   "version": "079.4"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -831,9 +831,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-20T23:19:49Z",
-   "sha256": "53320f456095a316122fea68b1ad3f2bf584b11d55c9b00718846289328c82a5",
-   "size": 725564421,
+   "published": "2026-12-21T04:04:18Z",
+   "sha256": "27f879223bda2881bcb564c1d73f77d8846917317414d01e9044e74a4f491cc2",
+   "size": 752594199,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-20T23:34:29Z"
+ "generated": "2026-12-21T05:40:18Z"
 }
