@@ -415,13 +415,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.10.03-156-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.10.05-158-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-21T15:16:22Z",
-   "sha256": "5aa81d9a3ab1613dc9d43a2417c77706fa4157159611362813e1aeecad3a14f2",
-   "size": 20214045,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.03/InputStreamPlayer-tvOS-0.10.03-156-unsigned.ipa",
-   "version": "0.10.03"
+   "published": "2026-12-21T21:04:04Z",
+   "sha256": "0891669e0fb56e52c351590eea0ec9220774c990e394d054a1a87b9f2c1420f5",
+   "size": 20222583,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.05/InputStreamPlayer-tvOS-0.10.05-158-unsigned.ipa",
+   "version": "0.10.05"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -433,13 +433,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-2.41.ipa",
+   "fileName": "KDTIVI-tvOS-2.42.ipa",
    "prerelease": false,
-   "published": "2026-12-11T22:40:52Z",
-   "sha256": "b1b05753e3c1d0e9396ce2b793343b90ab6c6e294c93f940170a1cbdcc1a443b",
-   "size": 68225367,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.41/KDTIVI-tvOS-2.41.ipa",
-   "version": "2.41"
+   "published": "2026-12-21T21:44:09Z",
+   "sha256": "730589f250c1dcdaa92f205a3e675316a89ec60e6bed9a766b88bd4685faf606",
+   "size": 72687684,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.42/KDTIVI-tvOS-2.42.ipa",
+   "version": "2.42"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -579,11 +579,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-21T12:46:02Z",
-   "sha256": "2497539e553130c88103fe080ac80d342aff243713c2c9e69f3503284ced4cad",
-   "size": 22094824,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.47/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.47"
+   "published": "2026-12-21T17:09:59Z",
+   "sha256": "9aee41cf979132b724c619a920ca2d318368da8f1721b3dd01a847a3f1f2aaa0",
+   "size": 22099334,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.48/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.48"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -723,11 +723,11 @@
   "nuviotv": {
    "fileName": "NuvioTV.ipa",
    "prerelease": false,
-   "published": "2026-12-15T06:14:18Z",
-   "sha256": "06899cc09b75c18ef4897dc2cbd10da3dc0dd8cc1a287cd543125ea9104b4ddf",
-   "size": 44144375,
-   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.29/NuvioTV.ipa",
-   "version": "0.3.0-beta.29"
+   "published": "2026-12-21T20:19:42Z",
+   "sha256": "fbd30db1f1a912b11c16e6cddce5009babb198afb4e6e8604760e4ed1807d063",
+   "size": 44790731,
+   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.30/NuvioTV.ipa",
+   "version": "0.3.0-beta.30"
   },
   "nuviovatax": {
    "fileName": "Nuvio-1.0.85-tvOS-unsigned.ipa",
@@ -849,11 +849,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-21T07:25:42Z",
-   "sha256": "a6e0c9efda5b754bbf65cb03953b84095de65faeecbc011dc76df2add56a629d",
-   "size": 18744740,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.160/ReelTV.ipa",
-   "version": "0.1.160"
+   "published": "2026-12-21T16:51:05Z",
+   "sha256": "79620d90de6361aece4caccf8368d3714c20a41bff0428920f58784a200d136d",
+   "size": 19182928,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.165/ReelTV.ipa",
+   "version": "0.1.165"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -1053,13 +1053,13 @@
    "version": "1.0.0"
   },
   "tigerest": {
-   "fileName": "TigerestTheater-3.3.5-tvos.ipa",
+   "fileName": "TigerestTheater-3.3.6-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-15T22:48:50Z",
-   "sha256": "2316d40b5106cba5f20df6cf5e589a643c0134e5efd92377e3af96e2234faf42",
-   "size": 42392771,
-   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.5/TigerestTheater-3.3.5-tvos.ipa",
-   "version": "3.3.5"
+   "published": "2026-12-21T22:10:30Z",
+   "sha256": "c06c0cab1a8152be5cb93f87d744e71e6ceeef2ce617f213d1e5cd31a0492d7b",
+   "size": 38426221,
+   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.6/TigerestTheater-3.3.6-tvos.ipa",
+   "version": "3.3.6"
   },
   "tortuga": {
    "fileName": "tortuga-tvos.ipa",
@@ -1134,13 +1134,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.19-tvos.ipa",
+   "fileName": "Vela-0.3.21-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-21T14:32:59Z",
-   "sha256": "c7acdf04d512911c55680ead1fbb2fdf726495a6b2dea5024bc4bd2193239f7a",
-   "size": 57733402,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.19/Vela-0.3.19-tvos.ipa",
-   "version": "0.3.19"
+   "published": "2026-12-21T22:54:31Z",
+   "sha256": "59a004588471e770c1729384512848926e5acfac09fa85bbcecfa3e09c08d0c2",
+   "size": 57735199,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.21/Vela-0.3.21-tvos.ipa",
+   "version": "0.3.21"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-21T15:19:11Z"
+ "generated": "2026-12-21T23:01:49Z"
 }
