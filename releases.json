@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-7dc52fd.ipa",
+   "fileName": "Aether-tvos-unsigned-9307e29.ipa",
    "prerelease": true,
-   "published": "2026-12-20T20:57:50Z",
-   "sha256": "7ba78655587e1b922c99919b39dc992823242696cf7d1bf12c723e4df8c8fef9",
-   "size": 2444956,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.3/Aether-tvos-unsigned-7dc52fd.ipa",
-   "version": "0.2.4-beta.3"
+   "published": "2026-12-22T18:54:52Z",
+   "sha256": "170426cc48ecf1d5a81a2598b89527f6a3acf259054de7d0bce8ff1b5ff95882",
+   "size": 2446251,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.4/Aether-tvos-unsigned-9307e29.ipa",
+   "version": "0.2.4-beta.4"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -289,13 +289,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.7.3-tvos.ipa",
+   "fileName": "Enji-0.7.4-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-18T13:39:17Z",
-   "sha256": "3cd973049ee8993c5d20a5dc46faa317db9c3726bf1b931159c736f76b1c22e3",
-   "size": 8580000,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.3/Enji-0.7.3-tvos.ipa",
-   "version": "0.7.3"
+   "published": "2026-12-22T16:11:26Z",
+   "sha256": "820f7beb1e986da80f8f1a4c2a6a2d5c3a6265eead451d040fe7797292f03335",
+   "size": 8841726,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.4/Enji-0.7.4-tvos.ipa",
+   "version": "0.7.4"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -415,13 +415,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.10.05-158-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.11.00-159-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-21T21:04:04Z",
-   "sha256": "0891669e0fb56e52c351590eea0ec9220774c990e394d054a1a87b9f2c1420f5",
-   "size": 20222583,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.05/InputStreamPlayer-tvOS-0.10.05-158-unsigned.ipa",
-   "version": "0.10.05"
+   "published": "2026-12-22T13:05:57Z",
+   "sha256": "444ab9703dd22db1407ee1cefdc658168241acba1921ed5f922461915c566999",
+   "size": 20316220,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.11.00/InputStreamPlayer-tvOS-0.11.00-159-unsigned.ipa",
+   "version": "0.11.00"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -433,13 +433,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-2.42.ipa",
+   "fileName": "KDTIVI-tvOS-2.43.ipa",
    "prerelease": false,
-   "published": "2026-12-21T21:44:09Z",
-   "sha256": "730589f250c1dcdaa92f205a3e675316a89ec60e6bed9a766b88bd4685faf606",
-   "size": 72687684,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.42/KDTIVI-tvOS-2.42.ipa",
-   "version": "2.42"
+   "published": "2026-12-22T18:06:42Z",
+   "sha256": "876ef70cf1253c95c3800c3ebae7abb4f17c5a1b565bf0c4a740bd7a14cc15cf",
+   "size": 72839930,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.43/KDTIVI-tvOS-2.43.ipa",
+   "version": "2.43"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -568,13 +568,13 @@
    "version": "2022.5"
   },
   "marcomovie": {
-   "fileName": "MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa",
+   "fileName": "MarcoMovie-0.2.2-tvos-appletv-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-13T01:34:49Z",
-   "sha256": "941250f67018166e9e2232da29073a0538a3ab551fa292f2d4637ab792c4abeb",
-   "size": 4901180,
-   "url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa",
-   "version": "0.2.1"
+   "published": "2026-12-19T16:08:08Z",
+   "sha256": "98bf35c341e3d0bee4565cf6cdcd30050649b2cd447e8120e6d571b56338336e",
+   "size": 4966252,
+   "url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-tvos-appletv-unsigned.ipa",
+   "version": "0.2.2"
   },
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
@@ -849,11 +849,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-22T11:27:39Z",
-   "sha256": "8edc8317013236303cba3f273fce4cf7858f650e970a7d270d78bffda954d7a1",
-   "size": 19356303,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.185/ReelTV.ipa",
-   "version": "0.1.185"
+   "published": "2026-12-22T17:09:55Z",
+   "sha256": "9d5ef706f4e13d887d7b50209a1963a46a3d18fbaa625c3d1c6d4e43e59d071d",
+   "size": 19373849,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.197/ReelTV.ipa",
+   "version": "0.1.197"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-22T11:37:25Z"
+ "generated": "2026-12-22T19:20:50Z"
 }
