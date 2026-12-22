@@ -579,11 +579,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-22T01:07:45Z",
-   "sha256": "2a2290cb633cd57802ef21521730133c7c9ece04c070ea8586363319b655bc18",
-   "size": 22331577,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.49/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.49"
+   "published": "2026-12-22T09:23:57Z",
+   "sha256": "6210907b621d26a5a7ed12c36e1fc593a5f24354c831366f9ccf0079a9ee9225",
+   "size": 22662660,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.51/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.51"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -831,9 +831,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-21T11:06:39Z",
-   "sha256": "c2b8f63080958c485fb885bd4f8c0929ca27dca2009e20e54b69c55447cb45e3",
-   "size": 754098830,
+   "published": "2026-12-22T09:07:57Z",
+   "sha256": "b22a0b8fe44dd9dada91bd0d360f196a77dc01d4929e04ada76c95cb6320c24f",
+   "size": 754112591,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -849,11 +849,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-21T16:51:05Z",
-   "sha256": "79620d90de6361aece4caccf8368d3714c20a41bff0428920f58784a200d136d",
-   "size": 19182928,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.165/ReelTV.ipa",
-   "version": "0.1.165"
+   "published": "2026-12-22T11:27:39Z",
+   "sha256": "8edc8317013236303cba3f273fce4cf7858f650e970a7d270d78bffda954d7a1",
+   "size": 19356303,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.185/ReelTV.ipa",
+   "version": "0.1.185"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -1046,9 +1046,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-18T07:23:52Z",
-   "sha256": "d75850bcc86b4ae2c1825acc6b0faa408df3b69a19758e68781e02156d2e28a3",
-   "size": 36333744,
+   "published": "2026-12-22T11:34:17Z",
+   "sha256": "a2963728b2a59c89178600e9369ac116d0f18da0be4ccf280d7c83f1294857bd",
+   "size": 59281725,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1071,13 +1071,13 @@
    "version": "1.0.0"
   },
   "trove": {
-   "fileName": "Trove-1.2.0.ipa",
+   "fileName": "Trove-1.4.0-iOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-11-22T04:26:31Z",
-   "sha256": "b744a12e18a12c1102729ba42031dba4f6f4447c3ad065137631f00117102fe3",
-   "size": 23126493,
-   "url": "https://github.com/mohammodmashrur/trove/releases/download/v1.2.0/Trove-1.2.0.ipa",
-   "version": "1.2.0"
+   "published": "2026-12-22T07:07:15Z",
+   "sha256": "f50bb54a4085e43ebbeebf37c779925f198cd5edce27c6eab2842a849a46126e",
+   "size": 12085303,
+   "url": "https://github.com/mohammodmashrur/trove/releases/download/v1.4.0/Trove-1.4.0-iOS-unsigned.ipa",
+   "version": "1.4.0"
   },
   "tubehaus": {
    "fileName": "TubeHaus-AppleTV-beta.ipa",
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-22T03:56:45Z"
+ "generated": "2026-12-22T11:37:25Z"
 }
