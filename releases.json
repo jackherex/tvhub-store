@@ -10,13 +10,13 @@
    "version": "5.0.1.ports.8"
   },
   "accessibleiptv": {
-   "fileName": "AccessibleIPTV-0.8.14-tvOS.ipa",
+   "fileName": "AccessibleIPTV-0.8.17-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-12T15:36:24Z",
-   "sha256": "f7f6f30b840cdf70ac534b96cb1c15f1fe5f8bc8683ec2f88dd76b1407cb3a65",
-   "size": 27162961,
-   "url": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/download/v0.8.14/AccessibleIPTV-0.8.14-tvOS.ipa",
-   "version": "0.8.14"
+   "published": "2026-12-23T05:37:44Z",
+   "sha256": "029473651846497625dfa0850c455beb0b2f7a247b34df956a063f9288047fff",
+   "size": 27192757,
+   "url": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/download/v0.8.17/AccessibleIPTV-0.8.17-tvOS.ipa",
+   "version": "0.8.17"
   },
   "aerio": {
    "fileName": "Aerio_tvOS_1.8.45.ipa",
@@ -127,13 +127,13 @@
    "version": "1.3.6"
   },
   "aurora": {
-   "fileName": "Aurora-AppleTV-0.1.0-104-unsigned.ipa",
+   "fileName": "Aurora-AppleTV-0.1.0-106-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-13T08:18:09Z",
-   "sha256": "e06ce992413c3cdcf81e126eed67d96fe04e42ac48669ea501558178d5111a4b",
-   "size": 25241086,
-   "url": "https://github.com/popolski/aurora-tv/releases/download/build-104/Aurora-AppleTV-0.1.0-104-unsigned.ipa",
-   "version": "104"
+   "published": "2026-12-23T05:06:55Z",
+   "sha256": "d7a54f1f3228dc794ffb0fff677712b374dea70067420c3993e0816124666458",
+   "size": 25284579,
+   "url": "https://github.com/popolski/aurora-tv/releases/download/build-106/Aurora-AppleTV-0.1.0-106-unsigned.ipa",
+   "version": "106"
   },
   "beeb": {
    "fileName": "Beeb-0.11.0-public-unsigned.ipa",
@@ -579,11 +579,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-22T23:42:53Z",
-   "sha256": "bce571e3c1d46aaf03f6f1de9ace7271f302d579eefe96f26b07c766e3f89b68",
-   "size": 22694450,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.52/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.52"
+   "published": "2026-12-23T06:05:45Z",
+   "sha256": "96cf4a5b872944caaaf5fbd6a4ad34bda4ba2919c66eaf6c979e6f3fb7113302",
+   "size": 22809013,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.53/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.53"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -831,9 +831,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-22T23:41:21Z",
-   "sha256": "81d298c9983907da0c4e73d36fa7ce4856787cd95238cb767d3068603332846c",
-   "size": 754200540,
+   "published": "2026-12-23T00:42:31Z",
+   "sha256": "d8a894abb4136cccda2c18b821ba31ed1f7b35b6f5e28cbca6194cb273c801bc",
+   "size": 754200571,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1046,9 +1046,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-22T11:34:17Z",
-   "sha256": "a2963728b2a59c89178600e9369ac116d0f18da0be4ccf280d7c83f1294857bd",
-   "size": 59281725,
+   "published": "2026-12-23T03:40:32Z",
+   "sha256": "0eb9eafa6de19176979d267b091e3e639a4ef2ffd3f3d30a63d4bec24246889d",
+   "size": 59281786,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1260,5 +1260,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-23T00:30:25Z"
+ "generated": "2026-12-23T07:16:06Z"
 }
