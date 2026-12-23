@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-9307e29.ipa",
+   "fileName": "Aether-tvos-unsigned-98dc878.ipa",
    "prerelease": true,
-   "published": "2026-12-22T18:54:52Z",
-   "sha256": "170426cc48ecf1d5a81a2598b89527f6a3acf259054de7d0bce8ff1b5ff95882",
-   "size": 2446251,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.4/Aether-tvos-unsigned-9307e29.ipa",
-   "version": "0.2.4-beta.4"
+   "published": "2026-12-23T19:47:44Z",
+   "sha256": "85ef6bbb869b069c5e7349a0368247e89b227ba22972726416712eab6caf3bbc",
+   "size": 2446255,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.5/Aether-tvos-unsigned-98dc878.ipa",
+   "version": "0.2.4-beta.5"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-23T06:05:45Z",
-   "sha256": "96cf4a5b872944caaaf5fbd6a4ad34bda4ba2919c66eaf6c979e6f3fb7113302",
-   "size": 22809013,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.53/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.53"
+   "published": "2026-12-23T15:15:44Z",
+   "sha256": "4a5d353f08673a22501ab5972b641273a94fdc44d4f004f50862b3512ccc7d60",
+   "size": 22891363,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.54/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.54"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -624,11 +624,11 @@
   "monktv": {
    "fileName": "MonkTV-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-18T18:08:49Z",
-   "sha256": "de821333e083b63c672b38dcfd019436cf051183925d51240665d9dd00024ad5",
-   "size": 26242057,
-   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.2.0-alpha/MonkTV-tvos-unsigned.ipa",
-   "version": "0.2.0-alpha"
+   "published": "2026-12-23T15:03:42Z",
+   "sha256": "436316b7b66b83351233002500912e0921e391bda44cce0c7e95ba613cd49970",
+   "size": 26292764,
+   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.3.0-alpha/MonkTV-tvos-unsigned.ipa",
+   "version": "0.3.0-alpha"
   },
   "moonfin": {
    "fileName": "Moonfin_tvOS_v3.2.0.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-23T09:13:34Z",
-   "sha256": "60c4ab58b4b1c9ac0cf48a34de9df914b4a33be1ac753711a545842ce5cfb447",
-   "size": 754297443,
+   "published": "2026-12-23T19:49:13Z",
+   "sha256": "e4d37014a064c4ac2de99faea5d80258f6145dad967f8b0c21951feeadf6784b",
+   "size": 754301228,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-23T14:57:13Z"
+ "generated": "2026-12-23T20:42:16Z"
 }
