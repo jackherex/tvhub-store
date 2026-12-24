@@ -795,11 +795,11 @@
   "plezy": {
    "fileName": "plezy-tvos.ipa",
    "prerelease": true,
-   "published": "2026-12-18T19:42:51Z",
-   "sha256": "8018c1c373f9d5739f11218f61f15b3dc9a85614d78d89db4fd0ad65da2c6cbb",
-   "size": 64630186,
-   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.12/plezy-tvos.ipa",
-   "version": "3.0.0-beta.12"
+   "published": "2026-12-24T07:28:23Z",
+   "sha256": "dd0a38506ea79d61d16b3844621f741e81976a1df8da405f2da50177f3f51075",
+   "size": 64141036,
+   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.13/plezy-tvos.ipa",
+   "version": "3.0.0-beta.13"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-24T00:36:36Z",
-   "sha256": "4d8c83a9dc8b12c96fffbe1a90777d8429cb627753ac15c923defdabbc6e2f9f",
-   "size": 754351703,
+   "published": "2026-12-24T04:01:39Z",
+   "sha256": "85b75a9ca44614ccd06a38b4096043e0521880f1ed974e23b129411ce9a23803",
+   "size": 754350597,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -900,13 +900,13 @@
    "version": "0.1-beta"
   },
   "smarttube": {
-   "fileName": "SmartTube-6.1.1.ipa",
+   "fileName": "SmartTube-6.2.ipa",
    "prerelease": false,
-   "published": "2026-12-20T11:22:28Z",
-   "sha256": "025639c32778a656c0b1271cfd6f0e89f1722dda41d939bb814e61ea3fea9447",
-   "size": 3076567,
-   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v6.1.1/SmartTube-6.1.1.ipa",
-   "version": "6.1.1"
+   "published": "2026-12-24T03:00:50Z",
+   "sha256": "765f3be1d27cb4d13c4cc1b99c47d2dbb6e0bf6c71ad11644b18970bde03118c",
+   "size": 4768634,
+   "url": "https://github.com/Lacrowx/smarttube-tvos/releases/download/v6.2/SmartTube-6.2.ipa",
+   "version": "6.2"
   },
   "sofabrowse": {
    "fileName": "tvOSofaBrowse-2.22.13-unsigned.ipa",
@@ -1037,9 +1037,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-23T11:14:55Z",
-   "sha256": "05fd612a305eb1175bf01bafcc53d904fa67466f03775449a95c7b9e49d1f118",
-   "size": 59304056,
+   "published": "2026-12-24T08:11:27Z",
+   "sha256": "689829405365d1dc832c42fa10afa7cb42fac7232a55985e350891737e1e5814",
+   "size": 59347834,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1125,13 +1125,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.21-tvos.ipa",
+   "fileName": "Vela-0.3.23-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-21T22:54:31Z",
-   "sha256": "59a004588471e770c1729384512848926e5acfac09fa85bbcecfa3e09c08d0c2",
-   "size": 57735199,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.21/Vela-0.3.21-tvos.ipa",
-   "version": "0.3.21"
+   "published": "2026-12-24T07:25:29Z",
+   "sha256": "8c22955667c17415ce6cdf8d50448fc23c4339cbe9eb13173853c96a74760e7b",
+   "size": 57770127,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.23/Vela-0.3.23-tvos.ipa",
+   "version": "0.3.23"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1152,13 +1152,13 @@
    "version": "1.0.0-pre.20261220.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.38.29-b32-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.39.1-b34-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-20T15:23:26Z",
-   "sha256": "616b0494376be68b07bb7d473a7e3d29e952a6c3391d956b267892505c5dc3d2",
-   "size": 49721055,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.29/VisionMPV-tvOS-arm64-v1.38.29-b32-unsigned.ipa",
-   "version": "1.38.29"
+   "published": "2026-12-24T04:45:54Z",
+   "sha256": "0e65937f200776dde94f52064e7e6774a65f5c139417b0011f9b53267a17a3c2",
+   "size": 61471705,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.1/VisionMPV-tvOS-arm64-v1.39.1-b34-unsigned.ipa",
+   "version": "1.39.1"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-24T01:30:04Z"
+ "generated": "2026-12-24T08:51:51Z"
 }
