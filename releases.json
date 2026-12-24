@@ -406,13 +406,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.12.03-163-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.12.04-164-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-23T12:56:36Z",
-   "sha256": "a341529fbf1a511a077ab82d610885a529c7cbe024f721ef408238e06374aa75",
-   "size": 20549604,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.03/InputStreamPlayer-tvOS-0.12.03-163-unsigned.ipa",
-   "version": "0.12.03"
+   "published": "2026-12-24T11:14:00Z",
+   "sha256": "ceda5ff3110c399aa6af609f6bf07224257ee8fd8f3668d4ac05b0b69cea7e3a",
+   "size": 20555140,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.04/InputStreamPlayer-tvOS-0.12.04-164-unsigned.ipa",
+   "version": "0.12.04"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-23T15:15:44Z",
-   "sha256": "4a5d353f08673a22501ab5972b641273a94fdc44d4f004f50862b3512ccc7d60",
-   "size": 22891363,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.54/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.54"
+   "published": "2026-12-24T12:47:40Z",
+   "sha256": "761fe6bf74774a89078e99fc6ea7eb30a77414a8639775b9dea3cc5cbd26a391",
+   "size": 21709207,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.56/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.56"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -588,11 +588,11 @@
   "mikutv": {
    "fileName": "MikuTV-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-21T12:42:45Z",
-   "sha256": "ac7cedc967b8796bfe98186dada0fc1f1b8e4423cece05efdb8345e5de8d02a8",
-   "size": 12200894,
-   "url": "https://github.com/yuchanns/MikuTV/releases/download/v0.1.11/MikuTV-tvOS.ipa",
-   "version": "0.1.11"
+   "published": "2026-12-24T16:14:17Z",
+   "sha256": "b3004abbac6ca6ea368c4b1d2b368af140c08ac248ac90cb3b91f47cf5d12739",
+   "size": 12334899,
+   "url": "https://github.com/yuchanns/MikuTV/releases/download/v0.1.12/MikuTV-tvOS.ipa",
+   "version": "0.1.12"
   },
   "mindseerr": {
    "fileName": "Mindseerr-1.5-unsigned.ipa",
@@ -721,13 +721,13 @@
    "version": "0.3.0-beta.30"
   },
   "nuviovatax": {
-   "fileName": "Nuvio-1.0.86-tvOS-unsigned.ipa",
+   "fileName": "Nuvio-1.0.88-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-23T14:20:53Z",
-   "sha256": "00b2130254288b08d81bb2dfc327d31ca91b37178d8d34638e44905624101702",
-   "size": 44311988,
-   "url": "https://github.com/vatax3/NuvioTVOS/releases/download/v1.0.86/Nuvio-1.0.86-tvOS-unsigned.ipa",
-   "version": "1.0.86"
+   "published": "2026-12-24T16:13:37Z",
+   "sha256": "8a4b991517c0a4a3412b5e31a35e33e573324b2e34b3eb95e8c11c20d3df86a2",
+   "size": 44368872,
+   "url": "https://github.com/vatax3/NuvioTVOS/releases/download/v1.0.88/Nuvio-1.0.88-tvOS-unsigned.ipa",
+   "version": "1.0.88"
   },
   "onyx": {
    "fileName": "Onyx-1.3.0-tvos.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-24T04:01:39Z",
-   "sha256": "85b75a9ca44614ccd06a38b4096043e0521880f1ed974e23b129411ce9a23803",
-   "size": 754350597,
+   "published": "2026-12-24T14:38:32Z",
+   "sha256": "cb0425a9c55f36121b1dd7bf5aa0eeab9ea3098ae30373834d36d09c968f1ced",
+   "size": 754329103,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1109,11 +1109,11 @@
   "unbound": {
    "fileName": "Unbound-tvOS-beta6.ipa",
    "prerelease": true,
-   "published": "2026-12-20T08:26:50Z",
+   "published": "2026-12-24T09:36:40Z",
    "sha256": "699ef956ec604b7dc09892a1596054c747684377bd8e3b59674ce196a5f456ec",
    "size": 48512308,
-   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.12-beta.6/Unbound-tvOS-beta6.ipa",
-   "version": "0.13.12-beta.6"
+   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.14-beta.7/Unbound-tvOS-beta6.ipa",
+   "version": "0.13.14-beta.7"
   },
   "uuremote": {
    "fileName": "UURemoteTV-unsigned.ipa",
@@ -1125,13 +1125,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.23-tvos.ipa",
+   "fileName": "Vela-0.3.24-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-24T07:25:29Z",
-   "sha256": "8c22955667c17415ce6cdf8d50448fc23c4339cbe9eb13173853c96a74760e7b",
-   "size": 57770127,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.23/Vela-0.3.23-tvos.ipa",
-   "version": "0.3.23"
+   "published": "2026-12-24T16:21:49Z",
+   "sha256": "88b5ef4aabf5a89fab3d3cb7c2332cc4f54ec42ec662201734964ba80a2062c3",
+   "size": 57763087,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.24/Vela-0.3.24-tvos.ipa",
+   "version": "0.3.24"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-24T08:51:51Z"
+ "generated": "2026-12-24T16:30:54Z"
 }
