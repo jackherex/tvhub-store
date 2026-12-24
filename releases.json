@@ -1152,13 +1152,13 @@
    "version": "1.0.0-pre.20261220.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.39.1-b34-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-24T04:45:54Z",
-   "sha256": "0e65937f200776dde94f52064e7e6774a65f5c139417b0011f9b53267a17a3c2",
-   "size": 61471705,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.1/VisionMPV-tvOS-arm64-v1.39.1-b34-unsigned.ipa",
-   "version": "1.39.1"
+   "published": "2026-12-24T19:55:41Z",
+   "sha256": "9bf26bad3bef3d7551bb824b5a22d5c790d790b28cd8c22928df553bf47149a2",
+   "size": 62009380,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.2/VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa",
+   "version": "1.39.2"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-24T16:30:54Z"
+ "generated": "2026-12-24T22:00:37Z"
 }
