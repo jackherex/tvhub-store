@@ -678,11 +678,11 @@
   "mytivi": {
    "fileName": "MyTivi.ipa",
    "prerelease": false,
-   "published": "2026-11-13T05:05:19Z",
-   "sha256": "16a3cb14db17f87bfdbd5ca64ab8c5ce8127ef30b6be10c6807dabbb8835837a",
-   "size": 850478,
-   "url": "https://github.com/xuanthanhtnt/MyTivi-tvOS/releases/download/v6/MyTivi.ipa",
-   "version": "6"
+   "published": "2026-12-25T08:16:42Z",
+   "sha256": "2b1ce9628ca1d88fb8ddbc6305b8f68fd625ff8c9135347642f80c8bed484f34",
+   "size": 852256,
+   "url": "https://github.com/xuanthanhtnt/MyTivi-tvOS/releases/download/v7/MyTivi.ipa",
+   "version": "7"
   },
   "nipaplay": {
    "fileName": "NipaPlay-1.11.13-tvOS-arm64-sideload.ipa",
@@ -840,11 +840,11 @@
   "reeltv": {
    "fileName": "ReelTV.ipa",
    "prerelease": false,
-   "published": "2026-12-22T17:09:55Z",
-   "sha256": "9d5ef706f4e13d887d7b50209a1963a46a3d18fbaa625c3d1c6d4e43e59d071d",
-   "size": 19373849,
-   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.197/ReelTV.ipa",
-   "version": "0.1.197"
+   "published": "2026-12-25T09:48:38Z",
+   "sha256": "7d77d0c73b516ce49733e51fe13db1919939b8e32c79bf985a8dfde7f4c80ef4",
+   "size": 19505996,
+   "url": "https://github.com/mustafabshakimuddin-cloud/rex-addon/releases/download/v0.1.199/ReelTV.ipa",
+   "version": "0.1.199"
   },
   "retroarch": {
    "fileName": "RetroArchTV.ipa",
@@ -1037,9 +1037,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-24T08:11:27Z",
-   "sha256": "689829405365d1dc832c42fa10afa7cb42fac7232a55985e350891737e1e5814",
-   "size": 59347834,
+   "published": "2026-12-25T02:38:21Z",
+   "sha256": "cbd8a9e865d7975a08db627f4aa4adbc8d75ec9cd2d7fa7690ba0e41f53c9d31",
+   "size": 59402935,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-25T02:35:37Z"
+ "generated": "2026-12-25T10:31:24Z"
 }
