@@ -532,13 +532,13 @@
    "version": "0.1.0"
   },
   "m3utv": {
-   "fileName": "m3u-tv-v1.4.0-tvos.ipa",
+   "fileName": "m3u-tv-v1.5.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-02T17:21:11Z",
-   "sha256": "dfa13045a57bc3dcbcd6ffbb701214698d78d065a5c9e46689688ecc90542966",
-   "size": 31094082,
-   "url": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-tvos.ipa",
-   "version": "1.4.0"
+   "published": "2026-12-24T22:25:53Z",
+   "sha256": "438a7d0bb4ade72b1661d65ac846ebc735ac89117544d84c72cd9444c44d6536",
+   "size": 30553854,
+   "url": "https://github.com/m3ue/m3u-tv/releases/download/v1.5.0/m3u-tv-v1.5.0-tvos.ipa",
+   "version": "1.5.0"
   },
   "magyartv": {
    "fileName": "MagyarTV-tvOS.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-24T12:47:40Z",
-   "sha256": "761fe6bf74774a89078e99fc6ea7eb30a77414a8639775b9dea3cc5cbd26a391",
-   "size": 21709207,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.56/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.56"
+   "published": "2026-12-25T00:43:47Z",
+   "sha256": "8e4e19dd9a6e943f72952b65ad767951ee03102f93925755d73dbcef47679920",
+   "size": 62357329,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.57/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.57"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -588,11 +588,11 @@
   "mikutv": {
    "fileName": "MikuTV-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-24T16:14:17Z",
-   "sha256": "b3004abbac6ca6ea368c4b1d2b368af140c08ac248ac90cb3b91f47cf5d12739",
-   "size": 12334899,
-   "url": "https://github.com/yuchanns/MikuTV/releases/download/v0.1.12/MikuTV-tvOS.ipa",
-   "version": "0.1.12"
+   "published": "2026-12-25T01:10:10Z",
+   "sha256": "d4fd970417fcc62a05e88e5e5b41004837017e61fa16692683c593a2773bec31",
+   "size": 12410692,
+   "url": "https://github.com/yuchanns/MikuTV/releases/download/v0.1.13/MikuTV-tvOS.ipa",
+   "version": "0.1.13"
   },
   "mindseerr": {
    "fileName": "Mindseerr-1.5-unsigned.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-24T14:38:32Z",
-   "sha256": "cb0425a9c55f36121b1dd7bf5aa0eeab9ea3098ae30373834d36d09c968f1ced",
-   "size": 754329103,
+   "published": "2026-12-24T22:17:05Z",
+   "sha256": "740432a7ecd1169b8ff3074538f653a1674e220f48e694c3b14b4cc9ec571aa0",
+   "size": 754425043,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-24T22:00:37Z"
+ "generated": "2026-12-25T02:35:37Z"
 }
