@@ -28,13 +28,13 @@
    "version": "1.8.45"
   },
   "aether": {
-   "fileName": "Aether-tvos-unsigned-98dc878.ipa",
+   "fileName": "Aether-tvos-unsigned-8c24104.ipa",
    "prerelease": true,
-   "published": "2026-12-23T19:47:44Z",
-   "sha256": "85ef6bbb869b069c5e7349a0368247e89b227ba22972726416712eab6caf3bbc",
-   "size": 2446255,
-   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.5/Aether-tvos-unsigned-98dc878.ipa",
-   "version": "0.2.4-beta.5"
+   "published": "2026-12-25T12:22:54Z",
+   "sha256": "04f16b818419c84abcea36ed99f578194de7067019a2b27d93e6c3af0d9d1c76",
+   "size": 2442042,
+   "url": "https://github.com/maelmoreau21/Aether/releases/download/v0.2.4-beta.6/Aether-tvos-unsigned-8c24104.ipa",
+   "version": "0.2.4-beta.6"
   },
   "afterburner": {
    "fileName": "Afterburner-2026.09.27.ipa",
@@ -127,13 +127,13 @@
    "version": "1.3.6"
   },
   "aurora": {
-   "fileName": "Aurora-AppleTV-0.1.0-106-unsigned.ipa",
+   "fileName": "Aurora-AppleTV-0.1.0-111-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-23T05:06:55Z",
-   "sha256": "d7a54f1f3228dc794ffb0fff677712b374dea70067420c3993e0816124666458",
-   "size": 25284579,
-   "url": "https://github.com/popolski/aurora-tv/releases/download/build-106/Aurora-AppleTV-0.1.0-106-unsigned.ipa",
-   "version": "106"
+   "published": "2026-12-25T14:04:23Z",
+   "sha256": "3f5faead55010cbca1a5bccd5cca0f070164eeace10e856cf007a3d2413b56a5",
+   "size": 25568887,
+   "url": "https://github.com/popolski/aurora-tv/releases/download/build-111/Aurora-AppleTV-0.1.0-111-unsigned.ipa",
+   "version": "111"
   },
   "beeb": {
    "fileName": "Beeb-0.11.0-public-unsigned.ipa",
@@ -298,13 +298,13 @@
    "version": "2.4.0"
   },
   "fluxa": {
-   "fileName": "fluxa-0.3.19-tvos-unsigned.ipa",
+   "fileName": "fluxa-0.4.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-02T23:36:28Z",
-   "sha256": "0f650cc4b56c45af4bb8234b2da4720e957c00f2591895092e0225e612f6c91c",
-   "size": 52239515,
-   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.3.19/fluxa-0.3.19-tvos-unsigned.ipa",
-   "version": "0.3.19"
+   "published": "2026-12-25T17:35:24Z",
+   "sha256": "b56b9de6795edc1a71c90a75debb58f6ce88bb9a6e4a6d5055856238abd1b2ba",
+   "size": 59085337,
+   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.0/fluxa-0.4.0-tvos-unsigned.ipa",
+   "version": "0.4.0"
   },
   "fogplay": {
    "fileName": "FogPlayTV-v7.4-unsigned.ipa",
@@ -469,13 +469,13 @@
    "version": "1.19.0"
   },
   "kumori": {
-   "fileName": "Kumori-1.4.0-tvos-unsigned.ipa",
+   "fileName": "Kumori-1.5.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-11-27T10:15:23Z",
-   "sha256": "ad94b0536568e53bb498ece4d01038b50a771c000829cb32fb6bc77b89b4818b",
-   "size": 14620884,
-   "url": "https://github.com/miirys/Kumori/releases/download/v1.4.0/Kumori-1.4.0-tvos-unsigned.ipa",
-   "version": "1.4.0"
+   "published": "2026-12-25T13:27:42Z",
+   "sha256": "b6a285d57836998b26df1efa00f2680f6d0d27bceefa7bb71641f7dd310029eb",
+   "size": 14801846,
+   "url": "https://github.com/miirys/Kumori/releases/download/v1.5.0/Kumori-1.5.0-tvos-unsigned.ipa",
+   "version": "1.5.0"
   },
   "kyro": {
    "fileName": "Kyro-X-Marquee-TV-1.0.0-11-unsigned-arm64.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-25T00:43:47Z",
-   "sha256": "8e4e19dd9a6e943f72952b65ad767951ee03102f93925755d73dbcef47679920",
-   "size": 62357329,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.57/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.57"
+   "published": "2026-12-25T17:04:16Z",
+   "sha256": "3c66e4e65a4570af89f3e91a8bb6eec6d459c3f04b9fafda2903bcfac6bd2fa1",
+   "size": 60145477,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.59/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.59"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -714,11 +714,11 @@
   "nuviotv": {
    "fileName": "NuvioTV.ipa",
    "prerelease": false,
-   "published": "2026-12-21T20:19:42Z",
-   "sha256": "fbd30db1f1a912b11c16e6cddce5009babb198afb4e6e8604760e4ed1807d063",
-   "size": 44790731,
-   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.30/NuvioTV.ipa",
-   "version": "0.3.0-beta.30"
+   "published": "2026-12-25T15:54:13Z",
+   "sha256": "f2bec58a0e5227c1254241972e377bf5f77c91ada29d5a5c79fc12112d4a108e",
+   "size": 44900138,
+   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.31/NuvioTV.ipa",
+   "version": "0.3.0-beta.31"
   },
   "nuviovatax": {
    "fileName": "Nuvio-1.0.88-tvOS-unsigned.ipa",
@@ -1073,11 +1073,11 @@
   "tubehaus": {
    "fileName": "TubeHaus-AppleTV-beta.ipa",
    "prerelease": false,
-   "published": "2026-12-20T03:39:29Z",
+   "published": "2026-12-25T10:34:41Z",
    "sha256": "d3fce86e616cece2e4f6720b2684a4a3e6a4cd6c0eeaef9cfcf1480d86204b1b",
    "size": 1556814,
-   "url": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-AppleTV-beta.ipa",
-   "version": "3.0.1"
+   "url": "https://github.com/biolend83/tubehaus/releases/download/app-v3.1.0/TubeHaus-AppleTV-beta.ipa",
+   "version": "3.1.0"
   },
   "tvbrowser": {
    "fileName": "TVBrowser-tvOS.ipa",
@@ -1125,13 +1125,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.24-tvos.ipa",
+   "fileName": "Vela-0.3.25-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-24T16:21:49Z",
-   "sha256": "88b5ef4aabf5a89fab3d3cb7c2332cc4f54ec42ec662201734964ba80a2062c3",
-   "size": 57763087,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.24/Vela-0.3.24-tvos.ipa",
-   "version": "0.3.24"
+   "published": "2026-12-25T13:10:17Z",
+   "sha256": "470b8f9d2c76d68db7a3524af339192c4a49b06e6b4c47cc7d234c4dc3ebc7b6",
+   "size": 57766175,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.25/Vela-0.3.25-tvos.ipa",
+   "version": "0.3.25"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-25T10:31:24Z"
+ "generated": "2026-12-25T17:46:10Z"
 }
