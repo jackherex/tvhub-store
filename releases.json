@@ -10,13 +10,13 @@
    "version": "5.0.1.ports.9"
   },
   "accessibleiptv": {
-   "fileName": "AccessibleIPTV-0.8.17-tvOS.ipa",
+   "fileName": "AccessibleIPTV-0.8.19-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-23T05:37:44Z",
-   "sha256": "029473651846497625dfa0850c455beb0b2f7a247b34df956a063f9288047fff",
-   "size": 27192757,
-   "url": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/download/v0.8.17/AccessibleIPTV-0.8.17-tvOS.ipa",
-   "version": "0.8.17"
+   "published": "2026-12-26T19:41:15Z",
+   "sha256": "f7ea51d5dddaa9ab1a60dde85f640ba9305566dfb1402cfa2aa84fa1b824e8da",
+   "size": 27191541,
+   "url": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/download/v0.8.19/AccessibleIPTV-0.8.19-tvOS.ipa",
+   "version": "0.8.19"
   },
   "aerio": {
    "fileName": "Aerio_tvOS_1.8.45.ipa",
@@ -379,13 +379,13 @@
    "version": "1.0.0"
   },
   "hongguojian": {
-   "fileName": "hongguojian-2.66-tvos-unsigned.ipa",
+   "fileName": "hongguojian-2.67-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-08T13:08:16Z",
-   "sha256": "2aeeeaa75156ec26e1914e3facd1807a2b185c76f0260dc6a97a70723b1c6d85",
-   "size": 28043021,
-   "url": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.66/hongguojian-2.66-tvos-unsigned.ipa",
-   "version": "2.66"
+   "published": "2026-12-26T16:53:02Z",
+   "sha256": "515d860fc668ee57449468d7f5f7e0cf1a5e3db6c3e5514269621244b5cd8db0",
+   "size": 28045123,
+   "url": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.67/hongguojian-2.67-tvos-unsigned.ipa",
+   "version": "2.67"
   },
   "ichime": {
    "fileName": "Ichime.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-26T02:09:39Z",
-   "sha256": "55ddc776c834db7541e411c308347ab822b75bae36f91cc89afa0dc4b15c219c",
-   "size": 60289626,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.62/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.62"
+   "published": "2026-12-26T20:50:25Z",
+   "sha256": "bf9eb49225cf7a7e5ea515b8c11b680850a65247b800c23dcf1ea51523c8c324",
+   "size": 60319924,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.63/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.63"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-26T14:02:29Z",
-   "sha256": "9da992faf2e04c72d2a9ff2d32a60872e76b304f43da802cad215458ce626d81",
-   "size": 756366654,
+   "published": "2026-12-26T17:37:20Z",
+   "sha256": "a574df6e9ecb1c39d847cf96a9f824494132a1a3ed8a4b8bc75650ffec37a38a",
+   "size": 756372216,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-26T16:25:18Z"
+ "generated": "2026-12-26T20:54:09Z"
 }
