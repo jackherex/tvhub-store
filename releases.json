@@ -1,13 +1,13 @@
 {
  "apps": {
   "2ship": {
-   "fileName": "2Ship-tvOS-v5.0.1.ports.8-unsigned.ipa",
+   "fileName": "2Ship-tvOS-v5.0.1.ports.9-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T05:53:40Z",
+   "published": "2026-12-26T09:03:45Z",
    "sha256": "41e9a9f61b48acd1afdbc081aea7d0651461ad648539a3ad12e110ff6f1bb160",
    "size": 17914535,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-tvOS-v5.0.1.ports.8-unsigned.ipa",
-   "version": "5.0.1.ports.8"
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-tvOS-v5.0.1.ports.9-unsigned.ipa",
+   "version": "5.0.1.ports.9"
   },
   "accessibleiptv": {
    "fileName": "AccessibleIPTV-0.8.17-tvOS.ipa",
@@ -127,13 +127,13 @@
    "version": "1.3.6"
   },
   "aurora": {
-   "fileName": "Aurora-AppleTV-0.1.0-113-unsigned.ipa",
+   "fileName": "Aurora-AppleTV-0.1.0-115-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-25T23:53:35Z",
-   "sha256": "4f3c8d5516ae16e0c21595053bcbaed40feec05b6291def2e9e7c13c7d4f3f3a",
-   "size": 28152984,
-   "url": "https://github.com/popolski/aurora-tv/releases/download/build-113/Aurora-AppleTV-0.1.0-113-unsigned.ipa",
-   "version": "113"
+   "published": "2026-12-26T08:39:04Z",
+   "sha256": "18f0eca98bd1eeca3fe92e9e680c1a60df233d145fe83ce5d981788ee90d01de",
+   "size": 28160244,
+   "url": "https://github.com/popolski/aurora-tv/releases/download/build-115/Aurora-AppleTV-0.1.0-115-unsigned.ipa",
+   "version": "115"
   },
   "beeb": {
    "fileName": "Beeb-0.11.0-public-unsigned.ipa",
@@ -694,13 +694,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.8.1-tvos.ipa",
+   "fileName": "Noonix-TV-1.8.2-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-26T00:20:17Z",
-   "sha256": "cbbec22c7faebeb3b8a94ae1f82898744354b9a32d4f42765c9bc68e4c6c929f",
-   "size": 27476067,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.1/Noonix-TV-1.8.1-tvos.ipa",
-   "version": "1.8.1"
+   "published": "2026-12-26T04:53:12Z",
+   "sha256": "c965f953560f4178b14504a0b76d853a57e1af67d2b1d1938750cec956baad39",
+   "size": 27475308,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.2/Noonix-TV-1.8.2-tvos.ipa",
+   "version": "1.8.2"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.1-unsigned-release.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-26T01:20:40Z",
-   "sha256": "c669f392fb15705839bccf5b388006eb6c456fe2c854acfc5db6def722702397",
-   "size": 756273055,
+   "published": "2026-12-26T08:48:01Z",
+   "sha256": "1a1f47ba3b44f27a981e68e82884d521f3210baed36fee3be0392d5cc16ab501",
+   "size": 756298267,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-26T03:00:26Z"
+ "generated": "2026-12-26T09:58:36Z"
 }
