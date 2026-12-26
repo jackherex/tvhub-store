@@ -199,13 +199,13 @@
    "version": "1.1.0"
   },
   "catalyst": {
-   "fileName": "Catalyst-2.22-tvOS.ipa",
+   "fileName": "Catalyst-2.23-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-22T19:42:33Z",
-   "sha256": "2ba037848fb9415afb9ced148f1615d94cb38d5c6509e07740d140e8bd2a2840",
-   "size": 53144401,
-   "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v2.22/Catalyst-2.22-tvOS.ipa",
-   "version": "2.22"
+   "published": "2026-12-26T12:52:23Z",
+   "sha256": "264fad781b39673a0bd27b45e917d3f54b2979c0dc876f849f23b15657206945",
+   "size": 49745285,
+   "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v2.23/Catalyst-2.23-tvOS.ipa",
+   "version": "2.23"
   },
   "chiaki": {
    "fileName": "ChiakiTV.ipa",
@@ -280,13 +280,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.7.5-tvos.ipa",
+   "fileName": "Enji-0.7.6-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-25T23:14:00Z",
-   "sha256": "fc33e1fd04c858f72279084663afeaf99cfd141631748aca0513147710293070",
-   "size": 8420195,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.5/Enji-0.7.5-tvos.ipa",
-   "version": "0.7.5"
+   "published": "2026-12-26T11:09:38Z",
+   "sha256": "2892a855224e8be2e298a4c15f37a46f036cbeb1812ae48dd8247acaa29acbd4",
+   "size": 8442971,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.6/Enji-0.7.6-tvos.ipa",
+   "version": "0.7.6"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -298,13 +298,13 @@
    "version": "2.4.0"
   },
   "fluxa": {
-   "fileName": "fluxa-0.4.0-tvos-unsigned.ipa",
+   "fileName": "fluxa-0.4.1-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-25T17:35:24Z",
-   "sha256": "b56b9de6795edc1a71c90a75debb58f6ce88bb9a6e4a6d5055856238abd1b2ba",
-   "size": 59085337,
-   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.0/fluxa-0.4.0-tvos-unsigned.ipa",
-   "version": "0.4.0"
+   "published": "2026-12-26T14:30:41Z",
+   "sha256": "067a29aa9b64d70bd0ca77051ae7e4861b620edd6dd5a243d36fe9565ea63afe",
+   "size": 61357045,
+   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.1/fluxa-0.4.1-tvos-unsigned.ipa",
+   "version": "0.4.1"
   },
   "fogplay": {
    "fileName": "FogPlayTV-v7.4-unsigned.ipa",
@@ -469,13 +469,13 @@
    "version": "1.19.0"
   },
   "kumori": {
-   "fileName": "Kumori-1.5.0-tvos-unsigned.ipa",
+   "fileName": "Kumori-1.6.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-25T13:27:42Z",
-   "sha256": "b6a285d57836998b26df1efa00f2680f6d0d27bceefa7bb71641f7dd310029eb",
-   "size": 14801846,
-   "url": "https://github.com/miirys/Kumori/releases/download/v1.5.0/Kumori-1.5.0-tvos-unsigned.ipa",
-   "version": "1.5.0"
+   "published": "2026-12-26T16:01:55Z",
+   "sha256": "4fdb00d932f522dc43ef56744fd4f26eaf85ff43cbe220517334896ef10953ba",
+   "size": 14808588,
+   "url": "https://github.com/miirys/Kumori/releases/download/v1.6.0/Kumori-1.6.0-tvos-unsigned.ipa",
+   "version": "1.6.0"
   },
   "kyro": {
    "fileName": "Kyro-X-Marquee-TV-1.0.0-11-unsigned-arm64.ipa",
@@ -588,11 +588,11 @@
   "mikutv": {
    "fileName": "MikuTV-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-25T01:10:10Z",
-   "sha256": "d4fd970417fcc62a05e88e5e5b41004837017e61fa16692683c593a2773bec31",
-   "size": 12410692,
-   "url": "https://github.com/yuchanns/MikuTV/releases/download/v0.1.13/MikuTV-tvOS.ipa",
-   "version": "0.1.13"
+   "published": "2026-12-26T16:04:50Z",
+   "sha256": "3343acec45300a60ea25082ad7b1ac71030ac6ef0fad666e7792933f131a236e",
+   "size": 12421511,
+   "url": "https://github.com/yuchanns/MikuTV/releases/download/v0.1.14/MikuTV-tvOS.ipa",
+   "version": "0.1.14"
   },
   "mindseerr": {
    "fileName": "Mindseerr-1.5-unsigned.ipa",
@@ -604,13 +604,13 @@
    "version": "1.5"
   },
   "minuit": {
-   "fileName": "Minuit-0.1.0-110-unsigned.ipa",
+   "fileName": "Minuit-0.1.0-111-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-11-25T18:48:13Z",
-   "sha256": "82de8d1555bc94fb5604e61be06342c159304366072863eac6782d77f36ababf",
-   "size": 14816400,
-   "url": "https://github.com/popolski/minuit-tv/releases/download/build-110/Minuit-0.1.0-110-unsigned.ipa",
-   "version": "110"
+   "published": "2026-12-26T11:50:19Z",
+   "sha256": "47f5a4dd346a9dd85bd55645ae1b46fd7cc80bb5e2cd331cc4801ab384cd3446",
+   "size": 14933800,
+   "url": "https://github.com/popolski/minuit-tv/releases/download/build-111/Minuit-0.1.0-111-unsigned.ipa",
+   "version": "111"
   },
   "miryam": {
    "fileName": "MiryamTV.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-26T08:48:01Z",
-   "sha256": "1a1f47ba3b44f27a981e68e82884d521f3210baed36fee3be0392d5cc16ab501",
-   "size": 756298267,
+   "published": "2026-12-26T14:02:29Z",
+   "sha256": "9da992faf2e04c72d2a9ff2d32a60872e76b304f43da802cad215458ce626d81",
+   "size": 756366654,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1037,9 +1037,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-25T02:38:21Z",
-   "sha256": "cbd8a9e865d7975a08db627f4aa4adbc8d75ec9cd2d7fa7690ba0e41f53c9d31",
-   "size": 59402935,
+   "published": "2026-12-26T15:39:52Z",
+   "sha256": "f2b5160a4346718e79d52fae3bb2cf12b2c6f1cbf5a9dfc9381df25ce1559df2",
+   "size": 59525399,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1152,13 +1152,13 @@
    "version": "1.0.0-pre.20261220.1"
   },
   "visionmpv": {
-   "fileName": "VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa",
+   "fileName": "VisionMPV-tvOS-arm64-v1.39.3-b36-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-24T19:55:41Z",
-   "sha256": "9bf26bad3bef3d7551bb824b5a22d5c790d790b28cd8c22928df553bf47149a2",
-   "size": 62009380,
-   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.2/VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa",
-   "version": "1.39.2"
+   "published": "2026-12-26T13:34:21Z",
+   "sha256": "443c815da7c45f2be4041aa96d7dc5049bad9f6d7d3e6ffce04e337503479952",
+   "size": 65600244,
+   "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.3/VisionMPV-tvOS-arm64-v1.39.3-b36-unsigned.ipa",
+   "version": "1.39.3"
   },
   "visr": {
    "fileName": "VISR-tvOS-unsigned.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-26T09:58:36Z"
+ "generated": "2026-12-26T16:25:18Z"
 }
