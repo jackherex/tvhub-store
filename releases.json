@@ -127,13 +127,13 @@
    "version": "1.3.6"
   },
   "aurora": {
-   "fileName": "Aurora-AppleTV-0.1.0-112-unsigned.ipa",
+   "fileName": "Aurora-AppleTV-0.1.0-113-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-25T21:48:57Z",
-   "sha256": "fb6b78a45eb675ddf0e76d113e24097bf930181408e24bd33d5e10f2a02ba673",
-   "size": 28061846,
-   "url": "https://github.com/popolski/aurora-tv/releases/download/build-112/Aurora-AppleTV-0.1.0-112-unsigned.ipa",
-   "version": "112"
+   "published": "2026-12-25T23:53:35Z",
+   "sha256": "4f3c8d5516ae16e0c21595053bcbaed40feec05b6291def2e9e7c13c7d4f3f3a",
+   "size": 28152984,
+   "url": "https://github.com/popolski/aurora-tv/releases/download/build-113/Aurora-AppleTV-0.1.0-113-unsigned.ipa",
+   "version": "113"
   },
   "beeb": {
    "fileName": "Beeb-0.11.0-public-unsigned.ipa",
@@ -280,13 +280,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.7.4-tvos.ipa",
+   "fileName": "Enji-0.7.5-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-22T16:11:26Z",
-   "sha256": "820f7beb1e986da80f8f1a4c2a6a2d5c3a6265eead451d040fe7797292f03335",
-   "size": 8841726,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.4/Enji-0.7.4-tvos.ipa",
-   "version": "0.7.4"
+   "published": "2026-12-25T23:14:00Z",
+   "sha256": "fc33e1fd04c858f72279084663afeaf99cfd141631748aca0513147710293070",
+   "size": 8420195,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.5/Enji-0.7.5-tvos.ipa",
+   "version": "0.7.5"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -507,11 +507,11 @@
   "lume": {
    "fileName": "Lume-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-12T10:38:54Z",
-   "sha256": "338ef8609655ab9647c709b4a2bfdcffe3d7fa78cfa52d6bd31db9df9223ff19",
-   "size": 69888231,
-   "url": "https://github.com/hmillst/lume-tvos-builds/releases/download/lume-v3.5.2/Lume-tvOS.ipa",
-   "version": "3.5.2"
+   "published": "2026-12-25T23:56:46Z",
+   "sha256": "1a998248d9a1150a044fe23c2c509738b7c966d2542de7c35564c15824883a5c",
+   "size": 71744699,
+   "url": "https://github.com/hmillst/lume-tvos-builds/releases/download/lume-v3.6.0/Lume-tvOS.ipa",
+   "version": "3.6.0"
   },
   "lunaplayer": {
    "fileName": "Luna-unsigned.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-25T22:51:26Z",
-   "sha256": "47448cbb6ceb919e82eb8f9e23e5a7028bb0af60c1ed81e26cda1ca138325f0e",
-   "size": 60259907,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.61/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.61"
+   "published": "2026-12-26T02:09:39Z",
+   "sha256": "55ddc776c834db7541e411c308347ab822b75bae36f91cc89afa0dc4b15c219c",
+   "size": 60289626,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.62/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.62"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -694,13 +694,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.8.0-tvos.ipa",
+   "fileName": "Noonix-TV-1.8.1-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-25T22:29:11Z",
-   "sha256": "dc2c7b4863767590f9b05cb249c993ea327162aebe325e7e453464b72a89b3ba",
-   "size": 27431507,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.0/Noonix-TV-1.8.0-tvos.ipa",
-   "version": "1.8.0"
+   "published": "2026-12-26T00:20:17Z",
+   "sha256": "cbbec22c7faebeb3b8a94ae1f82898744354b9a32d4f42765c9bc68e4c6c929f",
+   "size": 27476067,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.1/Noonix-TV-1.8.1-tvos.ipa",
+   "version": "1.8.1"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.1-unsigned-release.ipa",
@@ -822,9 +822,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-24T22:17:05Z",
-   "sha256": "740432a7ecd1169b8ff3074538f653a1674e220f48e694c3b14b4cc9ec571aa0",
-   "size": 754425043,
+   "published": "2026-12-26T01:20:40Z",
+   "sha256": "c669f392fb15705839bccf5b388006eb6c456fe2c854acfc5db6def722702397",
+   "size": 756273055,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1107,13 +1107,13 @@
    "version": "1.0.0"
   },
   "unbound": {
-   "fileName": "Unbound-tvOS-beta6.ipa",
+   "fileName": "Unbound-tvOS-beta8.ipa",
    "prerelease": true,
-   "published": "2026-12-24T09:36:40Z",
-   "sha256": "699ef956ec604b7dc09892a1596054c747684377bd8e3b59674ce196a5f456ec",
-   "size": 48512308,
-   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.14-beta.7/Unbound-tvOS-beta6.ipa",
-   "version": "0.13.14-beta.7"
+   "published": "2026-12-25T22:57:08Z",
+   "sha256": "1d15407834f16d81a49417d594d3a00ed3f340eadbd2fe261c77dfb5efca9b99",
+   "size": 48733679,
+   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.15-beta.8/Unbound-tvOS-beta8.ipa",
+   "version": "0.13.15-beta.8"
   },
   "uuremote": {
    "fileName": "UURemoteTV-unsigned.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-25T22:54:30Z"
+ "generated": "2026-12-26T03:00:26Z"
 }
