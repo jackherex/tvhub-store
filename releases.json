@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-26T20:50:25Z",
-   "sha256": "bf9eb49225cf7a7e5ea515b8c11b680850a65247b800c23dcf1ea51523c8c324",
-   "size": 60319924,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.63/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.63"
+   "published": "2026-12-27T06:07:44Z",
+   "sha256": "f68172f56c51504393e9963be123969e1ed8d8f9a047663a1a0a2c378fbe73ac",
+   "size": 60404575,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.65/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.65"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -918,13 +918,13 @@
    "version": "2.22.13"
   },
   "soh": {
-   "fileName": "Ship-of-Harkinian-9.3.3-ports.2-tvOS-unsigned.ipa",
+   "fileName": "Ship-of-Harkinian-9.3.3-ports.3-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T23:25:50Z",
-   "sha256": "dafccaef71e4e63435ecf37e2bcdec8e9957f15f4445fd2e8bea25634e959162",
-   "size": 40265467,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.2/Ship-of-Harkinian-9.3.3-ports.2-tvOS-unsigned.ipa",
-   "version": "9.3.3-ports.2"
+   "published": "2026-12-27T03:10:10Z",
+   "sha256": "5350b3577204385691292c00f8385464b95093a552aff3d58a95dfaaf46742f2",
+   "size": 40312015,
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.3/Ship-of-Harkinian-9.3.3-ports.3-tvOS-unsigned.ipa",
+   "version": "9.3.3-ports.3"
   },
   "songlibamp": {
    "fileName": "SongLibAmp-tvOS-1.9.21.ipa",
@@ -1125,13 +1125,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.26-tvos.ipa",
+   "fileName": "Vela-0.3.27-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-25T19:28:17Z",
-   "sha256": "0bd5ba1022a99663fa8c20bb83a27b2043780b20fe85bbdec202822130b4367a",
-   "size": 57771279,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.26/Vela-0.3.26-tvos.ipa",
-   "version": "0.3.26"
+   "published": "2026-12-27T03:21:09Z",
+   "sha256": "6398b3c82bb461085ff23f59f778a1aa523a83ebb43dc056d3a15aa1f5eb44b7",
+   "size": 57781060,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.27/Vela-0.3.27-tvos.ipa",
+   "version": "0.3.27"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-27T00:48:11Z"
+ "generated": "2026-12-27T07:14:28Z"
 }
