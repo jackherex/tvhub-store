@@ -127,13 +127,13 @@
    "version": "1.3.6"
   },
   "aurora": {
-   "fileName": "Aurora-AppleTV-0.1.0-115-unsigned.ipa",
+   "fileName": "Aurora-AppleTV-0.1.0-117-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T08:39:04Z",
-   "sha256": "18f0eca98bd1eeca3fe92e9e680c1a60df233d145fe83ce5d981788ee90d01de",
-   "size": 28160244,
-   "url": "https://github.com/popolski/aurora-tv/releases/download/build-115/Aurora-AppleTV-0.1.0-115-unsigned.ipa",
-   "version": "115"
+   "published": "2026-12-26T21:41:37Z",
+   "sha256": "fdf9509f9663cef086c11b5549bf81088af656dbcdbafd140f55e5fbb4da6c95",
+   "size": 28203290,
+   "url": "https://github.com/popolski/aurora-tv/releases/download/build-117/Aurora-AppleTV-0.1.0-117-unsigned.ipa",
+   "version": "117"
   },
   "beeb": {
    "fileName": "Beeb-0.11.0-public-unsigned.ipa",
@@ -219,11 +219,11 @@
   "cliamp": {
    "fileName": "CliampTV.ipa",
    "prerelease": false,
-   "published": "2026-12-15T00:27:47Z",
-   "sha256": "97ea18f75b05c3c4ae5f99cb07a7516a579ac9f57db7064f7285a6dfc8526e5f",
-   "size": 2878759,
-   "url": "https://github.com/Piggy90/cliamp-tvos/releases/download/v0.1.23/CliampTV.ipa",
-   "version": "0.1.23"
+   "published": "2026-12-26T21:55:40Z",
+   "sha256": "f593154b462757635ddb8028f321bc492a93011908946e11e2ed1a0ad4036ee7",
+   "size": 2979540,
+   "url": "https://github.com/Piggy90/cliamp-tvos/releases/download/v0.1.24/CliampTV.ipa",
+   "version": "0.1.24"
   },
   "cloudnow": {
    "fileName": "CloudNow.ipa",
@@ -298,13 +298,13 @@
    "version": "2.4.0"
   },
   "fluxa": {
-   "fileName": "fluxa-0.4.1-tvos-unsigned.ipa",
+   "fileName": "fluxa-0.4.2-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T14:30:41Z",
-   "sha256": "067a29aa9b64d70bd0ca77051ae7e4861b620edd6dd5a243d36fe9565ea63afe",
-   "size": 61357045,
-   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.1/fluxa-0.4.1-tvos-unsigned.ipa",
-   "version": "0.4.1"
+   "published": "2026-12-26T22:03:56Z",
+   "sha256": "f7b33b13f299ec25cc844502362d0f7c9acba42133a44e47208d001fea328dfd",
+   "size": 61552917,
+   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.2/fluxa-0.4.2-tvos-unsigned.ipa",
+   "version": "0.4.2"
   },
   "fogplay": {
    "fileName": "FogPlayTV-v7.4-unsigned.ipa",
@@ -694,13 +694,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.8.2-tvos.ipa",
+   "fileName": "Noonix-TV-1.8.3-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-26T04:53:12Z",
-   "sha256": "c965f953560f4178b14504a0b76d853a57e1af67d2b1d1938750cec956baad39",
-   "size": 27475308,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.2/Noonix-TV-1.8.2-tvos.ipa",
-   "version": "1.8.2"
+   "published": "2026-12-26T20:21:11Z",
+   "sha256": "8e211c619cd251540dc7553c9ffbe1cee1091c77b993eee26f2fda6e442cea45",
+   "size": 27463513,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.3/Noonix-TV-1.8.3-tvos.ipa",
+   "version": "1.8.3"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.1-unsigned-release.ipa",
@@ -918,13 +918,13 @@
    "version": "2.22.13"
   },
   "soh": {
-   "fileName": "Ship-of-Harkinian-9.3.3-ports.1-tvOS-unsigned.ipa",
+   "fileName": "Ship-of-Harkinian-9.3.3-ports.2-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-20T00:17:30Z",
-   "sha256": "b6589cf01f08789008137dc148dda3f9b98890b57f0b107b73fe2f80c9dc99ca",
-   "size": 40094433,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.1/Ship-of-Harkinian-9.3.3-ports.1-tvOS-unsigned.ipa",
-   "version": "9.3.3-ports.1"
+   "published": "2026-12-26T23:25:50Z",
+   "sha256": "dafccaef71e4e63435ecf37e2bcdec8e9957f15f4445fd2e8bea25634e959162",
+   "size": 40265467,
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.2/Ship-of-Harkinian-9.3.3-ports.2-tvOS-unsigned.ipa",
+   "version": "9.3.3-ports.2"
   },
   "songlibamp": {
    "fileName": "SongLibAmp-tvOS-1.9.21.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-26T20:54:09Z"
+ "generated": "2026-12-27T00:48:11Z"
 }
