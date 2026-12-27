@@ -1,13 +1,13 @@
 {
  "apps": {
   "2ship": {
-   "fileName": "2Ship-tvOS-v5.0.1.ports.9-unsigned.ipa",
+   "fileName": "2Ship-tvOS-v5.0.1.ports.11-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T09:03:45Z",
-   "sha256": "41e9a9f61b48acd1afdbc081aea7d0651461ad648539a3ad12e110ff6f1bb160",
-   "size": 17914535,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-tvOS-v5.0.1.ports.9-unsigned.ipa",
-   "version": "5.0.1.ports.9"
+   "published": "2026-12-27T17:33:24Z",
+   "sha256": "da4a46acbce106291164ce0852265aee6f7f16a88e951794a186d121fd0e6102",
+   "size": 18114695,
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.11/2Ship-tvOS-v5.0.1.ports.11-unsigned.ipa",
+   "version": "5.0.1.ports.11"
   },
   "accessibleiptv": {
    "fileName": "AccessibleIPTV-0.8.19-tvOS.ipa",
@@ -100,13 +100,13 @@
    "version": "0.3.2"
   },
   "apparition": {
-   "fileName": "Apparition-1.2.3-tvOS.ipa",
+   "fileName": "Apparition-1.3.0-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-05T07:42:28Z",
-   "sha256": "730bd0eeaaa6d2962b3432bd2b3a3084c84cf657fdaf870b39e2831f28a0dbd8",
-   "size": 15310206,
-   "url": "https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-tvOS.ipa",
-   "version": "1.2.3"
+   "published": "2026-12-27T16:17:24Z",
+   "sha256": "47537ccce6d200ac4f5887abab82229d00a3efc82c07b714b4ca5cc0847c4d34",
+   "size": 15458166,
+   "url": "https://github.com/illixion/Apparition/releases/download/v1.3.0/Apparition-1.3.0-tvOS.ipa",
+   "version": "1.3.0"
   },
   "aster": {
    "fileName": "Aster-0.11.2-7-tvOS.ipa",
@@ -442,13 +442,13 @@
    "version": "0"
   },
   "kinovna": {
-   "fileName": "kinovna-tvos-0.1.34-unsigned.ipa",
+   "fileName": "kinovna-tvos-0.1.35-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-27T11:52:10Z",
-   "sha256": "66d807553da7036dcee760d61adaee3feb5680158a35b1c50f78b64c25907319",
-   "size": 1916968,
-   "url": "https://github.com/Kinovna/kinovna-clients/releases/download/v0.1.34/kinovna-tvos-0.1.34-unsigned.ipa",
-   "version": "0.1.34"
+   "published": "2026-12-27T18:14:09Z",
+   "sha256": "93aa52bcd09f9b2f2fa424a359241c686ae75ec3debfa3dad67ba05a4b99eb61",
+   "size": 1916967,
+   "url": "https://github.com/Kinovna/kinovna-clients/releases/download/v0.1.35/kinovna-tvos-0.1.35-unsigned.ipa",
+   "version": "0.1.35"
   },
   "kodidexhub": {
    "fileName": "Kodi-DexHub-v22.33-Aether7.78.0-unsigned-20261204-020257.ipa",
@@ -570,11 +570,11 @@
   "marquee": {
    "fileName": "Marquee-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-27T12:59:04Z",
-   "sha256": "b6b9a8b68abb9d7e11515edca05fe1d7caf4602a2c6cce6b3518d04f780d5a76",
-   "size": 60847582,
-   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.69/Marquee-tvOS.ipa",
-   "version": "1.0.0-beta.69"
+   "published": "2026-12-27T17:47:10Z",
+   "sha256": "f807b763c53941a8a0b5023376150085b0f7c09309bc48451fdf9e84e12ddf8d",
+   "size": 60918568,
+   "url": "https://github.com/avinashgazula/Flow/releases/download/v1.0.0-beta.70/Marquee-tvOS.ipa",
+   "version": "1.0.0-beta.70"
   },
   "meowio": {
    "fileName": "Meowio-tvos.ipa",
@@ -624,11 +624,11 @@
   "monktv": {
    "fileName": "MonkTV-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-23T15:03:42Z",
-   "sha256": "436316b7b66b83351233002500912e0921e391bda44cce0c7e95ba613cd49970",
-   "size": 26292764,
-   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.3.0-alpha/MonkTV-tvos-unsigned.ipa",
-   "version": "0.3.0-alpha"
+   "published": "2026-12-27T19:14:22Z",
+   "sha256": "930293a718382932f9785053228fa99dd16720d14a905e4c119ea7573978f460",
+   "size": 26260841,
+   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.4.0-alpha/MonkTV-tvos-unsigned.ipa",
+   "version": "0.4.0-alpha"
   },
   "moonfin": {
    "fileName": "Moonfin_tvOS_v3.2.0.ipa",
@@ -795,11 +795,11 @@
   "plezy": {
    "fileName": "plezy-tvos.ipa",
    "prerelease": true,
-   "published": "2026-12-24T07:28:23Z",
-   "sha256": "dd0a38506ea79d61d16b3844621f741e81976a1df8da405f2da50177f3f51075",
-   "size": 64141036,
-   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.13/plezy-tvos.ipa",
-   "version": "3.0.0-beta.13"
+   "published": "2026-12-27T18:12:09Z",
+   "sha256": "c4a2fc4682b7711a1fda705b628b138082ae1b9b4af965b9e954866fc29004d3",
+   "size": 64760592,
+   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.14/plezy-tvos.ipa",
+   "version": "3.0.0-beta.14"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
@@ -1251,5 +1251,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-27T14:37:55Z"
+ "generated": "2026-12-27T19:46:53Z"
 }
