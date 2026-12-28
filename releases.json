@@ -199,13 +199,13 @@
    "version": "1.1.0"
   },
   "catalyst": {
-   "fileName": "Catalyst-1.0-tvOS.ipa",
+   "fileName": "Catalyst-1.0.1-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-28T02:42:25Z",
-   "sha256": "77fbe2cb184f98caacea42dbffd4ef1403ddb07d92dcd61e31259e20d2928054",
-   "size": 47957095,
-   "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v1.0/Catalyst-1.0-tvOS.ipa",
-   "version": "1.0"
+   "published": "2026-12-28T16:36:55Z",
+   "sha256": "a2c6eab4111281f7a3eeb3b98a1ffd8f35761d004482712b1da2d5d158f29b6d",
+   "size": 47963780,
+   "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v1.0.1/Catalyst-1.0.1-tvOS.ipa",
+   "version": "1.0.1"
   },
   "chiaki": {
    "fileName": "ChiakiTV.ipa",
@@ -298,13 +298,13 @@
    "version": "2.4.0"
   },
   "fluxa": {
-   "fileName": "fluxa-0.4.3-tvos-unsigned.ipa",
+   "fileName": "fluxa-0.4.4-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-27T21:22:21Z",
-   "sha256": "26db1318c4dd407d6b8efc4106d8a5dc31b496845306466ee499b56d14ec7ae6",
-   "size": 61805096,
-   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.3/fluxa-0.4.3-tvos-unsigned.ipa",
-   "version": "0.4.3"
+   "published": "2026-12-28T11:54:10Z",
+   "sha256": "75111bf5faf334745a83e57ffd8f48e83527273de0e3dbd0b4b537ebae84984b",
+   "size": 63169449,
+   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.4/fluxa-0.4.4-tvos-unsigned.ipa",
+   "version": "0.4.4"
   },
   "fogplay": {
    "fileName": "FogPlayTV-v7.4-unsigned.ipa",
@@ -379,13 +379,13 @@
    "version": "1.0.0"
   },
   "hongguojian": {
-   "fileName": "hongguojian-2.67-tvos-unsigned.ipa",
+   "fileName": "hongguojian-2.69-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T16:53:02Z",
-   "sha256": "515d860fc668ee57449468d7f5f7e0cf1a5e3db6c3e5514269621244b5cd8db0",
-   "size": 28045123,
-   "url": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.67/hongguojian-2.67-tvos-unsigned.ipa",
-   "version": "2.67"
+   "published": "2026-12-28T13:55:06Z",
+   "sha256": "6dbc63d120c3ebee861007d31c0ad93191a74f227f11245b1ba602626e03933f",
+   "size": 28270457,
+   "url": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.69/hongguojian-2.69-tvos-unsigned.ipa",
+   "version": "2.69"
   },
   "ichime": {
    "fileName": "Ichime.ipa",
@@ -424,13 +424,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-2.43.ipa",
+   "fileName": "KDTIVI-tvOS-2.44.ipa",
    "prerelease": false,
-   "published": "2026-12-22T18:06:42Z",
-   "sha256": "876ef70cf1253c95c3800c3ebae7abb4f17c5a1b565bf0c4a740bd7a14cc15cf",
-   "size": 72839930,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.43/KDTIVI-tvOS-2.43.ipa",
-   "version": "2.43"
+   "published": "2026-12-28T13:19:03Z",
+   "sha256": "c1c8b712d31e177f79d3549a7c8a6492f93c7b2eb4055ba26ea0c10b8841b639",
+   "size": 73913704,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.44/KDTIVI-tvOS-2.44.ipa",
+   "version": "2.44"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -595,13 +595,13 @@
    "version": "1.5"
   },
   "minuit": {
-   "fileName": "Minuit-0.1.0-111-unsigned.ipa",
+   "fileName": "Minuit-0.1.0-112-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T11:50:19Z",
-   "sha256": "47f5a4dd346a9dd85bd55645ae1b46fd7cc80bb5e2cd331cc4801ab384cd3446",
-   "size": 14933800,
-   "url": "https://github.com/popolski/minuit-tv/releases/download/build-111/Minuit-0.1.0-111-unsigned.ipa",
-   "version": "111"
+   "published": "2026-12-28T10:09:44Z",
+   "sha256": "c1784e6aa97cba3000686bc27ebf5437d0e597d5754243de90b488d269b88b9f",
+   "size": 23001730,
+   "url": "https://github.com/popolski/minuit-tv/releases/download/build-112/Minuit-0.1.0-112-unsigned.ipa",
+   "version": "112"
   },
   "miryam": {
    "fileName": "MiryamTV.ipa",
@@ -615,11 +615,11 @@
   "monktv": {
    "fileName": "MonkTV-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-28T01:00:45Z",
-   "sha256": "53467cf933a1b55ebe729585ba8025f855019091eaf30690c09c3a2b15a618d5",
-   "size": 26309464,
-   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.4.2-alpha/MonkTV-tvos-unsigned.ipa",
-   "version": "0.4.2-alpha"
+   "published": "2026-12-28T13:16:42Z",
+   "sha256": "f5bac4bf590fc8cf857abef96685c61ad9448d979e8d7fa7aca3df5931c54806",
+   "size": 26531374,
+   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.6.0-alpha/MonkTV-tvos-unsigned.ipa",
+   "version": "0.6.0-alpha"
   },
   "moonfin": {
    "fileName": "Moonfin_tvOS_v3.2.0.ipa",
@@ -730,13 +730,13 @@
    "version": "1.3.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.2.0-tvos-arm64-bbe405fe38.ipa",
+   "fileName": "openplayx-1.2.3-tvos-arm64-ae56a5981f.ipa",
    "prerelease": false,
-   "published": "2026-12-28T02:39:48Z",
-   "sha256": "a1209a0cd510963e3d602b81e9518f649718d3cf75f509c6d8eabf0417736c30",
-   "size": 60417256,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.0/openplayx-1.2.0-tvos-arm64-bbe405fe38.ipa",
-   "version": "1.2.0"
+   "published": "2026-12-28T12:57:32Z",
+   "sha256": "c06a46d7c366a34c57b04d3308437096288e6ffeeb8d84f19f985e9067ac5ed9",
+   "size": 60423558,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.3/openplayx-1.2.3-tvos-arm64-ae56a5981f.ipa",
+   "version": "1.2.3"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-28T04:40:03Z",
-   "sha256": "b43bc2cbd6358406dc28b537cb3716325729b99be685feb946a73cae0d48c32a",
-   "size": 756489684,
+   "published": "2026-12-28T08:28:44Z",
+   "sha256": "a31dab95189fc59b9ce9a59d3f7181f61e9142635213ac551ea31686e6c7a9ba",
+   "size": 756510213,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1028,9 +1028,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-27T07:29:29Z",
-   "sha256": "e31e8af71a42a739b40ad924a7888fa9a02bade9d3e27ba661147a26622f8a4e",
-   "size": 59525399,
+   "published": "2026-12-28T14:01:23Z",
+   "sha256": "1d21927c1b70f3e49c2aaeedd8ac80554afd3d2525afb1c5599829d4409cac12",
+   "size": 59493713,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-28T06:31:04Z"
+ "generated": "2026-12-28T17:48:25Z"
 }
