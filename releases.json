@@ -325,13 +325,13 @@
    "version": "1.5.0"
   },
   "genotv": {
-   "fileName": "GenoTV-v0.4.5-alpha-tvos-unsigned.ipa",
+   "fileName": "GenoTV-v0.5.0-alpha-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-17T18:22:40Z",
-   "sha256": "e2bcd18237c89f3c8131044ee75fb014388bbca82224c1bbc441494311c81bea",
-   "size": 35051770,
-   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.4.5-alpha/GenoTV-v0.4.5-alpha-tvos-unsigned.ipa",
-   "version": "0.4.5-alpha"
+   "published": "2026-12-28T20:07:52Z",
+   "sha256": "450d4c90d4507150c1ab370ad181dd1a6bce33567f2145f82e5351d26ac56f34",
+   "size": 35626224,
+   "url": "https://github.com/madhatterA/GenoTV/releases/download/v0.5.0-alpha/GenoTV-v0.5.0-alpha-tvos-unsigned.ipa",
+   "version": "0.5.0-alpha"
   },
   "giptv": {
    "fileName": "GIPTV-1.0.1-tvOS-arm64-unsigned.ipa",
@@ -424,13 +424,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-2.44.ipa",
+   "fileName": "KDTIVI-tvOS-2.46.ipa",
    "prerelease": false,
-   "published": "2026-12-28T13:19:03Z",
-   "sha256": "c1c8b712d31e177f79d3549a7c8a6492f93c7b2eb4055ba26ea0c10b8841b639",
-   "size": 73913704,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.44/KDTIVI-tvOS-2.44.ipa",
-   "version": "2.44"
+   "published": "2026-12-28T22:56:51Z",
+   "sha256": "1f99bad4b6afa069c895eb85f1ca5e7549956d655d57d37b668d9b12db10dad8",
+   "size": 72279453,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.46/KDTIVI-tvOS-2.46.ipa",
+   "version": "2.46"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -451,13 +451,13 @@
    "version": "0.1.35"
   },
   "kodidexhub": {
-   "fileName": "Kodi-DexHub-v22.33-Aether7.78.0-unsigned-20261204-020257.ipa",
+   "fileName": "Kodi-DexHub-v22.35-Aether7.87.0-unsigned-20261229-034234.ipa",
    "prerelease": false,
-   "published": "2026-12-03T23:04:26Z",
-   "sha256": "3cf500301dc53aeabab2d8278f89433e02c3fb2ad738cf140da6c58c23a7a142",
-   "size": 174022882,
-   "url": "https://github.com/6ahd/Kodi-tvOS/releases/download/v22.33/Kodi-DexHub-v22.33-Aether7.78.0-unsigned-20261204-020257.ipa",
-   "version": "22.33"
+   "published": "2026-12-29T00:46:54Z",
+   "sha256": "1484cbcbe143a84f8f62076219063895fa853bdce709d7e5d9fd7d9e2882fd11",
+   "size": 196991723,
+   "url": "https://github.com/6ahd/Kodi-tvOS/releases/download/v22.35/Kodi-DexHub-v22.35-Aether7.87.0-unsigned-20261229-034234.ipa",
+   "version": "22.35"
   },
   "kodividrio": {
    "fileName": "Kodi-Vidrio-22.0rc2.ipa",
@@ -469,13 +469,13 @@
    "version": "1.19.0"
   },
   "kumori": {
-   "fileName": "Kumori-2.0.0-tvos-unsigned.ipa",
+   "fileName": "Kumori-2.1.1-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-28T05:28:18Z",
-   "sha256": "0910f432924dac2529751ad75c1cf3ee6ff0a6022c719ad6afa95f682a42acc6",
-   "size": 15405721,
-   "url": "https://github.com/miirys/Kumori/releases/download/v2.0.0/Kumori-2.0.0-tvos-unsigned.ipa",
-   "version": "2.0.0"
+   "published": "2026-12-28T21:09:01Z",
+   "sha256": "09c820fea3eddac4c074cfe6475d2b48449ffff179651bcd171858d1f2761b22",
+   "size": 15405722,
+   "url": "https://github.com/miirys/Kumori/releases/download/v2.1.1/Kumori-2.1.1-tvos-unsigned.ipa",
+   "version": "2.1.1"
   },
   "kyro": {
    "fileName": "Kyro-X-Marquee-TV-1.0.0-11-unsigned-arm64.ipa",
@@ -685,13 +685,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.8.5-tvos.ipa",
+   "fileName": "Noonix-TV-1.8.6-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-28T02:35:51Z",
-   "sha256": "acd99d24f987b63e5547feb61778f447b180fc33e0c6d852c368a2f4eccb6100",
-   "size": 27479850,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.5/Noonix-TV-1.8.5-tvos.ipa",
-   "version": "1.8.5"
+   "published": "2026-12-28T22:41:37Z",
+   "sha256": "b4837da9fe9c43bf18110b7fee25b4a580ce281aeb7505b1c6222f6dbe4eac43",
+   "size": 27480647,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.6/Noonix-TV-1.8.6-tvos.ipa",
+   "version": "1.8.6"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.1-unsigned-release.ipa",
@@ -848,11 +848,11 @@
   "rivulet": {
    "fileName": "Rivulet.ipa",
    "prerelease": false,
-   "published": "2026-12-22T22:57:08Z",
-   "sha256": "29b515e4193591bbf5ce3c31a388f46b1dc63ae1713c5f6efa4555464f5119b8",
-   "size": 63887215,
-   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.2-147/Rivulet.ipa",
-   "version": "1.4.2-147"
+   "published": "2026-12-28T20:02:03Z",
+   "sha256": "7bb10535f90c67a7b5dd1fe972039d8d513a684445e49f4d158d26e1a15a3910",
+   "size": 65577576,
+   "url": "https://github.com/l984-451/Rivulet/releases/download/v1.4.2-149/Rivulet.ipa",
+   "version": "1.4.2-149"
   },
   "roonvis": {
    "fileName": "RoonVis-v0.2.0-unsigned.ipa",
@@ -1089,13 +1089,13 @@
    "version": "1.0.0"
   },
   "typetype": {
-   "fileName": "TypeType-tvOS-1.0.0-unsigned.ipa",
+   "fileName": "TypeType-tvOS-1.0.1-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-19T18:02:50Z",
-   "sha256": "e9ec949d7aa833fb03437fd3fbe41a16f29c0dc74acaebed77e32d764b5edfed",
-   "size": 5642890,
-   "url": "https://github.com/TypeType-Video/TypeType-tvOS/releases/download/v1.0.0/TypeType-tvOS-1.0.0-unsigned.ipa",
-   "version": "1.0.0"
+   "published": "2026-12-28T23:22:13Z",
+   "sha256": "0d944c11ce3730d487727f89214d30987ad9343d32f06174ca9655bf57df2ac6",
+   "size": 5644364,
+   "url": "https://github.com/TypeType-Video/TypeType-tvOS/releases/download/v1.0.1/TypeType-tvOS-1.0.1-unsigned.ipa",
+   "version": "1.0.1"
   },
   "unbound": {
    "fileName": "Unbound-tvOS-beta8.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-28T17:48:25Z"
+ "generated": "2026-12-29T01:54:43Z"
 }
