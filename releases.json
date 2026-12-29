@@ -1,13 +1,13 @@
 {
  "apps": {
   "2ship": {
-   "fileName": "2Ship-tvOS-v5.0.1.ports.11-unsigned.ipa",
+   "fileName": "2Ship-tvOS-v5.0.1.ports.13-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-27T21:03:13Z",
-   "sha256": "da4a46acbce106291164ce0852265aee6f7f16a88e951794a186d121fd0e6102",
-   "size": 18114695,
-   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.12/2Ship-tvOS-v5.0.1.ports.11-unsigned.ipa",
-   "version": "5.0.1.ports.12"
+   "published": "2026-12-29T03:46:05Z",
+   "sha256": "9eb401b6b3a802f6ae94c7408bd106d7239ed0c87242ac8af11a8c9d999e13a8",
+   "size": 18210770,
+   "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.13/2Ship-tvOS-v5.0.1.ports.13-unsigned.ipa",
+   "version": "5.0.1.ports.13"
   },
   "accessibleiptv": {
    "fileName": "AccessibleIPTV-0.8.19-tvOS.ipa",
@@ -147,9 +147,9 @@
   "bilibili": {
    "fileName": "BilbiliAtvDemo-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-21T14:14:41Z",
-   "sha256": "a7e1bbf66bcfb269f74595073b4c86ca8e5be749eb768efa9a17421583448d9d",
-   "size": 4590167,
+   "published": "2026-12-29T09:00:02Z",
+   "sha256": "6ff91a3c5d00df9b4dad1ca08920176d786c66f1914506f4a0e812ec63bd81fe",
+   "size": 4589729,
    "url": "https://github.com/yichengchen/ATV-Bilibili-demo/releases/download/nightly/BilbiliAtvDemo-unsigned.ipa",
    "version": "nightly"
   },
@@ -280,13 +280,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.7.7-tvos.ipa",
+   "fileName": "Enji-0.8.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-27T13:38:47Z",
-   "sha256": "a59cdc73192a65e05041a70f7a62166f240f4cb55951e599aba0170c934dcf86",
-   "size": 8515388,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.7/Enji-0.7.7-tvos.ipa",
-   "version": "0.7.7"
+   "published": "2026-12-29T05:06:07Z",
+   "sha256": "0f4780d0fb69dbeddf48b4a7e842bb9cd984e1aeda56e702e985d38d9409418f",
+   "size": 9125220,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.8.0/Enji-0.8.0-tvos.ipa",
+   "version": "0.8.0"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -615,11 +615,11 @@
   "monktv": {
    "fileName": "MonkTV-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-28T13:16:42Z",
-   "sha256": "f5bac4bf590fc8cf857abef96685c61ad9448d979e8d7fa7aca3df5931c54806",
-   "size": 26531374,
-   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.6.0-alpha/MonkTV-tvos-unsigned.ipa",
-   "version": "0.6.0-alpha"
+   "published": "2026-12-29T07:07:05Z",
+   "sha256": "838902c3f16918747487be73e6d641f3a1e1bf31139cc77463fbba1a7b331cae",
+   "size": 26541408,
+   "url": "https://github.com/getmonktv/MonkTV/releases/download/v0.7.0-alpha/MonkTV-tvos-unsigned.ipa",
+   "version": "0.7.0-alpha"
   },
   "moonfin": {
    "fileName": "Moonfin_tvOS_v3.2.0.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-28T08:28:44Z",
-   "sha256": "a31dab95189fc59b9ce9a59d3f7181f61e9142635213ac551ea31686e6c7a9ba",
-   "size": 756510213,
+   "published": "2026-12-29T07:19:56Z",
+   "sha256": "7cea8b980d84386d7911082c2e1616c4237c7ec321b0870454cbc82a3877af36",
+   "size": 759068475,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -909,13 +909,13 @@
    "version": "2.22.13"
   },
   "soh": {
-   "fileName": "Ship-of-Harkinian-9.3.3-ports.5-tvOS-unsigned.ipa",
+   "fileName": "Ship-of-Harkinian-9.3.3-ports.6-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-27T21:55:02Z",
-   "sha256": "1130164a8f6a467f60d3f2e46ad86c06d416436b4f50d348aa73aadc90850c2b",
-   "size": 40338824,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.5/Ship-of-Harkinian-9.3.3-ports.5-tvOS-unsigned.ipa",
-   "version": "9.3.3-ports.5"
+   "published": "2026-12-29T07:00:05Z",
+   "sha256": "7f1195ef6b12dcfeeded2a672cc1a26904d5fe74b724499ce2a162093501d174",
+   "size": 40345416,
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.6/Ship-of-Harkinian-9.3.3-ports.6-tvOS-unsigned.ipa",
+   "version": "9.3.3-ports.6"
   },
   "songlibamp": {
    "fileName": "SongLibAmp-tvOS-1.9.21.ipa",
@@ -992,11 +992,11 @@
   "streamyfin": {
    "fileName": "streamyfin-ios-tv.ipa",
    "prerelease": false,
-   "published": "2026-10-09T13:41:09Z",
-   "sha256": "5e25358c26ba9c6687b256c715e389501f9a03f48ee22714a44c9126f8ca2932",
-   "size": 59246428,
-   "url": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios-tv.ipa",
-   "version": "0.55.2"
+   "published": "2026-12-29T08:28:17Z",
+   "sha256": "86984320f698ab004dca9357f2b3c781f876795abfe4bd5619acf1c1a69dc096",
+   "size": 63870188,
+   "url": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-ios-tv.ipa",
+   "version": "0.56.0"
   },
   "stremio": {
    "fileName": "stremio_tvOS.ipa",
@@ -1035,13 +1035,13 @@
    "version": "1.0.0"
   },
   "tigerest": {
-   "fileName": "TigerestTheater-3.3.7-tvos.ipa",
+   "fileName": "TigerestTheater-3.5.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-23T08:26:20Z",
-   "sha256": "627bfb11df8ca093fe23d6ec01b81df5031772743681ff169c0e2a779d7df3a9",
-   "size": 38426166,
-   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.7/TigerestTheater-3.3.7-tvos.ipa",
-   "version": "3.3.7"
+   "published": "2026-12-29T08:59:08Z",
+   "sha256": "997d23f0b740ac6719427749a62ced7a3ffae1f145e830170af25a073cb363f8",
+   "size": 38528175,
+   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.5.0/TigerestTheater-3.5.0-tvos.ipa",
+   "version": "3.5.0"
   },
   "tortuga": {
    "fileName": "tortuga-tvos.ipa",
@@ -1098,13 +1098,13 @@
    "version": "1.0.1"
   },
   "unbound": {
-   "fileName": "Unbound-tvOS-beta8.ipa",
+   "fileName": "Unbound-tvOS-beta9.ipa",
    "prerelease": true,
-   "published": "2026-12-25T22:57:08Z",
-   "sha256": "1d15407834f16d81a49417d594d3a00ed3f340eadbd2fe261c77dfb5efca9b99",
-   "size": 48733679,
-   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.15-beta.8/Unbound-tvOS-beta8.ipa",
-   "version": "0.13.15-beta.8"
+   "published": "2026-12-29T03:32:58Z",
+   "sha256": "2f7e02dcf87b3fc923cf53fb4d702a78b520d663904f3b57862728623a4843f7",
+   "size": 48925878,
+   "url": "https://github.com/linkzenic/Unbound-Ports/releases/download/v0.13.16-beta.9/Unbound-tvOS-beta9.ipa",
+   "version": "0.13.16-beta.9"
   },
   "uuremote": {
    "fileName": "UURemoteTV-unsigned.ipa",
@@ -1116,13 +1116,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.28-tvos.ipa",
+   "fileName": "Vela-0.3.29-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-27T09:32:16Z",
-   "sha256": "a48fd3e88023b5fe722c988ff440801231305d90c8df397e5a5397473ca309f2",
-   "size": 57781711,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.28/Vela-0.3.28-tvos.ipa",
-   "version": "0.3.28"
+   "published": "2026-12-29T03:16:58Z",
+   "sha256": "633976f4019865949e6c599d36b101e6cc4b89fe48b43fb16bebcc9d882b4837",
+   "size": 58708763,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.29/Vela-0.3.29-tvos.ipa",
+   "version": "0.3.29"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-29T01:54:43Z"
+ "generated": "2026-12-29T09:35:08Z"
 }
