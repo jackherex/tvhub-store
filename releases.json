@@ -118,13 +118,13 @@
    "version": "0.11.2-build7"
   },
   "auroa": {
-   "fileName": "Auroa.v1.3.6.ipa",
+   "fileName": "Auroa.v1.3.7.ipa",
    "prerelease": false,
-   "published": "2026-12-17T20:08:22Z",
-   "sha256": "f5020bc9b51179e01a764f2331d77e6df732485be7fd5ad420097f4bd84cce4b",
-   "size": 59102831,
-   "url": "https://github.com/Dqmbbb/Auroa-releases/releases/download/V1.3.6/Auroa.v1.3.6.ipa",
-   "version": "1.3.6"
+   "published": "2026-12-29T20:29:58Z",
+   "sha256": "65684a56861388bf2a2dead10f282cc32b8f37cf292df844a2cee23b368ce4cd",
+   "size": 38700910,
+   "url": "https://github.com/Dqmbbb/Auroa-releases/releases/download/V1.3.7/Auroa.v1.3.7.ipa",
+   "version": "1.3.7"
   },
   "aurora": {
    "fileName": "Aurora-AppleTV-0.1.0-117-unsigned.ipa",
@@ -298,13 +298,13 @@
    "version": "2.4.0"
   },
   "fluxa": {
-   "fileName": "fluxa-0.4.4-tvos-unsigned.ipa",
+   "fileName": "fluxa-0.4.5-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-28T11:54:10Z",
-   "sha256": "75111bf5faf334745a83e57ffd8f48e83527273de0e3dbd0b4b537ebae84984b",
-   "size": 63169449,
-   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.4/fluxa-0.4.4-tvos-unsigned.ipa",
-   "version": "0.4.4"
+   "published": "2026-12-29T18:04:00Z",
+   "sha256": "a5f3db47bbc7390245650a3f894b0ac2ccb6699571d9667bb5ba42f66c6e9b91",
+   "size": 44787896,
+   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.5/fluxa-0.4.5-tvos-unsigned.ipa",
+   "version": "0.4.5"
   },
   "fogplay": {
    "fileName": "FogPlayTV-v7.4-unsigned.ipa",
@@ -424,13 +424,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-2.46.ipa",
+   "fileName": "KDTIVI-tvOS-2.48.ipa",
    "prerelease": false,
-   "published": "2026-12-28T22:56:51Z",
-   "sha256": "1f99bad4b6afa069c895eb85f1ca5e7549956d655d57d37b668d9b12db10dad8",
-   "size": 72279453,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.46/KDTIVI-tvOS-2.46.ipa",
-   "version": "2.46"
+   "published": "2026-12-29T19:48:39Z",
+   "sha256": "2320607284679120f287290bbbec7db76a60c2efc79d4d9314307f02dc60c143",
+   "size": 72606851,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v2.48/KDTIVI-tvOS-2.48.ipa",
+   "version": "2.48"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -469,13 +469,13 @@
    "version": "1.19.0"
   },
   "kumori": {
-   "fileName": "Kumori-2.1.1-tvos-unsigned.ipa",
+   "fileName": "Kumori-2.2.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-28T21:09:01Z",
-   "sha256": "09c820fea3eddac4c074cfe6475d2b48449ffff179651bcd171858d1f2761b22",
-   "size": 15405722,
-   "url": "https://github.com/miirys/Kumori/releases/download/v2.1.1/Kumori-2.1.1-tvos-unsigned.ipa",
-   "version": "2.1.1"
+   "published": "2026-12-29T18:45:56Z",
+   "sha256": "c4993c45715567e66b9deaf4ec4d753f29e68073cb368604789e91c5352839f7",
+   "size": 15451169,
+   "url": "https://github.com/miirys/Kumori/releases/download/v2.2.0/Kumori-2.2.0-tvos-unsigned.ipa",
+   "version": "2.2.0"
   },
   "kyro": {
    "fileName": "Kyro-X-Marquee-TV-1.0.0-11-unsigned-arm64.ipa",
@@ -498,11 +498,11 @@
   "lineup": {
    "fileName": "Lineup-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-16T00:59:37Z",
-   "sha256": "91aa00d19798b430a22f0fa5b65d40adefdf2fe7b915ef7c8edaaf20ee869ca7",
-   "size": 53521111,
-   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-49685554090-1/Lineup-tvOS-unsigned.ipa",
-   "version": "49685554090-1"
+   "published": "2026-12-20T08:55:24Z",
+   "sha256": "214a5fda18c777d054be4da028ba150bc598d35da8179165f6bb650bac4bbc6a",
+   "size": 53569590,
+   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-50603257754-1/Lineup-tvOS-unsigned.ipa",
+   "version": "50603257754-1"
   },
   "lume": {
    "fileName": "Lume-tvOS.ipa",
@@ -730,13 +730,13 @@
    "version": "1.3.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.2.3-tvos-arm64-ae56a5981f.ipa",
+   "fileName": "openplayx-1.2.5-tvos-arm64-454ea48748.ipa",
    "prerelease": false,
-   "published": "2026-12-28T12:57:32Z",
-   "sha256": "c06a46d7c366a34c57b04d3308437096288e6ffeeb8d84f19f985e9067ac5ed9",
-   "size": 60423558,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.3/openplayx-1.2.3-tvos-arm64-ae56a5981f.ipa",
-   "version": "1.2.3"
+   "published": "2026-12-29T21:17:35Z",
+   "sha256": "2e6debb0c54137fd35576aba08859da1247a37f01902259d03b2ef00dfa63be6",
+   "size": 60475956,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.5/openplayx-1.2.5-tvos-arm64-454ea48748.ipa",
+   "version": "1.2.5"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-29T14:12:12Z",
-   "sha256": "e87b0de075cbef3d337f950f21a69ddb99c0fc52e9c84c4443e192207b36d8ab",
-   "size": 759143000,
+   "published": "2026-12-29T20:38:07Z",
+   "sha256": "926b9bf48bc8f84d42510d0330d103b678b24eec7d5354d54915953b03cacae8",
+   "size": 759150611,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -954,13 +954,13 @@
    "version": "0.1.7"
   },
   "spool": {
-   "fileName": "Spool-0.12.0-tvOS-arm64.ipa",
+   "fileName": "Spool-0.13.0-tvOS-arm64.ipa",
    "prerelease": true,
-   "published": "2026-12-13T19:54:45Z",
-   "sha256": "a30e712fe9da80890cdd727f3cfb1b2b66129907014d3342fa2e24ef478ba9a4",
-   "size": 29289442,
-   "url": "https://github.com/spool-player/spool/releases/download/v0.12.0/Spool-0.12.0-tvOS-arm64.ipa",
-   "version": "0.12.0"
+   "published": "2026-12-29T22:24:38Z",
+   "sha256": "c4c88a7df75c3ea70365df5e83b81a6901de54a87c18ab37380beffe4bf94d47",
+   "size": 32523223,
+   "url": "https://github.com/spool-player/spool/releases/download/v0.13.0/Spool-0.13.0-tvOS-arm64.ipa",
+   "version": "0.13.0"
   },
   "streamcompanion": {
    "fileName": "StreamCompanion-tvOS-1.0.18.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-29T18:00:50Z"
+ "generated": "2026-12-29T23:38:04Z"
 }
