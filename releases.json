@@ -127,13 +127,13 @@
    "version": "1.3.7"
   },
   "aurora": {
-   "fileName": "Aurora-AppleTV-0.1.0-117-unsigned.ipa",
+   "fileName": "Aurora-AppleTV-0.1.0-119-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-26T21:41:37Z",
-   "sha256": "fdf9509f9663cef086c11b5549bf81088af656dbcdbafd140f55e5fbb4da6c95",
-   "size": 28203290,
-   "url": "https://github.com/popolski/aurora-tv/releases/download/build-117/Aurora-AppleTV-0.1.0-117-unsigned.ipa",
-   "version": "117"
+   "published": "2026-12-30T08:54:11Z",
+   "sha256": "225c9949fca30293efb898a3c18fce485cb8f564d8561b4c81f0ec7a92d0dfd8",
+   "size": 28238554,
+   "url": "https://github.com/popolski/aurora-tv/releases/download/build-119/Aurora-AppleTV-0.1.0-119-unsigned.ipa",
+   "version": "119"
   },
   "beeb": {
    "fileName": "Beeb-0.11.0-public-unsigned.ipa",
@@ -469,13 +469,13 @@
    "version": "1.19.0"
   },
   "kumori": {
-   "fileName": "Kumori-2.2.0-tvos-unsigned.ipa",
+   "fileName": "Kumori-2.2.3-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-29T18:45:56Z",
-   "sha256": "c4993c45715567e66b9deaf4ec4d753f29e68073cb368604789e91c5352839f7",
-   "size": 15451169,
-   "url": "https://github.com/miirys/Kumori/releases/download/v2.2.0/Kumori-2.2.0-tvos-unsigned.ipa",
-   "version": "2.2.0"
+   "published": "2026-12-30T12:47:58Z",
+   "sha256": "2f5a0ae5ee8a9565d2160eb51d7a9a9debb8a8ee39d1684c642e66ea9b970302",
+   "size": 15454184,
+   "url": "https://github.com/miirys/Kumori/releases/download/v2.2.3/Kumori-2.2.3-tvos-unsigned.ipa",
+   "version": "2.2.3"
   },
   "kyro": {
    "fileName": "Kyro-X-Marquee-TV-1.0.0-11-unsigned-arm64.ipa",
@@ -685,13 +685,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-2.0.0-tvos.ipa",
+   "fileName": "Noonix-TV-2.0.1-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-30T03:55:32Z",
-   "sha256": "03724b5d32c2316a7c1b399418ee380ab0bfca4a72b16b38b76a2c1e9b10a281",
-   "size": 25520392,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v2.0.0/Noonix-TV-2.0.0-tvos.ipa",
-   "version": "2.0.0"
+   "published": "2026-12-30T11:53:24Z",
+   "sha256": "fdc6b15994846996bf772313a0f0bce22cb96238c76f8de1a2fa409154be1c5e",
+   "size": 25526698,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v2.0.1/Noonix-TV-2.0.1-tvos.ipa",
+   "version": "2.0.1"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.1-unsigned-release.ipa",
@@ -705,11 +705,11 @@
   "nuviotv": {
    "fileName": "NuvioTV.ipa",
    "prerelease": false,
-   "published": "2026-12-25T15:54:13Z",
-   "sha256": "f2bec58a0e5227c1254241972e377bf5f77c91ada29d5a5c79fc12112d4a108e",
-   "size": 44900138,
-   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.31/NuvioTV.ipa",
-   "version": "0.3.0-beta.31"
+   "published": "2026-12-30T14:33:13Z",
+   "sha256": "7e3ba532cc220c072642c7e9e91e150068022d588d195fb307ccd0b263f9e076",
+   "size": 44930395,
+   "url": "https://github.com/youngchris29-art/NuvioTV/releases/download/tvos-v0.3.0-beta.32/NuvioTV.ipa",
+   "version": "0.3.0-beta.32"
   },
   "nuviovatax": {
    "fileName": "Nuvio-1.0.89-tvOS-unsigned.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-30T04:10:17Z",
-   "sha256": "26631d3e803a919ffcff8e20fa7ba78021c85b8285fc399610807ae9d235fdb7",
-   "size": 759154928,
+   "published": "2026-12-30T12:47:51Z",
+   "sha256": "99f4dc0ecf7a08afaa43ffe09838348a174e557ee3f9e3abf8ae0f3f3c7ecf79",
+   "size": 759138126,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -983,11 +983,11 @@
   "streamforge": {
    "fileName": "StreamForgeTV-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-30T03:19:46Z",
-   "sha256": "19407aaaa1305e5cd2a905afa25f5cb39fce60a07dbe9437f6c564881426e405",
-   "size": 18849710,
-   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.100/StreamForgeTV-unsigned.ipa",
-   "version": "0.1.100"
+   "published": "2026-12-30T12:39:51Z",
+   "sha256": "39eb75451ea214b548e16d213823ecc0e73f1df54d4e1d3ad6b41fde36353dbd",
+   "size": 18859395,
+   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.107/StreamForgeTV-unsigned.ipa",
+   "version": "0.1.107"
   },
   "streamyfin": {
    "fileName": "streamyfin-ios-tv.ipa",
@@ -1028,9 +1028,9 @@
   "thlredlook": {
    "fileName": "THLRedLook-1.0.0-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-28T14:01:23Z",
-   "sha256": "1d21927c1b70f3e49c2aaeedd8ac80554afd3d2525afb1c5599829d4409cac12",
-   "size": 59493713,
+   "published": "2026-12-30T08:42:00Z",
+   "sha256": "09753c5cc2d3772ed05ce5179429a8cb7a83344435f5cfbf2d4768724ff48aa1",
+   "size": 59567619,
    "url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-unsigned.ipa",
    "version": "1.0.0"
   },
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-30T06:24:51Z"
+ "generated": "2026-12-30T15:09:56Z"
 }
