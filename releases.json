@@ -685,13 +685,13 @@
    "version": "1.11.13"
   },
   "noonix": {
-   "fileName": "Noonix-TV-1.9.0-tvos.ipa",
+   "fileName": "Noonix-TV-2.0.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-29T12:16:05Z",
-   "sha256": "b18c59af681e2dd2e1a7c95e3d0cce8fb92858793c72f490e5a77506a0bf3d92",
-   "size": 27539219,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v1.9.0/Noonix-TV-1.9.0-tvos.ipa",
-   "version": "1.9.0"
+   "published": "2026-12-30T03:55:32Z",
+   "sha256": "03724b5d32c2316a7c1b399418ee380ab0bfca4a72b16b38b76a2c1e9b10a281",
+   "size": 25520392,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v2.0.0/Noonix-TV-2.0.0-tvos.ipa",
+   "version": "2.0.0"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.1-unsigned-release.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-29T20:38:07Z",
-   "sha256": "926b9bf48bc8f84d42510d0330d103b678b24eec7d5354d54915953b03cacae8",
-   "size": 759150611,
+   "published": "2026-12-30T04:10:17Z",
+   "sha256": "26631d3e803a919ffcff8e20fa7ba78021c85b8285fc399610807ae9d235fdb7",
+   "size": 759154928,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -983,11 +983,11 @@
   "streamforge": {
    "fileName": "StreamForgeTV-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-10-16T23:13:51Z",
-   "sha256": "af030047b5e97c77b492fde08d795b9884e366f877d7fe39e75690026aa5fbe6",
-   "size": 17316503,
-   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.57/StreamForgeTV-unsigned.ipa",
-   "version": "0.1.57"
+   "published": "2026-12-30T03:19:46Z",
+   "sha256": "19407aaaa1305e5cd2a905afa25f5cb39fce60a07dbe9437f6c564881426e405",
+   "size": 18849710,
+   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.100/StreamForgeTV-unsigned.ipa",
+   "version": "0.1.100"
   },
   "streamyfin": {
    "fileName": "streamyfin-ios-tv.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-29T23:38:04Z"
+ "generated": "2026-12-30T06:24:51Z"
 }
