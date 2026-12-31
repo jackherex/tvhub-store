@@ -406,13 +406,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.12.05-165-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.12.06-166-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-30T23:29:27Z",
-   "sha256": "4263fe3ee07aea8b1abb14bd92b45bbe38646123fdc9d6f03612360586581aea",
-   "size": 20555141,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.05/InputStreamPlayer-tvOS-0.12.05-165-unsigned.ipa",
-   "version": "0.12.05"
+   "published": "2026-12-31T06:48:45Z",
+   "sha256": "90eea93f5dea22bec3e733ab108e3ea196e7f1553020ba9be47b6f56a1e87800",
+   "size": 20561577,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.06/InputStreamPlayer-tvOS-0.12.06-166-unsigned.ipa",
+   "version": "0.12.06"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -795,11 +795,11 @@
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-23T07:45:23Z",
-   "sha256": "f472bd9c77796724cf79638f6cc85fb39d1db4a2f1420afc63235522da70006e",
-   "size": 96066856,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-tvos-unsigned.ipa",
-   "version": "081"
+   "published": "2026-12-31T07:17:49Z",
+   "sha256": "76063f2c6f961330508b3267a44397efb42a737089badd71660d743a7e59ff2c",
+   "size": 98552503,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/082.4/Plozz-tvos-unsigned.ipa",
+   "version": "082.4"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-30T12:47:51Z",
-   "sha256": "99f4dc0ecf7a08afaa43ffe09838348a174e557ee3f9e3abf8ae0f3f3c7ecf79",
-   "size": 759138126,
+   "published": "2026-12-31T07:20:57Z",
+   "sha256": "df158484954c2ff6eadfd54cd90d3a1932faf3d39e66f6dbe9d30b02246e3991",
+   "size": 759153429,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-31T02:42:38Z"
+ "generated": "2026-12-31T10:54:23Z"
 }
