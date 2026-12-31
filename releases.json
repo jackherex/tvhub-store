@@ -406,13 +406,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.12.04-164-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.12.05-165-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-24T11:14:00Z",
-   "sha256": "ceda5ff3110c399aa6af609f6bf07224257ee8fd8f3668d4ac05b0b69cea7e3a",
-   "size": 20555140,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.04/InputStreamPlayer-tvOS-0.12.04-164-unsigned.ipa",
-   "version": "0.12.04"
+   "published": "2026-12-30T23:29:27Z",
+   "sha256": "4263fe3ee07aea8b1abb14bd92b45bbe38646123fdc9d6f03612360586581aea",
+   "size": 20555141,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.05/InputStreamPlayer-tvOS-0.12.05-165-unsigned.ipa",
+   "version": "0.12.05"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -498,11 +498,11 @@
   "lineup": {
    "fileName": "Lineup-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-20T08:55:24Z",
-   "sha256": "214a5fda18c777d054be4da028ba150bc598d35da8179165f6bb650bac4bbc6a",
-   "size": 53569590,
-   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-50603257754-1/Lineup-tvOS-unsigned.ipa",
-   "version": "50603257754-1"
+   "published": "2026-12-30T22:56:17Z",
+   "sha256": "c717fe62a5ec7678b71c472f8be3713e7f4da92b499d3db3440c5e36a47c636c",
+   "size": 55462125,
+   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-52852743465-1/Lineup-tvOS-unsigned.ipa",
+   "version": "52852743465-1"
   },
   "lume": {
    "fileName": "Lume-tvOS.ipa",
@@ -676,22 +676,22 @@
    "version": "7"
   },
   "nipaplay": {
-   "fileName": "NipaPlay-1.11.13-tvOS-arm64-sideload.ipa",
+   "fileName": "NipaPlay-1.11.14-tvOS-arm64-sideload.ipa",
    "prerelease": false,
-   "published": "2026-12-10T06:23:03Z",
-   "sha256": "4c196c4bd1722437b6ca0ddcf5bfe993eb090b087d2ecfb42bf5aeae23600d10",
-   "size": 55729856,
-   "url": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay-1.11.13-tvOS-arm64-sideload.ipa",
-   "version": "1.11.13"
+   "published": "2026-12-30T21:39:47Z",
+   "sha256": "47c6c5eb024f827f9579800a94a2b79d49469fa39ed08bf7768587c8ca544262",
+   "size": 56592124,
+   "url": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.14/NipaPlay-1.11.14-tvOS-arm64-sideload.ipa",
+   "version": "1.11.14"
   },
   "noonix": {
-   "fileName": "Noonix-TV-2.0.1-tvos.ipa",
+   "fileName": "Noonix-TV-2.1.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-30T11:53:24Z",
-   "sha256": "fdc6b15994846996bf772313a0f0bce22cb96238c76f8de1a2fa409154be1c5e",
-   "size": 25526698,
-   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v2.0.1/Noonix-TV-2.0.1-tvos.ipa",
-   "version": "2.0.1"
+   "published": "2026-12-30T23:00:53Z",
+   "sha256": "7af2436a4f8586a000d8fe884357de8be01de5aaa0b381f4d1211bfa56e00115",
+   "size": 25622292,
+   "url": "https://github.com/dzeliks/noonix-tv/releases/download/v2.1.0/Noonix-TV-2.1.0-tvos.ipa",
+   "version": "2.1.0"
   },
   "nuvio": {
    "fileName": "NuvioTV-3.6.2-unsigned-release.ipa",
@@ -721,22 +721,22 @@
    "version": "1.0.89"
   },
   "onyx": {
-   "fileName": "Onyx-1.3.0-tvos.ipa",
+   "fileName": "Onyx-1.4.0-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-08T20:55:11Z",
-   "sha256": "a298f39d8c105f3d66f7fa583bf6c797afc62fbda229566bff29fd6addb6365e",
-   "size": 23565089,
-   "url": "https://github.com/Tsuky44/onyx/releases/download/v1.3.0/Onyx-1.3.0-tvos.ipa",
-   "version": "1.3.0"
+   "published": "2026-12-31T01:02:27Z",
+   "sha256": "eae9f764e6d024826de4f432059f5f74e97423e605ddf1c6c26b5d62cee3debe",
+   "size": 27361904,
+   "url": "https://github.com/Tsuky44/onyx/releases/download/v1.4.0/Onyx-1.4.0-tvos.ipa",
+   "version": "1.4.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.2.6-tvos-arm64-2c5054bf8e.ipa",
+   "fileName": "openplayx-1.2.7-tvos-arm64-9993a2c499.ipa",
    "prerelease": false,
-   "published": "2026-12-30T19:50:56Z",
-   "sha256": "5a8d804555d62c7fdf167e6f0eac38853b467d2c3d27df5c7bf45206683141d7",
-   "size": 60546843,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.6/openplayx-1.2.6-tvos-arm64-2c5054bf8e.ipa",
-   "version": "1.2.6"
+   "published": "2026-12-31T01:12:22Z",
+   "sha256": "cbe33221ea8e5a5d158a500244a852f233af53c5d261b52d88395af4528c4f3b",
+   "size": 60618959,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.7/openplayx-1.2.7-tvos-arm64-9993a2c499.ipa",
+   "version": "1.2.7"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -983,11 +983,11 @@
   "streamforge": {
    "fileName": "StreamForgeTV-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-30T20:19:06Z",
-   "sha256": "122952664b85dcfc313c4b997fc664cb7ffe8622c1a83a8491c5778bff1fbcef",
-   "size": 19191807,
-   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.139/StreamForgeTV-unsigned.ipa",
-   "version": "0.1.139"
+   "published": "2026-12-31T01:04:13Z",
+   "sha256": "af7b17c224358709a99f1b5a0f14f12a22e32bb68f2a6ab995996ab18d190dd1",
+   "size": 19250152,
+   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.146/StreamForgeTV-unsigned.ipa",
+   "version": "0.1.146"
   },
   "streamyfin": {
    "fileName": "streamyfin-ios-tv.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-30T21:24:04Z"
+ "generated": "2026-12-31T02:42:38Z"
 }
