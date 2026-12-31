@@ -424,13 +424,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-3.0.0.ipa",
+   "fileName": "KDTIVI-tvOS-3.0.1.ipa",
    "prerelease": false,
-   "published": "2026-12-30T18:05:50Z",
-   "sha256": "2b47f75c3fd9c3a7dd358a8a58d8d5fd4994b80dd9677a4a0f5fa8d608c3a646",
-   "size": 73090557,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v3.0.0/KDTIVI-tvOS-3.0.0.ipa",
-   "version": "3.0.0"
+   "published": "2026-12-31T14:42:34Z",
+   "sha256": "e7f7e42a4abd0e0c132a27d435e208f52cfef2a3d42011e061166632a71a793b",
+   "size": 73108142,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v3.0.1/KDTIVI-tvOS-3.0.1.ipa",
+   "version": "3.0.1"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -631,13 +631,13 @@
    "version": "3.2.0"
   },
   "moonlight": {
-   "fileName": "Moonlight-tvOS-v9.0.2-vibe.18.ipa",
+   "fileName": "Moonlight-tvOS-v9.0.2-vibe.19.ipa",
    "prerelease": false,
-   "published": "2026-12-27T13:43:05Z",
-   "sha256": "afd44e3bef131f8f01dc3b5ded720acdd95919cf98649faa094a9e642eb87410",
-   "size": 9902156,
-   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.18/Moonlight-tvOS-v9.0.2-vibe.18.ipa",
-   "version": "9.0.2-vibe.18"
+   "published": "2026-12-31T11:34:52Z",
+   "sha256": "9920ecdaeb403fd901177de2525dc2785d974b2054abd4572e4e632ead029b33",
+   "size": 9906977,
+   "url": "https://github.com/alantian/moonlight-ios/releases/download/v9.0.2-vibe.19/Moonlight-tvOS-v9.0.2-vibe.19.ipa",
+   "version": "9.0.2-vibe.19"
   },
   "moviepilot": {
    "fileName": "MoviePilot-TV-unsigned.ipa",
@@ -712,13 +712,13 @@
    "version": "0.3.0-beta.32"
   },
   "nuviovatax": {
-   "fileName": "Nuvio-1.0.89-tvOS-unsigned.ipa",
+   "fileName": "Nuvio-1.0.90-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-29T10:15:02Z",
-   "sha256": "81e93bc540a5ae923b9985456d46c6a34916f3963e9e29a60826b6aa67b43d18",
-   "size": 44404048,
-   "url": "https://github.com/vatax3/NuvioTVOS/releases/download/v1.0.89/Nuvio-1.0.89-tvOS-unsigned.ipa",
-   "version": "1.0.89"
+   "published": "2026-12-31T12:03:11Z",
+   "sha256": "4de89d67944cff4239200c4c69032dab64b8a27eb9a968394626ba0416f95b46",
+   "size": 44429035,
+   "url": "https://github.com/vatax3/NuvioTVOS/releases/download/v1.0.90/Nuvio-1.0.90-tvOS-unsigned.ipa",
+   "version": "1.0.90"
   },
   "onyx": {
    "fileName": "Onyx-1.4.0-tvos.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-31T07:20:57Z",
-   "sha256": "df158484954c2ff6eadfd54cd90d3a1932faf3d39e66f6dbe9d30b02246e3991",
-   "size": 759153429,
+   "published": "2026-12-31T14:25:23Z",
+   "sha256": "6956a35c1b499b8c9b9bc1c8384ae2e52c1ba5ccf23f66ffbf5baf6281d8e761",
+   "size": 759161068,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -954,13 +954,13 @@
    "version": "0.1.7"
   },
   "spool": {
-   "fileName": "Spool-0.13.0-tvOS-arm64.ipa",
+   "fileName": "Spool-0.14.0-tvOS-arm64.ipa",
    "prerelease": true,
-   "published": "2026-12-29T22:24:38Z",
-   "sha256": "c4c88a7df75c3ea70365df5e83b81a6901de54a87c18ab37380beffe4bf94d47",
-   "size": 32523223,
-   "url": "https://github.com/spool-player/spool/releases/download/v0.13.0/Spool-0.13.0-tvOS-arm64.ipa",
-   "version": "0.13.0"
+   "published": "2026-12-31T12:28:42Z",
+   "sha256": "280de15adaa95fc9a0a73647108cae7bf3024c10250a764a9a0d865a45e58cfc",
+   "size": 33138054,
+   "url": "https://github.com/spool-player/spool/releases/download/v0.14.0/Spool-0.14.0-tvOS-arm64.ipa",
+   "version": "0.14.0"
   },
   "streamcompanion": {
    "fileName": "StreamCompanion-tvOS-1.0.18.ipa",
@@ -1035,13 +1035,13 @@
    "version": "1.0.0"
   },
   "tigerest": {
-   "fileName": "TigerestTheater-3.5.0-tvos.ipa",
+   "fileName": "TigerestTheater-3.5.1-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-29T08:59:08Z",
-   "sha256": "997d23f0b740ac6719427749a62ced7a3ffae1f145e830170af25a073cb363f8",
-   "size": 38528175,
-   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.5.0/TigerestTheater-3.5.0-tvos.ipa",
-   "version": "3.5.0"
+   "published": "2026-12-31T16:41:04Z",
+   "sha256": "055fa8ad56cfe2b241ae274406b4f64f88b26fc2c11d5bd5dd74cd048afda68c",
+   "size": 42340226,
+   "url": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.5.1/TigerestTheater-3.5.1-tvos.ipa",
+   "version": "3.5.1"
   },
   "tortuga": {
    "fileName": "tortuga-tvos.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-31T10:54:23Z"
+ "generated": "2026-12-31T18:45:32Z"
 }
