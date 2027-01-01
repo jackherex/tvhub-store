@@ -498,11 +498,11 @@
   "lineup": {
    "fileName": "Lineup-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-30T22:56:17Z",
-   "sha256": "c717fe62a5ec7678b71c472f8be3713e7f4da92b499d3db3440c5e36a47c636c",
-   "size": 55462125,
-   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-52852743465-1/Lineup-tvOS-unsigned.ipa",
-   "version": "52852743465-1"
+   "published": "2027-01-01T08:17:57Z",
+   "sha256": "b73a7dc52e7d83a9bf540ebcbfab206c99e13b133d56288256ad03646b1619af",
+   "size": 55718442,
+   "url": "https://github.com/nulldev85/NullSports/releases/download/source-tvos-53110259822-1/Lineup-tvOS-unsigned.ipa",
+   "version": "53110259822-1"
   },
   "lume": {
    "fileName": "Lume-tvOS.ipa",
@@ -777,9 +777,9 @@
   "plexflix": {
    "fileName": "PlexFlix-AppleTV.ipa",
    "prerelease": false,
-   "published": "2026-12-21T12:17:43Z",
-   "sha256": "1c55e1807f02248b48a843b92ac27085110c43147cd5e6f076eee098819621bc",
-   "size": 6566723,
+   "published": "2027-01-01T06:39:54Z",
+   "sha256": "5ee71d972c1f363c20e0d9a3a2e330ccbc796761f26989d29723932692defb47",
+   "size": 6656637,
    "url": "https://github.com/furyfunky/plexflix-tvos/releases/download/latest/PlexFlix-AppleTV.ipa",
    "version": "latest"
   },
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2027-01-01T00:35:06Z"
+ "generated": "2027-01-01T08:19:14Z"
 }
