@@ -786,20 +786,20 @@
   "plezy": {
    "fileName": "plezy-tvos.ipa",
    "prerelease": true,
-   "published": "2026-12-30T16:24:46Z",
-   "sha256": "27f60b091a6c643076d6cb7cc07b12cebafc4e2d9abd30c3accfd90d86b949f4",
-   "size": 64864987,
-   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.15/plezy-tvos.ipa",
-   "version": "3.0.0-beta.15"
+   "published": "2027-01-01T16:17:39Z",
+   "sha256": "fd856cf1643b45c519c1c438187f6a2e04e650385a2ceb4ffc851b1ce6826edb",
+   "size": 64947314,
+   "url": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.16/plezy-tvos.ipa",
+   "version": "3.0.0-beta.16"
   },
   "plozz": {
    "fileName": "Plozz-tvos-unsigned.ipa",
    "prerelease": true,
-   "published": "2026-12-31T07:17:49Z",
-   "sha256": "76063f2c6f961330508b3267a44397efb42a737089badd71660d743a7e59ff2c",
-   "size": 98552503,
-   "url": "https://github.com/brandomoore/Plozz/releases/download/release/082.4/Plozz-tvos-unsigned.ipa",
-   "version": "082.4"
+   "published": "2027-01-01T10:48:37Z",
+   "sha256": "9d96bcc2a56f5e536430cec9773f628a911ae0bbdc9539a11cf9fcf7958a05ae",
+   "size": 100235146,
+   "url": "https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-tvos-unsigned.ipa",
+   "version": "082.7"
   },
   "portico": {
    "fileName": "Portico-tvos.ipa",
@@ -954,13 +954,13 @@
    "version": "0.1.7"
   },
   "spool": {
-   "fileName": "Spool-0.14.0-tvOS-arm64.ipa",
+   "fileName": "Spool-0.15.1-tvOS-arm64.ipa",
    "prerelease": true,
-   "published": "2026-12-31T12:28:42Z",
-   "sha256": "280de15adaa95fc9a0a73647108cae7bf3024c10250a764a9a0d865a45e58cfc",
-   "size": 33138054,
-   "url": "https://github.com/spool-player/spool/releases/download/v0.14.0/Spool-0.14.0-tvOS-arm64.ipa",
-   "version": "0.14.0"
+   "published": "2027-01-01T13:27:24Z",
+   "sha256": "d2b2231c7d14888219593e0e4cbad47c540498ce5aa2241e1e64e1f3c47822bd",
+   "size": 33402424,
+   "url": "https://github.com/spool-player/spool/releases/download/v0.15.1/Spool-0.15.1-tvOS-arm64.ipa",
+   "version": "0.15.1"
   },
   "streamcompanion": {
    "fileName": "StreamCompanion-tvOS-1.0.18.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2027-01-01T08:19:14Z"
+ "generated": "2027-01-01T17:24:25Z"
 }
