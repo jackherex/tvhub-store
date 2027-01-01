@@ -406,13 +406,13 @@
    "version": "development"
   },
   "isplayer": {
-   "fileName": "InputStreamPlayer-tvOS-0.12.06-166-unsigned.ipa",
+   "fileName": "InputStreamPlayer-tvOS-0.12.07-167-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-31T06:48:45Z",
-   "sha256": "90eea93f5dea22bec3e733ab108e3ea196e7f1553020ba9be47b6f56a1e87800",
-   "size": 20561577,
-   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.06/InputStreamPlayer-tvOS-0.12.06-166-unsigned.ipa",
-   "version": "0.12.06"
+   "published": "2026-12-31T20:45:56Z",
+   "sha256": "706e302534a7c84932f101fe1f1847d50d8a23b06e7f8d14a8d53118cd5ddf61",
+   "size": 20565195,
+   "url": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.07/InputStreamPlayer-tvOS-0.12.07-167-unsigned.ipa",
+   "version": "0.12.07"
   },
   "kazumitv": {
    "fileName": "KazumiTV-0.2.1-build17-release-unsigned.ipa",
@@ -813,9 +813,9 @@
   "provenance": {
    "fileName": "Provenance-tvOS.ipa",
    "prerelease": true,
-   "published": "2026-12-31T14:25:23Z",
-   "sha256": "6956a35c1b499b8c9b9bc1c8384ae2e52c1ba5ccf23f66ffbf5baf6281d8e761",
-   "size": 759161068,
+   "published": "2026-12-31T19:21:26Z",
+   "sha256": "2eccbec386b9cd205b50ad36b7b3c71db45bc9f2d1de08b4f403cd175b60df5c",
+   "size": 759199497,
    "url": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
    "version": "alpha"
   },
@@ -983,11 +983,11 @@
   "streamforge": {
    "fileName": "StreamForgeTV-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-31T01:04:13Z",
-   "sha256": "af7b17c224358709a99f1b5a0f14f12a22e32bb68f2a6ab995996ab18d190dd1",
-   "size": 19250152,
-   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.146/StreamForgeTV-unsigned.ipa",
-   "version": "0.1.146"
+   "published": "2027-01-01T00:24:16Z",
+   "sha256": "33ac601104b048afe2e0affe9e422d21d21fd41641e44b2845a7a81241739528",
+   "size": 19275272,
+   "url": "https://github.com/mohamedt1996/StreamForge/releases/download/v0.1.153/StreamForgeTV-unsigned.ipa",
+   "version": "0.1.153"
   },
   "streamyfin": {
    "fileName": "streamyfin-ios-tv.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2026-12-31T18:45:32Z"
+ "generated": "2027-01-01T00:35:06Z"
 }
