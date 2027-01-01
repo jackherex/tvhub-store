@@ -201,9 +201,9 @@
   "catalyst": {
    "fileName": "Catalyst-1.0.1-tvOS.ipa",
    "prerelease": false,
-   "published": "2026-12-28T16:36:55Z",
-   "sha256": "a2c6eab4111281f7a3eeb3b98a1ffd8f35761d004482712b1da2d5d158f29b6d",
-   "size": 47963780,
+   "published": "2027-01-01T23:16:34Z",
+   "sha256": "12e3f0da487faa58a5c77df5c774e908c378374df4cdf9e0e69082bd3a257d77",
+   "size": 48056216,
    "url": "https://github.com/lilpatter/catalyst-releases/releases/download/v1.0.1/Catalyst-1.0.1-tvOS.ipa",
    "version": "1.0.1"
   },
@@ -424,13 +424,13 @@
    "version": "0.2.1"
   },
   "kdtivi": {
-   "fileName": "KDTIVI-tvOS-3.0.1.ipa",
+   "fileName": "KDTIVI-tvOS-3.0.3.ipa",
    "prerelease": false,
-   "published": "2026-12-31T14:42:34Z",
-   "sha256": "e7f7e42a4abd0e0c132a27d435e208f52cfef2a3d42011e061166632a71a793b",
-   "size": 73108142,
-   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v3.0.1/KDTIVI-tvOS-3.0.1.ipa",
-   "version": "3.0.1"
+   "published": "2027-01-01T20:55:25Z",
+   "sha256": "d7cf2db6042ac782b52bab8de4acb14b2acc2c73947486108057bd2934ed7808",
+   "size": 73125307,
+   "url": "https://github.com/kdthomas2121/kdtivi-releases/releases/download/v3.0.3/KDTIVI-tvOS-3.0.3.ipa",
+   "version": "3.0.3"
   },
   "kickunblock": {
    "fileName": "KickUnblockTV-b0.ipa",
@@ -730,13 +730,13 @@
    "version": "1.4.0"
   },
   "openplayx": {
-   "fileName": "openplayx-1.2.7-tvos-arm64-9993a2c499.ipa",
+   "fileName": "openplayx-1.2.8-tvos-arm64-0dd935db53.ipa",
    "prerelease": false,
-   "published": "2026-12-31T01:12:22Z",
-   "sha256": "cbe33221ea8e5a5d158a500244a852f233af53c5d261b52d88395af4528c4f3b",
-   "size": 60618959,
-   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.7/openplayx-1.2.7-tvos-arm64-9993a2c499.ipa",
-   "version": "1.2.7"
+   "published": "2027-01-01T22:09:45Z",
+   "sha256": "3ec9f846e12c2afc688023ee851adf1007d5a28dab7cfd621dfdd4878e9114d2",
+   "size": 60818549,
+   "url": "https://github.com/openplayx/openplayx/releases/download/v1.2.8/openplayx-1.2.8-tvos-arm64-0dd935db53.ipa",
+   "version": "1.2.8"
   },
   "orbrisa": {
    "fileName": "Orbrisa-v1.1.0-beta.2-unsigned.ipa",
@@ -1116,13 +1116,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.30-tvos.ipa",
+   "fileName": "Vela-0.3.31-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-30T21:20:03Z",
-   "sha256": "52b36490a36fb364fcceaeeb424d83d01d2723f433b98ecbcc9edd3d259ff694",
-   "size": 58950207,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.30/Vela-0.3.30-tvos.ipa",
-   "version": "0.3.30"
+   "published": "2027-01-01T21:55:15Z",
+   "sha256": "b1064a05d2dd5679c78a39aedf4636d7b6e79dd58439fb79f36c739ed113a75d",
+   "size": 59229267,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.31/Vela-0.3.31-tvos.ipa",
+   "version": "0.3.31"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2027-01-01T17:24:25Z"
+ "generated": "2027-01-01T23:37:18Z"
 }
