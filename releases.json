@@ -1089,13 +1089,13 @@
    "version": "1.0.0"
   },
   "typetype": {
-   "fileName": "TypeType-tvOS-1.1.1-unsigned.ipa",
+   "fileName": "TypeType-tvOS-1.1.2-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-29T16:32:32Z",
-   "sha256": "89c642b1f220b9ab86d8c22f0f95fb0b471b81c96c319205b00c7be77822e8ba",
-   "size": 5646907,
-   "url": "https://github.com/TypeType-Video/TypeType-tvOS/releases/download/v1.1.1/TypeType-tvOS-1.1.1-unsigned.ipa",
-   "version": "1.1.1"
+   "published": "2027-01-02T18:03:25Z",
+   "sha256": "652fae8ab171e72fa81ceca146e775426ae05359b9c81984e7b8214e60d78000",
+   "size": 5648960,
+   "url": "https://github.com/TypeType-Video/TypeType-tvOS/releases/download/v1.1.2/TypeType-tvOS-1.1.2-unsigned.ipa",
+   "version": "1.1.2"
   },
   "unbound": {
    "fileName": "Unbound-tvOS-beta9.ipa",
@@ -1116,13 +1116,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.35-tvos.ipa",
+   "fileName": "Vela-0.3.37-tvos.ipa",
    "prerelease": false,
-   "published": "2027-01-02T11:38:56Z",
-   "sha256": "2890cf3f379b3a980e208eddaf490a47833995709bfb0b1a63d5784e187bd939",
-   "size": 59247616,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.35/Vela-0.3.35-tvos.ipa",
-   "version": "0.3.35"
+   "published": "2027-01-02T18:12:55Z",
+   "sha256": "b318c0e4fea63a377b4f26e9f93b60a8e9397608b8acb9b59aea02877afb44cd",
+   "size": 59280018,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.37/Vela-0.3.37-tvos.ipa",
+   "version": "0.3.37"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2027-01-02T13:43:27Z"
+ "generated": "2027-01-02T19:27:32Z"
 }
