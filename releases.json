@@ -280,13 +280,13 @@
    "version": "0.4.21"
   },
   "enji": {
-   "fileName": "Enji-0.8.1-tvos.ipa",
+   "fileName": "Enji-0.8.2-tvos.ipa",
    "prerelease": false,
-   "published": "2026-12-29T16:55:30Z",
-   "sha256": "88f5a4a601b378c753d857f42b2c964e2a176b2fa907ea334ff4de2d3d66247d",
-   "size": 9317160,
-   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.8.1/Enji-0.8.1-tvos.ipa",
-   "version": "0.8.1"
+   "published": "2027-01-02T05:45:13Z",
+   "sha256": "78664ca89eed76a97996352968e7e0f9e3eef4fd075fd690a5b2728dc11a5614",
+   "size": 9702527,
+   "url": "https://github.com/MCDFsteve/Enji/releases/download/v0.8.2/Enji-0.8.2-tvos.ipa",
+   "version": "0.8.2"
   },
   "flixor": {
    "fileName": "FlixorTV_ALPHA_1.0.0.ipa",
@@ -298,13 +298,13 @@
    "version": "2.4.0"
   },
   "fluxa": {
-   "fileName": "fluxa-0.4.5-tvos-unsigned.ipa",
+   "fileName": "fluxa-0.4.6-tvos-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-29T18:04:00Z",
-   "sha256": "a5f3db47bbc7390245650a3f894b0ac2ccb6699571d9667bb5ba42f66c6e9b91",
-   "size": 44787896,
-   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.5/fluxa-0.4.5-tvos-unsigned.ipa",
-   "version": "0.4.5"
+   "published": "2027-01-02T00:30:45Z",
+   "sha256": "06be47adbec36d591a38573adb9959028f8d871a372b84f3554b3eb0fc5f07dd",
+   "size": 44826655,
+   "url": "https://github.com/FluxaMedia/fluxa/releases/download/v0.4.6/fluxa-0.4.6-tvos-unsigned.ipa",
+   "version": "0.4.6"
   },
   "fogplay": {
    "fileName": "FogPlayTV-v7.4-unsigned.ipa",
@@ -911,11 +911,11 @@
   "soh": {
    "fileName": "Ship-of-Harkinian-9.3.3-ports.6-tvOS-unsigned.ipa",
    "prerelease": false,
-   "published": "2026-12-29T07:00:05Z",
+   "published": "2027-01-02T03:48:45Z",
    "sha256": "7f1195ef6b12dcfeeded2a672cc1a26904d5fe74b724499ce2a162093501d174",
    "size": 40345416,
-   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.6/Ship-of-Harkinian-9.3.3-ports.6-tvOS-unsigned.ipa",
-   "version": "9.3.3-ports.6"
+   "url": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.7/Ship-of-Harkinian-9.3.3-ports.6-tvOS-unsigned.ipa",
+   "version": "9.3.3-ports.7"
   },
   "songlibamp": {
    "fileName": "SongLibAmp-tvOS-1.9.21.ipa",
@@ -1116,13 +1116,13 @@
    "version": "tvos-unsigned-webrtc"
   },
   "vela": {
-   "fileName": "Vela-0.3.31-tvos.ipa",
+   "fileName": "Vela-0.3.33-tvos.ipa",
    "prerelease": false,
-   "published": "2027-01-01T21:55:15Z",
-   "sha256": "b1064a05d2dd5679c78a39aedf4636d7b6e79dd58439fb79f36c739ed113a75d",
-   "size": 59229267,
-   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.31/Vela-0.3.31-tvos.ipa",
-   "version": "0.3.31"
+   "published": "2027-01-02T03:42:29Z",
+   "sha256": "33f2b3c4c34118b1ada354d65fabc7bb25a60cacf1eaf8b5ad8bd5c18fc941c8",
+   "size": 59239282,
+   "url": "https://github.com/braedonsaunders/vela/releases/download/v0.3.33/Vela-0.3.33-tvos.ipa",
+   "version": "0.3.33"
   },
   "veltrio": {
    "fileName": "Veltrio-tvOS.ipa",
@@ -1242,5 +1242,5 @@
    "version": "1.0.6"
   }
  },
- "generated": "2027-01-01T23:37:18Z"
+ "generated": "2027-01-02T06:12:08Z"
 }
